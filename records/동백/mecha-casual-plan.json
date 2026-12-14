@@ -1,0 +1,390 @@
+{
+ "card": "동백",
+ "world": "mecha",
+ "seed": 908390,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:goddess_of_victory_nikke/winter · situ:strap · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/d5bccb03998b/sundeng/usage,/workspace/scratch/d5bccb03998b/sam-atelier-img-5/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_guandi",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_doorway",
+   "use": "",
+   "posture": "doorway_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_dance_crew_bodysuit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d80",
+   "event": "r_official_queue",
+   "time": "dusk",
+   "turn": "",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "haughty.gap.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 경계 풀린 환한 웃음",
+    "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_chin_high",
+   "use": "cup_set",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "chin_table",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "oversized_tee",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "noon",
+   "view": "foreground",
+   "turn": "right",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "layer": "sheer_shirt",
+    "acc": "hair_clip"
+   },
+   "moment": "cream_nose",
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "home_bedroom",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_winter__wk_puffer_mini",
+   "cosplay": {
+    "game": "goddess_of_victory_nikke",
+    "character": "Maiden",
+    "cut": "winter",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_winter__wk_puffer_mini",
+     "design": "cosplay.winter.wk_puffer_mini",
+     "ko": "숏 패딩 + 크롭 니트 + 울 미니",
+     "en": "an open cropped puffer jacket over a fitted cropped knit top, a wool mini skirt and thigh-high boots",
+     "features": [
+      "act_winter_knit",
+      "allure",
+      "pocket"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "winter_knit",
+      "item": "wk_puffer_mini"
+     }
+    }
+   },
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "fam_wk_static_hair",
+   "time": "lamplight",
+   "light": "top",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "water_yacht",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_prop",
+   "use": "glass_hold",
+   "kind": "hold",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_hoodie_cargo",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "romance",
+   "time": "golden",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a hangar maintenance bay — holds her keepsake up beside her face; a small mountain-path shrine at the Slope of the Fallen Phoenix — standing; an underwater palace hall behind great glass arches — carries her keepsake low at her side; a rocky waterfall pool under green trees — chest-deep in the water; A quiet civilian interplanetary ferry's open deck at dawn — She leaves her warm seat to place a spare blanket over an empty adjacent chair for a traveller still inside; A first-snow fair's hot chestnut stall at blue hour — She insists on holding warm paper cones for an unseen neighbour; a stage under a painted night sky of crystal stars — walking; a starship observation deck with a vast curved window onto a nebula — reclining on her back; a Guan Yu temple — standing in a doorway; a pilot ready room beside a hangar — sets a cup down on the surface in front of her; her bedroom — standing and leaning her upper body forward toward the camera from the hips; the grand staircase of an old castle — carries her keepsake low at her side; overgrown jungle temple ruins — lying on her left side; a busy street market of food stalls and strung bulbs — standing",
+   "temper": {
+    "base": "haughty",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_castle",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_away",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "bridal_lace",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "day_indoor",
+   "ostyle": {
+    "layer": "shawl"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "car_seat",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "wheel_both",
+   "left": "wheel_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "mod_mini",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "forenoon",
+   "ofreeRecent": "a hangar maintenance bay — holds her keepsake up beside her face; a small mountain-path shrine at the Slope of the Fallen Phoenix — standing; an underwater palace hall behind great glass arches — carries her keepsake low at her side; a rocky waterfall pool under green trees — chest-deep in the water; A quiet civilian interplanetary ferry's open deck at dawn — She leaves her warm seat to place a spare blanket over an empty adjacent chair for a traveller still inside; A first-snow fair's hot chestnut stall at blue hour — She insists on holding warm paper cones for an unseen neighbour; a stage under a painted night sky of crystal stars — walking; a starship observation deck with a vast curved window onto a nebula — reclining on her back; a Guan Yu temple — standing in a doorway; a pilot ready room beside a hangar — sets a cup down on the surface in front of her; her bedroom — standing and leaning her upper body forward toward the camera from the hips; the grand staircase of an old castle — carries her keepsake low at her side; overgrown jungle temple ruins — lying on her left side; a busy street market of food stalls and strung bulbs — standing",
+   "temper": {
+    "base": "haughty",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_jungle_ruins",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_lookback",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "knee_up",
+   "gaze": "camera",
+   "item": "lehenga_formal",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_red",
+   "situ": "strap",
+   "time": "overcast",
+   "spot": "right_third",
+   "depth": "deep",
+   "view": "foreground",
+   "temper": {
+    "base": "haughty",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "street_market",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "gt_leather_corset",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "neon",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "fit": "tailored",
+    "acc": "round_glasses"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  }
+ ]
+}

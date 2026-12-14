@@ -1,0 +1,421 @@
+{
+ "card": "동백",
+ "world": "fantasy",
+ "seed": 908389,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:hellsing/sheer_robe · situ:knot · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/d5bccb03998b/sundeng/usage,/workspace/scratch/d5bccb03998b/sam-atelier-img-5/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "car_wash",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vehicle_lean",
+   "use": "",
+   "posture": "lean_vehicle",
+   "support": "back_vehicle",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "roof_rest",
+   "left": "down",
+   "legs": "stand_relaxed",
+   "gaze": "camera",
+   "item": "rp_police_leotard",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d40",
+   "time": "golden",
+   "light": "side",
+   "spot": "left_third",
+   "depth": "flat",
+   "turn": "left",
+   "moment": "pencil_ear",
+   "temper": {
+    "base": "haughty",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "haughty.camera.4+sulky.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꼬리로 렌즈 · 눈썹 아치 · 소매 꾹 당김 · 볼 부풂",
+    "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention; her left hand tugs her sleeve down hard over her knuckles, her cheeks puffed out",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_potion_lab",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "raincoat_boots",
+   "expr": "smug",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "tr_puzzle_solve",
+   "time": "lamplight",
+   "hair": "hairband",
+   "spot": "low_small",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "acc": "belt"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "sulky.ev.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 입 삐죽",
+    "en": "her cheeks are puffed and her lower lip pushed out in a pout, even in the middle of it",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wall_hair",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sheer_robe__lg_feather_robe",
+   "cosplay": {
+    "game": "hellsing",
+    "character": "Integra Hellsing",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sheer_robe__lg_feather_robe",
+     "design": "cosplay.sheer_robe.lg_feather_robe",
+     "ko": "깃털 트림 숏 로브 + 새틴 세트",
+     "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_feather_robe"
+     }
+    }
+   },
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "wear_robe_sleeve_cup",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "spot": "right_third",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_lantern",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_side_high",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "lap",
+   "left": "natural",
+   "legs": "squat_heels",
+   "gaze": "down",
+   "item": "gt_victorian_blouse",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "knot",
+   "time": "night",
+   "hair": "braid",
+   "spot": "right_third",
+   "depth": "flat",
+   "view": "foreground",
+   "turn": "right",
+   "ostyle": {
+    "material": "crushed_velvet",
+    "wear": "collar_open",
+    "fit": "bodycon",
+    "acc": "bangles"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "spa_footbath",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "mask_peel",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "embroidered_corset",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "craft_fail",
+   "time": "dusk",
+   "ofreeRecent": "a hangar maintenance bay — holds her keepsake up beside her face; a small mountain-path shrine at the Slope of the Fallen Phoenix — standing; an underwater palace hall behind great glass arches — carries her keepsake low at her side; a rocky waterfall pool under green trees — chest-deep in the water; A quiet civilian interplanetary ferry's open deck at dawn — She leaves her warm seat to place a spare blanket over an empty adjacent chair for a traveller still inside; A first-snow fair's hot chestnut stall at blue hour — She insists on holding warm paper cones for an unseen neighbour; a stage under a painted night sky of crystal stars — walking; a starship observation deck with a vast curved window onto a nebula — reclining on her back; a self-service car wash bay — standing; an alchemist's potion workshop — holds a glowing spellbook with drifting rune light against her chest; an editorial photo studio with a seamless backdrop and dramatic lights — standing; a lantern-lit old-town street at night — crouching down low; a traditional archery ground beside a temple wall — holds her keepsake up beside her face; a sunlit white marble temple — standing",
+   "temper": {
+    "base": "haughty",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "heritage_archery",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "lookback_raise",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "nineties_slip",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "camel_burgundy",
+   "time": "neon",
+   "hair": "down",
+   "light": "side",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "heritage_festival",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_lookback",
+   "use": "",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw2_black_cat_sculpt",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "dawn",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a hangar maintenance bay — holds her keepsake up beside her face; a small mountain-path shrine at the Slope of the Fallen Phoenix — standing; an underwater palace hall behind great glass arches — carries her keepsake low at her side; a rocky waterfall pool under green trees — chest-deep in the water; A quiet civilian interplanetary ferry's open deck at dawn — She leaves her warm seat to place a spare blanket over an empty adjacent chair for a traveller still inside; A first-snow fair's hot chestnut stall at blue hour — She insists on holding warm paper cones for an unseen neighbour; a stage under a painted night sky of crystal stars — walking; a starship observation deck with a vast curved window onto a nebula — reclining on her back; a self-service car wash bay — standing; an alchemist's potion workshop — holds a glowing spellbook with drifting rune light against her chest; an editorial photo studio with a seamless backdrop and dramatic lights — standing; a lantern-lit old-town street at night — crouching down low; a traditional archery ground beside a temple wall — holds her keepsake up beside her face; a sunlit white marble temple — standing",
+   "temper": {
+    "base": "haughty",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "bath_yukata",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "morning",
+   "weather": "autumn",
+   "hair": "hat",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "wear": "wrap_side",
+    "acc": "hair_clip"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "haughty.camera.1",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 손등 브이 · 새끼손가락",
+    "en": "she lifts her chin and turns her face a little aside; her right hand shows a small V sign at shoulder height with the back of the hand to the camera, two fingers clearly up, little finger lifted",
+    "expr": "cold_smile"
+   }
+  }
+ ]
+}
