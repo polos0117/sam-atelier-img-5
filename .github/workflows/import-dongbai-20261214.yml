@@ -1,0 +1,80 @@
+name: 동백 준비된 이미지 반영
+on:
+  push:
+    branches: [main]
+    paths:
+      - records/automation/imports/dongbai-20261214.json
+permissions:
+  contents: write
+concurrency:
+  group: thumbs
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: polos0117/sam-atelier
+          path: code
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 준비된 원본 검증과 복원
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, json
+          from pathlib import Path
+          source = Path('records/automation/imports/dongbai-20261214.json')
+          payload = json.loads(source.read_text())
+          assert payload['card'] == '동백' and len(payload['files']) == 63
+          decoded = []
+          for entry in payload['files']:
+              p = Path(entry['path'])
+              assert not p.is_absolute() and '..' not in p.parts
+              assert (len(p.parts) == 2 and p.parts[0] == 'img' and p.name.startswith('동백_') and p.suffix == '.webp') or (len(p.parts) == 3 and p.parts[:2] == ('records', '동백') and p.suffix == '.json')
+              raw = base64.b64decode(entry['base64'], validate=True)
+              assert hashlib.sha256(raw).hexdigest() == entry['sha256']
+              if p.exists():
+                  assert p.read_bytes() == raw, 'Existing file differs: ' + str(p)
+              decoded.append((p, raw))
+          for p, raw in decoded:
+              p.parent.mkdir(parents=True, exist_ok=True)
+              if not p.exists():
+                  p.write_bytes(raw)
+          source.unlink()
+          print('Verified and restored 30 images and 33 records; existing files preserved.')
+          PY
+      - name: 썸네일 생성
+        run: |
+          pip install --quiet Pillow
+          python3 code/tools/make-thumbs.py --redo img/동백_*.webp
+      - name: 일반 커밋과 push
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- img/동백_*.webp img/thumb/동백_*.webp records/동백 records/automation/imports/dongbai-20261214.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m '동백: 세계컷 6·5·5 및 일상·전용컷 27장과 썸네일 반영'
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase origin main || exit 1
+          done
+          exit 1
+      - name: 도감 등록 요청
+        env:
+          CODE_TOKEN: ${{ secrets.CODE_REPO_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          token = os.environ.get('CODE_TOKEN', '')
+          if not token:
+              raise SystemExit('CODE_REPO_TOKEN is unavailable')
+          req = urllib.request.Request('https://api.github.com/repos/polos0117/sam-atelier/dispatches', data=json.dumps({'event_type':'images-updated'}).encode(), method='POST', headers={'Authorization':'Bearer '+token,'Accept':'application/vnd.github+json','Content-Type':'application/json'})
+          with urllib.request.urlopen(req) as response:
+              assert response.status == 204
+          print('Requested automatic catalog registration.')
+          PY
