@@ -1,0 +1,406 @@
+{
+ "card": "하후패",
+ "world": "mecha",
+ "seed": 290807125,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:delicious_in_dungeon/street · situ:undone · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/a49850f37ab2/caorui/index-usage,/workspace/scratch/a49850f37ab2/sam-atelier-img-5/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [
+    "../a49850f37ab2/caorui/followpack"
+   ],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "swan_boat",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_cross_prop",
+   "use": "",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_race_model_leotard",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d40",
+   "event": "tr_heir_sleeves",
+   "time": "dusk",
+   "weather": "rain",
+   "light": "back",
+   "turn": "",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.face.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "무심한 얼굴 · 눈 비낌",
+    "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_hangar",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_hip_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "cheek",
+   "left": "hip",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "ac_running_singlet",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "day_indoor",
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "fit": "cropped",
+    "acc": "earrings"
+   },
+   "moment": "mech_eyes",
+   "wcol": true,
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 돌리고 폰은 골반 옆",
+    "en": "her head is turned away from the crowd, her left hand holding her phone low at her hip, her shoulders loose",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "light_check",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_street__short_jacket",
+   "cosplay": {
+    "game": "delicious_in_dungeon",
+    "character": "Namari",
+    "cut": "street",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_street__short_jacket",
+     "design": "cosplay.street.short_jacket",
+     "ko": "오픈 숏 재킷 + 브라렛 + 미니",
+     "en": "an open cropped jacket over a bralette and a fitted micro mini skirt",
+     "features": [
+      "allure",
+      "cleavage",
+      "collar",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "hide_peek",
+   "time": "lamplight",
+   "hair": "one_side",
+   "light": "low_warm",
+   "depth": "flat",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "nation",
+   "place": "nation_stairs",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "camera_check",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_safety_vest",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "morning",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a swan-shaped pedal boat on a calm park lake — holds a smartphone at chest height; a hangar maintenance bay of her world — standing; an editorial photo studio with a seamless backdrop and dramatic lights — loops the strap of a camera over her head; a vast fantasy library of towering shelves — holds a small hand lantern low at her side; a Guan Yu temple — hides her smile behind a white feather fan; the open promenade deck of a passenger airship drifting above the clouds — raises a cocktail glass toward the camera as if offering a toast",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_library",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "lantern_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "gt_tailcoat",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "situ": "undone",
+   "time": "lamplight",
+   "light": "side",
+   "spot": "left_third",
+   "depth": "deep",
+   "view": "foreground",
+   "ostyle": {
+    "material": "leather"
+   },
+   "wcol": true
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_guandi",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_prop",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_cape_coat",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "ivory_teal",
+   "event": "wear_coat_muffler",
+   "time": "forenoon",
+   "light": "dappled",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "bangles",
+    "pattern": "plain",
+    "placement": "accent_repeat"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "airship_deck",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "glass_toast",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_puffer_crop",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "plaid",
+   "time": "dawn",
+   "light": "back",
+   "turn": "right",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 8,
+   "era": "nation",
+   "place": "nation_workshop",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "dy_winter_puffer",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "craft_fail",
+   "time": "night",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a swan-shaped pedal boat on a calm park lake — holds a smartphone at chest height; a hangar maintenance bay of her world — standing; an editorial photo studio with a seamless backdrop and dramatic lights — loops the strap of a camera over her head; a vast fantasy library of towering shelves — holds a small hand lantern low at her side; a Guan Yu temple — hides her smile behind a white feather fan; the open promenade deck of a passenger airship drifting above the clouds — raises a cocktail glass toward the camera as if offering a toast",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   }
+  }
+ ]
+}

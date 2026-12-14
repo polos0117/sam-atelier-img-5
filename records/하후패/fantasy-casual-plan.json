@@ -1,0 +1,419 @@
+{
+ "card": "하후패",
+ "world": "fantasy",
+ "seed": 290807124,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:bleach/bunny · situ:strap · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/a49850f37ab2/caorui/index-usage,/workspace/scratch/a49850f37ab2/sam-atelier-img-5/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    "../a49850f37ab2/caorui/followpack"
+   ],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_changban",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_high_prop",
+   "use": "ou_shoulder",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "rp_majorette_leotard",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d40",
+   "time": "dawn",
+   "hair": "hat",
+   "light": "dappled",
+   "spot": "left_third",
+   "depth": "flat",
+   "view": "foreground",
+   "turn": "right",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "moment": "bubbles_float",
+   "wcol": true,
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 돌리고 폰은 골반 옆",
+    "en": "her head is turned away from the crowd, her left hand holding her phone low at her hip, her shoulders loose",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_isle_edge",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mg_potion",
+   "use": "",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_linen_set",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "qt_whisper",
+   "time": "forenoon",
+   "weather": "autumn",
+   "light": "back",
+   "turn": "",
+   "ostyle": {
+    "acc": "wide_hat"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸은 그대로 살짝 끄덕",
+    "en": "she gives them a single slight nod without turning her body toward them, her shoulders loose",
+    "expr": "half_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "lipstick_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_left",
+   "item": "gc_bunny__backless_bunny",
+   "cosplay": {
+    "game": "bleach",
+    "character": "Gin Ichimaru",
+    "cut": "bunny",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bunny__backless_bunny",
+     "design": "cosplay.bunny.backless_bunny",
+     "ko": "오픈백 바니",
+     "en": "a backless halter bunny leotard with sheer tights, cuffs and a rabbit-ear headband",
+     "features": [
+      "act_stage",
+      "allure",
+      "legwear",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "turn": "right",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_shrine",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_cross_prop",
+   "use": "slip_hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "at_prop",
+   "item": "od_flannel_vest",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "breakdown",
+   "time": "morning",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; the Changban Bridge memorial — rests a red oil-paper umbrella open on her shoulder; the grassy edge of a floating island high in the sky — holds a small potion bottle of glowing liquid up to the light; an escape room dressed as an old study — holds a slim tube of deep-red lipstick; a wrestling room — mid-kick in a taekwondo roundhouse; a desert oasis at golden hour — twists the cap off a water bottle; a misty enchanted garden of moss — standing",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_baidi",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "book_mark",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_long_padding",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "golden",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; the Changban Bridge memorial — rests a red oil-paper umbrella open on her shoulder; the grassy edge of a floating island high in the sky — holds a small potion bottle of glowing liquid up to the light; an escape room dressed as an old study — holds a slim tube of deep-red lipstick; a wrestling room — mid-kick in a taekwondo roundhouse; a desert oasis at golden hour — twists the cap off a water bottle; a misty enchanted garden of moss — standing",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "wrestling_room",
+   "ofam": "active",
+   "item": "tkd_dobok_crop",
+   "treeV": 2,
+   "prop": "",
+   "preset": "tkd_kick_full",
+   "use": "",
+   "posture": "tkd_kick",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "event": "tr_bold_volunteer",
+   "time": "fluorescent",
+   "hair": "tucked",
+   "light": "top",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "material": "ribbed",
+    "pattern": "gradient"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_oasis",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "bottle_open",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "dr_wrap_cape",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "hair": "hairband",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "front",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "earrings"
+   },
+   "moment": "water_trail",
+   "wcol": true,
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "소란에 등 반쯤 · 고개 돌림",
+    "en": "she has turned her back halfway on the bustle, her shoulders loose and her head turned away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_forest",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "hw2_skeleton_tailored",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night",
+   "hair": "one_side",
+   "light": "side",
+   "turn": "left",
+   "ostyle": {
+    "acc": "earrings",
+    "placement": "piping"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "tenacious.face.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 악물고 눈 고정",
+    "en": "her jaw is clenched and her eyes locked on, her brows set in stubborn lines",
+    "expr": "determined"
+   }
+  }
+ ]
+}

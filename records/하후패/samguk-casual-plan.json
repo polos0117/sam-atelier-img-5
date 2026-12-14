@@ -1,0 +1,407 @@
+{
+ "card": "하후패",
+ "world": "samguk",
+ "seed": 290807123,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:detective_conan/winter · situ:waist_tied · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/a49850f37ab2/caorui/index-usage,/workspace/scratch/a49850f37ab2/sam-atelier-img-5/records",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    "../a49850f37ab2/caorui/followpack"
+   ],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_both",
+   "use": "photo_album",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_casino_dealer_leotard",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "overcast",
+   "hair": "one_side",
+   "light": "back",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.gap.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 대놓고 기쁨",
+    "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_waterfall_rock",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "arm_heart_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_tuxedo_jumpsuit",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "lost_found.practice_sword",
+   "light": "side",
+   "turn": "",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "fit": "tailored",
+    "acc": "pearls"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.face.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "무심한 얼굴 · 눈 비낌",
+    "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "mic_sing",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_winter__fur_coat_mini",
+   "cosplay": {
+    "game": "detective_conan",
+    "character": "Yukiko Kudo",
+    "cut": "winter",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_winter__fur_coat_mini",
+     "design": "everyday.fur_coat_mini",
+     "ko": "퍼 코트 + 미니 원피스",
+     "en": "a short faux-fur coat open over a fitted mini dress",
+     "features": [
+      "act_winter_knit",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "fur_coat_mini"
+     }
+    }
+   },
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "waist_tied",
+   "time": "night",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_retro_home",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_white_fox_shrug",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "dawn",
+   "weather": "snow",
+   "light": "two_tone",
+   "depth": "flat",
+   "turn": "right",
+   "moment": "crumb_lip",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_sun_hoodie",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "rush",
+   "time": "golden",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a riverside cycle path with a parked bicycle — slips the corner of a freshly printed instant photo into an album; a flat dark rock in a pool at the foot of a tall waterfall — standing; a stage under a painted night sky of crystal stars — holds a microphone close to her lips; a retro-futurist home of rounded chrome appliances and soft panels — standing; a kendo hall — aims a bright plastic water gun playfully toward the camera; a lantern-lit old-town street at night — holds a gourd-shaped wine flask on a red cord by its cord at chest height",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "gun_aim",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "stand_relaxed",
+   "gaze": "",
+   "item": "ad_treasure",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "day_indoor",
+   "hair": "half_up",
+   "spot": "right_third",
+   "turn": "right",
+   "ostyle": {
+    "wear": "cuffed"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_prop",
+   "use": "cup_set",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "edge_brace",
+   "legs": "knees_together",
+   "gaze": "at_prop",
+   "item": "dt_knit_bodycon",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "noon",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a riverside cycle path with a parked bicycle — slips the corner of a freshly printed instant photo into an album; a flat dark rock in a pool at the foot of a tall waterfall — standing; a stage under a painted night sky of crystal stars — holds a microphone close to her lips; a retro-futurist home of rounded chrome appliances and soft panels — standing; a kendo hall — aims a bright plastic water gun playfully toward the camera; a lantern-lit old-town street at night — holds a gourd-shaped wine flask on a red cord by its cord at chest height",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_lantern",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stride_prop",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_corset_skirt",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "g_xiahouba_cousin",
+   "time": "night",
+   "weather": "rain",
+   "spot": "left_third",
+   "turn": "",
+   "ostyle": {
+    "acc": "round_glasses"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸은 그대로 살짝 끄덕",
+    "en": "she gives them a single slight nod without turning her body toward them, her shoulders loose",
+    "expr": "half_smile"
+   }
+  }
+ ]
+}
