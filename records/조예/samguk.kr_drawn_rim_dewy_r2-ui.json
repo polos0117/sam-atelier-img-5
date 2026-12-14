@@ -1,0 +1,117 @@
+{
+ "atelier": "samguk",
+ "card": "조예",
+ "faction": "wei",
+ "role": "lord",
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "chestnut_brown",
+   "impression": "haughty",
+   "expr": "proud",
+   "skin_tone": "fair",
+   "age": "early_20s",
+   "eye_size": "medium",
+   "eye_tilt": "up",
+   "mark": "mole_eye",
+   "brows": "high_arched",
+   "nose": "upturned",
+   "lips": "soft_medium",
+   "face_shape": "inverted_triangle",
+   "eyes": "cat"
+  },
+  "silhouette": {
+   "body": "pear_curvy",
+   "hair_color": "peach",
+   "hair": "cloud_updo",
+   "bangs": "side_locks"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "조예_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "SUMMARY: hairstyle waist-length twin loop braids coiled high beside the crown, centre-parted with blunt brow-length bangs; costume silhouette layered trailing court regalia with a tall crown, long hanging sashes and jade pendants — a ceremonial, stately silhouette; design idea Stepped palace-eave tiers shape the broad collar and the overlapping court robe panels, making her passion for palatial architecture visible in the cut.; face a coquettish, flirtatious charm — a sidelong glance and a playful pout; warm beige skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; long almond-shaped eyes; rose-pink eyes; soft feathered brows; a short snub nose; full lips; high, prominent cheekbones; close-set eyes; heavy upper lids; expression a cool, faint smile.\n\nA full-body character image, vertical 2:3 (1024×1536): Cao Rui of the Romance of the Three Kingdoms, reimagined as an adult woman — the emperor who held back Shu and Wu in her predecessors' shadow.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early twenties — an adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a coquettish, flirtatious charm — a sidelong glance and a playful pout; warm beige skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; long almond-shaped eyes; rose-pink eyes; soft feathered brows; a short snub nose; full lips; high, prominent cheekbones; close-set eyes; heavy upper lids.\nBody and hair: curvy build; waist-length twin loop braids coiled high beside the crown, centre-parted with blunt brow-length bangs; crimson-red hair.\nLegend, carried in her design and bearing: sharp judgment and a love of grand palaces, imperial robes heavy with ornament.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: Han-dynasty ruler's regalia — layered silk robes in her faction's colours with broad embroidered sleeves, a jade-and-gold guan headpiece or a mian crown with beaded strings, jade pendants at the sash, a ceremonial jian sword at the belt. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: layered trailing court regalia with a tall crown, long hanging sashes and jade pendants — a ceremonial, stately silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: sheer silk forearm sleeves; silk tassel knots at both shoulders.\nDesign idea: Stepped palace-eave tiers shape the broad collar and the overlapping court robe panels, making her passion for palatial architecture visible in the cut.\nColours: steel blue, black lacquer, ivory white, silver trim and a touch of jade green.\nSignature item: an imperial jade seal. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Cao Wei in northern China, around 200–235 AD: the walled capitals of Xuchang, Ye and Luoyang, rammed-earth ramparts and tiled watchtowers, black-and-navy banners over vast northern plains, armoured cavalry, bronze ritual vessels and lacquered halls.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her seal held loosely at her side, a cool, faint smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 魏 or 曹, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-14",
+ "record": "records/조예/samguk.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "조예",
+  "out": "world",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "조예|samguk": {}
+  },
+  "looks": {
+   "조예|samguk": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "조예|samguk": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "execution": "caorui-20261215-a49850",
+ "imported": "2026-12-15",
+ "acceptance": "user selection 5 2 6; commit and main update authorized",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected_world"
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "variant": "gpt1",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "faa4fb9830fc062a6c759bdc6f213ed3d38e70a58da443f98a60e242f25f2a46",
+  "prompt_sha256": "7972d598ef356ff73818f24c22a78d55f87cfdebcd40a4bee9b46a06e920be0f",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "selection_number": 5,
+  "design": "gpt_free",
+  "plan": "A",
+  "summary": "SUMMARY: hairstyle waist-length twin loop braids coiled high beside the crown, centre-parted with blunt brow-length bangs; costume silhouette layered trailing court regalia with a tall crown, long hanging sashes and jade pendants — a ceremonial, stately silhouette; design idea Stepped palace-eave tiers shape the broad collar and the overlapping court robe panels, making her passion for palatial architecture visible in the cut.; face a coquettish, flirtatious charm — a sidelong glance and a playful pout; warm beige skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; long almond-shaped eyes; rose-pink eyes; soft feathered brows; a short snub nose; full lips; high, prominent cheekbones; close-set eyes; heavy upper lids; expression a cool, faint smile.",
+  "free_prompt": "SUMMARY: hairstyle waist-length twin loop braids coiled high beside the crown, centre-parted with blunt brow-length bangs; costume silhouette layered trailing court regalia with a tall crown, long hanging sashes and jade pendants — a ceremonial, stately silhouette; design idea Stepped palace-eave tiers shape the broad collar and the overlapping court robe panels, making her passion for palatial architecture visible in the cut.; face a coquettish, flirtatious charm — a sidelong glance and a playful pout; warm beige skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; long almond-shaped eyes; rose-pink eyes; soft feathered brows; a short snub nose; full lips; high, prominent cheekbones; close-set eyes; heavy upper lids; expression a cool, faint smile.\n\nA full-body character image, vertical 2:3 (1024×1536): Cao Rui of the Romance of the Three Kingdoms, reimagined as an adult woman — the emperor who held back Shu and Wu in her predecessors' shadow.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early twenties — an adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a coquettish, flirtatious charm — a sidelong glance and a playful pout; warm beige skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; long almond-shaped eyes; rose-pink eyes; soft feathered brows; a short snub nose; full lips; high, prominent cheekbones; close-set eyes; heavy upper lids.\nBody and hair: curvy build; waist-length twin loop braids coiled high beside the crown, centre-parted with blunt brow-length bangs; crimson-red hair.\nLegend, carried in her design and bearing: sharp judgment and a love of grand palaces, imperial robes heavy with ornament.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: Han-dynasty ruler's regalia — layered silk robes in her faction's colours with broad embroidered sleeves, a jade-and-gold guan headpiece or a mian crown with beaded strings, jade pendants at the sash, a ceremonial jian sword at the belt. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: layered trailing court regalia with a tall crown, long hanging sashes and jade pendants — a ceremonial, stately silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: sheer silk forearm sleeves; silk tassel knots at both shoulders.\nDesign idea: Stepped palace-eave tiers shape the broad collar and the overlapping court robe panels, making her passion for palatial architecture visible in the cut.\nColours: steel blue, black lacquer, ivory white, silver trim and a touch of jade green.\nSignature item: an imperial jade seal. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Cao Wei in northern China, around 200–235 AD: the walled capitals of Xuchang, Ye and Luoyang, rammed-earth ramparts and tiled watchtowers, black-and-navy banners over vast northern plains, armoured cavalry, bronze ritual vessels and lacquered halls.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her seal held loosely at her side, a cool, faint smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 魏 or 曹, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin."
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "image_sha256": "faa4fb9830fc062a6c759bdc6f213ed3d38e70a58da443f98a60e242f25f2a46",
+  "observations": [
+   "사용자가 세계컷 시트에서 선택한 원본. 성인 여성, 해당 세계의 의상과 배경."
+  ]
+ }
+}

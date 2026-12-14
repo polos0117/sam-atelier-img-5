@@ -1,0 +1,212 @@
+{
+ "atelier": "samguk",
+ "card": "조예",
+ "faction": "wei",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "조예_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "fantasy",
+  "place": "fx_studio",
+  "ofam": "game_cosplay",
+  "item": "gc_bunny__backless_bunny",
+  "posture": "kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "camera_shoot",
+  "legs": "",
+  "gaze": "",
+  "turn": "right",
+  "time": "day_indoor",
+  "hair": "braid",
+  "spot": "left_third",
+  "cosplay": {
+   "game": "demon_slayer",
+   "character": "Gyomei Himejima",
+   "cut": "bunny",
+   "round": 1,
+   "source": "anime",
+   "outfit": {
+    "key": "gc_bunny__backless_bunny",
+    "design": "cosplay.bunny.backless_bunny",
+    "ko": "오픈백 바니",
+    "en": "a backless halter bunny leotard with sheer tights, cuffs and a rabbit-ear headband",
+    "features": [
+     "act_stage",
+     "allure",
+     "legwear",
+     "strap"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "wistful",
+  "preset": "kneel_work",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "collector"
+  },
+  "reaction": {
+   "id": "haughty.any.2",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+   "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+   "expr": "smug"
+  }
+ },
+ "file": "조예_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Cao Rui of the Three Kingdoms, off duty in an anime cosplay. Keep her face, eye and hair colours, skin tone and body proportions; expression and hair motion may change. In this cut she wears another character's costume: she is herself in that character's cosplay, not that character — her own face, hair colour and body stay exactly as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her wearing the anime cosplay chosen in SCENE — a daring adult cosplay of the anime or manga character named there, as worn to a cosplay event, an arcade night or a photo shoot. In this cut the outfit itself shows that anime or manga character: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: an editorial photo studio with a seamless backdrop and dramatic lights\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nHair: her hair in a single loose braid over one shoulder — same colour and length as the attached image.\nOutfit: a daring adult cosplay of Gyomei Himejima from Demon Slayer, reinterpreted as a backless halter bunny leotard with sheer tights, cuffs and a rabbit-ear headband; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette\nCOSPLAY SIGNATURE: whatever the cut, keep Gyomei Himejima's most recognisable signature item or detail clearly visible — the prop, accessory, emblem or colour block fans know the character by — so the cosplay reads as that character at first glance; a signature weapon appears only as a small charm or emblem, never held.\nPOSTURE: kneeling on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she raises a camera to her eye to take a photo — her own right hand on the grip, finger on the shutter, her own left hand supports the lens from below.\nLEGS: both knees side by side on the ground, her lower legs folded straight back beneath her.\nREACTION: she tilts her head back and looks down her nose, one shoulder raised and turned aside. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face, hair colour and body — not its garment, armor, regalia, ornaments, mecha plates or background, and none of her Three Kingdoms colours or emblems. The costume must read at first glance as that anime or manga character's look, rebuilt as a glamorous adult outfit in the cut SCENE names; she is a real woman in a cosplay, not the character — never the character's face, body or creature shape, no logo or readable text, and no weapon or prop weapon in her hands.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-14",
+ "refDesign": "gpt_free",
+ "record": "records/조예/samguk-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "조예",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "조예": {
+    "era": "fantasy",
+    "place": "fx_studio",
+    "ofam": "game_cosplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "kneel_work",
+    "use": "camera_shoot",
+    "posture": "kneel",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "prop",
+    "left": "prop",
+    "legs": "",
+    "gaze": "",
+    "item": "gc_bunny__backless_bunny",
+    "cosplay": {
+     "game": "demon_slayer",
+     "character": "Gyomei Himejima",
+     "cut": "bunny",
+     "round": 1,
+     "source": "anime",
+     "outfit": {
+      "key": "gc_bunny__backless_bunny",
+      "design": "cosplay.bunny.backless_bunny",
+      "ko": "오픈백 바니",
+      "en": "a backless halter bunny leotard with sheer tights, cuffs and a rabbit-ear headband",
+      "features": [
+       "act_stage",
+       "allure",
+       "legwear",
+       "strap"
+      ],
+      "kind": "dedicated"
+     }
+    },
+    "expr": "wistful",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "time": "day_indoor",
+    "hair": "braid",
+    "spot": "left_third",
+    "turn": "right",
+    "temper": {
+     "base": "haughty",
+     "second": "collector"
+    },
+    "reaction": {
+     "id": "haughty.any.2",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+     "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+     "expr": "smug"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "8a13d684b0a51fb5d88ce4fa13105792e226fca20ea9fa27be71980cd73074fe",
+  "reference_source_sha256": "faa4fb9830fc062a6c759bdc6f213ed3d38e70a58da443f98a60e242f25f2a46",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "00e49b287a405988de433e44d8896ee5b5d85074136cea7cac41b9998a3e8a34",
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "49ef63174743cb94a4e8ccbe09b7784ca594bcefac4ead6974a196fda09de040",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "cosplay": {
+   "game": "demon_slayer",
+   "character": "Gyomei Himejima",
+   "cut": "bunny",
+   "round": 1,
+   "source": "anime",
+   "outfit": {
+    "key": "gc_bunny__backless_bunny",
+    "design": "cosplay.bunny.backless_bunny",
+    "ko": "오픈백 바니",
+    "en": "a backless halter bunny leotard with sheer tights, cuffs and a rabbit-ear headband",
+    "features": [
+     "act_stage",
+     "allure",
+     "legwear",
+     "strap"
+    ],
+    "kind": "dedicated"
+   }
+  }
+ },
+ "execution": "caorui-20261215-a49850",
+ "imported": "2026-12-15",
+ "acceptance": "User authorized completion and normal main update",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "00e49b287a405988de433e44d8896ee5b5d85074136cea7cac41b9998a3e8a34",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "측면에서 무릎을 꿇고 카메라를 든 코스프레. 시그니처 구슬과 의상색이 보임."
+  ]
+ }
+}

@@ -1,0 +1,416 @@
+{
+ "card": "조예",
+ "world": "samguk",
+ "seed": 289765765,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:demon_slayer/bunny · situ:undone · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "caorui/index-usage",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "jetski_jetty",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_prop",
+   "use": "",
+   "kind": "hold",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_jewel_bodychain",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "stopped_working.phone_pouch",
+   "time": "golden",
+   "light": "dappled",
+   "turn": "",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_sect_gate",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_coverall",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "tr_heir_sleeves",
+   "light": "side",
+   "turn": "",
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "cropped",
+    "acc": "belt"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "camera_shoot",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_bunny__backless_bunny",
+   "cosplay": {
+    "game": "demon_slayer",
+    "character": "Gyomei Himejima",
+    "cut": "bunny",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bunny__backless_bunny",
+     "design": "cosplay.bunny.backless_bunny",
+     "ko": "오픈백 바니",
+     "en": "a backless halter bunny leotard with sheer tights, cuffs and a rabbit-ear headband",
+     "features": [
+      "act_stage",
+      "allure",
+      "legwear",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "day_indoor",
+   "hair": "braid",
+   "spot": "left_third",
+   "turn": "right",
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "active",
+   "item": "kendo_gi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kendo_strike_full",
+   "use": "",
+   "posture": "kendo_strike",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "move_arms",
+   "left": "move_arms",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "situ": "undone",
+   "time": "lamplight",
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "material": "ribbed",
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "반짝이는 것 쪽으로 고개",
+    "en": "her eyes have caught on something small and shiny nearby, her head turning to follow it",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_changban",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "wrap_close",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_flannel_vest",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "mint",
+   "time": "dawn",
+   "hair": "side_tail",
+   "light": "back",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "acc": "bucket_hat"
+   },
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "haughty.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꼬리로 렌즈 · 눈썹 아치",
+    "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "pop_bite",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_fisherman_knit",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "morning",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a sunny marina jetty — clutches a clear waterproof phone pouch on a lanyard hanging at her chest; long mossy stone steps climbing to the carved gate of a mountain sect — walking down the stairs one step at a time; an editorial photo studio with a seamless backdrop and dramatic lights — raises a camera to her eye to take a photo; a kendo hall — stepping in for a kendo head strike; the Changban Bridge memorial — holds her keepsake in both hands in front of her; overgrown jungle temple ruins — standing",
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_jungle_ruins",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_corset_skirt",
+   "expr": "pout_kiss",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "noon",
+   "weather": "summer",
+   "light": "back",
+   "turn": "front",
+   "ostyle": {
+    "material": "lace_trim",
+    "wear": "collar_open",
+    "acc": "choker"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_shirt_trousers",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "weather",
+   "time": "neon",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a sunny marina jetty — clutches a clear waterproof phone pouch on a lanyard hanging at her chest; long mossy stone steps climbing to the carved gate of a mountain sect — walking down the stairs one step at a time; an editorial photo studio with a seamless backdrop and dramatic lights — raises a camera to her eye to take a photo; a kendo hall — stepping in for a kendo head strike; the Changban Bridge memorial — holds her keepsake in both hands in front of her; overgrown jungle temple ruins — standing",
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   }
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "atelier": "samguk",
+ "card": "조예",
+ "faction": "wei",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "조예_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "ribbed",
+   "pattern": "plain",
+   "placement": "piping"
+  },
+  "era": "now",
+  "place": "kendo_hall",
+  "ofam": "active",
+  "item": "kendo_gi",
+  "posture": "kendo_strike",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "move_arms",
+  "left": "move_arms",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "lamplight",
+  "light": "low_warm",
+  "depth": "flat",
+  "view": "foreground",
+  "situ": "undone",
+  "expr": "proud",
+  "preset": "kendo_strike_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "collector"
+  },
+  "reaction": {
+   "id": "collector.stranger.2",
+   "sit": "stranger",
+   "lead": "second",
+   "gap": false,
+   "ko": "반짝이는 것 쪽으로 고개",
+   "en": "her eyes have caught on something small and shiny nearby, her head turning to follow it",
+   "expr": "candid"
+  }
+ },
+ "file": "조예_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Cao Rui of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — sharp judgment and a love of grand palaces, imperial robes heavy with ornament — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (steel blue, black lacquer, ivory white, silver trim and a touch of deep green). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a kendo hall — polished wooden floorboards, rows of armour and bamboo swords racked along the wall and a hanging scroll at the front\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a deep indigo kendo keikogi jacket and pleated indigo hakama, a white tenugui cloth tied over her hair; styled with close-fitting ribbed fabric; right now — she wears her top half undone — the zip or the top buttons open much lower than usual, so the neckline falls open over her collarbones and the inner curve of her chest, the loose edges slipping apart\nPOSTURE: stepping in for a kendo head strike — the bamboo shinai raised above her head in both hands and about to come down, her front foot sliding forward over the boards.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera at her eye level; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: her arms are placed exactly as the move describes, firm and controlled.\nREACTION: her eyes have caught on something small and shiny nearby, her head turning to follow it. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-14",
+ "refDesign": "gpt_free",
+ "record": "records/조예/samguk-casual4.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "조예",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 4,
+  "scenes": {
+   "조예": {
+    "era": "now",
+    "place": "kendo_hall",
+    "ofam": "active",
+    "item": "kendo_gi",
+    "treeV": 2,
+    "prop": "",
+    "preset": "kendo_strike_full",
+    "use": "",
+    "posture": "kendo_strike",
+    "support": "none",
+    "frame": "full_body",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "move_arms",
+    "left": "move_arms",
+    "legs": "",
+    "gaze": "horizon",
+    "expr": "proud",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "sport": true,
+    "situ": "undone",
+    "time": "lamplight",
+    "light": "low_warm",
+    "depth": "flat",
+    "view": "foreground",
+    "turn": "left",
+    "ostyle": {
+     "material": "ribbed",
+     "pattern": "plain",
+     "placement": "piping"
+    },
+    "temper": {
+     "base": "haughty",
+     "second": "collector"
+    },
+    "reaction": {
+     "id": "collector.stranger.2",
+     "sit": "stranger",
+     "lead": "second",
+     "gap": false,
+     "ko": "반짝이는 것 쪽으로 고개",
+     "en": "her eyes have caught on something small and shiny nearby, her head turning to follow it",
+     "expr": "candid"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "8a13d684b0a51fb5d88ce4fa13105792e226fca20ea9fa27be71980cd73074fe",
+  "reference_source_sha256": "faa4fb9830fc062a6c759bdc6f213ed3d38e70a58da443f98a60e242f25f2a46",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "b50ec7fc54e7b8a3ef7a9d5f464eb5e5a2df34bcb9644dc1ed5e7c82988fa810",
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "960176b29dabad0167df7e5d24787b3c4c4f16ff830ac46fbdc0de3b592e32c8",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  }
+ },
+ "execution": "caorui-20261215-a49850",
+ "imported": "2026-12-15",
+ "acceptance": "User authorized completion and normal main update",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "b50ec7fc54e7b8a3ef7a9d5f464eb5e5a2df34bcb9644dc1ed5e7c82988fa810",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "두 손으로 죽도를 올린 검도 보폭. 죽도 끝은 화면 밖으로 잘림. 규칙대로 무기 잘림 재생성 없음."
+  ]
+ }
+}

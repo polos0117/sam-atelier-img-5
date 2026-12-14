@@ -1,0 +1,144 @@
+{
+ "atelier": "samguk",
+ "card": "조예",
+ "faction": "wei",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "조예_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "street_bike_path",
+  "ofam": "outdoor",
+  "item": "od_fisherman_knit",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "side",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "prop",
+  "left": "out",
+  "use": "pop_bite",
+  "legs": "",
+  "gaze": "camera",
+  "time": "morning",
+  "ofree": true,
+  "ofreeFamily": "swimwear",
+  "ofreeSitu": "free",
+  "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a sunny marina jetty — clutches a clear waterproof phone pouch on a lanyard hanging at her chest; long mossy stone steps climbing to the carved gate of a mountain sect — walking down the stairs one step at a time; an editorial photo studio with a seamless backdrop and dramatic lights — raises a camera to her eye to take a photo; a kendo hall — stepping in for a kendo head strike; the Changban Bridge memorial — holds her keepsake in both hands in front of her; overgrown jungle temple ruins — standing",
+  "expr": "soft_smile",
+  "preset": "lookback_raise",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "collector"
+  }
+ },
+ "file": "조예_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Cao Rui of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — sharp judgment and a love of grand palaces, imperial robes heavy with ornament — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (steel blue, black lacquer, ivory white, silver trim and a touch of deep green). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a sunny marina jetty — clutches a clear waterproof phone pouch on a lanyard hanging at her chest; long mossy stone steps climbing to the carved gate of a mountain sect — walking down the stairs one step at a time; an editorial photo studio with a seamless backdrop and dramatic lights — raises a camera to her eye to take a photo; a kendo hall — stepping in for a kendo head strike; the Changban Bridge memorial — holds her keepsake in both hands in front of her; overgrown jungle temple ruins — standing.\nPlace: A heated rooftop lap pool above a modern coastal hotel, in the fixed early-morning light, empty except for her.\nActivity: She has just stepped down beside a strong pool return jet; its stream balloons her light detachable hip wrap outward and reveals the high-leg swimsuit beneath. She lifts her chin proudly as if the little current should give way to her.\nPose: Standing waist-deep in three-quarter front view, her right forearm reaches forward to grasp the lane rope while her left elbow bends beside her waist and her left hand catches the outer corner of the billowing wrap. Both arms remain visible from their shoulders. Feet stay unspecified under water.\nFraming: Vertical knee-up composition with the pool current, the lifted wrap, both hands and her face all readable; camera near water height.\nOutfit family (required): swimwear — any swimwear outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nTemperament: haughty, with a streak of collecting — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): early morning — low clean light, long soft shadows — set your scene at this time.\nOutfit: A fully lined cobalt-blue swimsuit with an asymmetric folded fan-cup bodice, two offset shoulder straps, a narrow side bridge and secure high-leg bottoms, with a detachable pale-coral organza hip wrap. Its inner opaque coverage remains secure while the water current lifts only the outer wrap.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-14",
+ "refDesign": "gpt_free",
+ "record": "records/조예/samguk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "조예",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "조예": {
+    "era": "now",
+    "place": "street_bike_path",
+    "ofam": "outdoor",
+    "treeV": 2,
+    "prop": "",
+    "preset": "lookback_raise",
+    "use": "pop_bite",
+    "posture": "stand",
+    "support": "none",
+    "frame": "chest_up",
+    "body": "side",
+    "head": "over_shoulder",
+    "camera": "eye",
+    "right": "prop",
+    "left": "out",
+    "legs": "",
+    "gaze": "camera",
+    "item": "od_fisherman_knit",
+    "expr": "soft_smile",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "ofree": true,
+    "time": "morning",
+    "ofreeFamily": "swimwear",
+    "ofreeSitu": "free",
+    "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a sunny marina jetty — clutches a clear waterproof phone pouch on a lanyard hanging at her chest; long mossy stone steps climbing to the carved gate of a mountain sect — walking down the stairs one step at a time; an editorial photo studio with a seamless backdrop and dramatic lights — raises a camera to her eye to take a photo; a kendo hall — stepping in for a kendo head strike; the Changban Bridge memorial — holds her keepsake in both hands in front of her; overgrown jungle temple ruins — standing",
+    "temper": {
+     "base": "haughty",
+     "second": "collector"
+    }
+   }
+  }
+ },
+ "generation": {
+  "free_design": {
+   "Place": "A heated rooftop lap pool above a modern coastal hotel, in the fixed early-morning light, empty except for her.",
+   "Activity": "She has just stepped down beside a strong pool return jet; its stream balloons her light detachable hip wrap outward and reveals the high-leg swimsuit beneath. She lifts her chin proudly as if the little current should give way to her.",
+   "Pose": "Standing waist-deep in three-quarter front view, her right forearm reaches forward to grasp the lane rope while her left elbow bends beside her waist and her left hand catches the outer corner of the billowing wrap. Both arms remain visible from their shoulders. Feet stay unspecified under water.",
+   "Framing": "Vertical knee-up composition with the pool current, the lifted wrap, both hands and her face all readable; camera near water height.",
+   "Outfit": "A fully lined cobalt-blue swimsuit with an asymmetric folded fan-cup bodice, two offset shoulder straps, a narrow side bridge and secure high-leg bottoms, with a detachable pale-coral organza hip wrap. Its inner opaque coverage remains secure while the water current lifts only the outer wrap."
+  },
+  "free_prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Cao Rui of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — sharp judgment and a love of grand palaces, imperial robes heavy with ornament — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (steel blue, black lacquer, ivory white, silver trim and a touch of deep green). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a sunny marina jetty — clutches a clear waterproof phone pouch on a lanyard hanging at her chest; long mossy stone steps climbing to the carved gate of a mountain sect — walking down the stairs one step at a time; an editorial photo studio with a seamless backdrop and dramatic lights — raises a camera to her eye to take a photo; a kendo hall — stepping in for a kendo head strike; the Changban Bridge memorial — holds her keepsake in both hands in front of her; overgrown jungle temple ruins — standing.\nPlace: A heated rooftop lap pool above a modern coastal hotel, in the fixed early-morning light, empty except for her.\nActivity: She has just stepped down beside a strong pool return jet; its stream balloons her light detachable hip wrap outward and reveals the high-leg swimsuit beneath. She lifts her chin proudly as if the little current should give way to her.\nPose: Standing waist-deep in three-quarter front view, her right forearm reaches forward to grasp the lane rope while her left elbow bends beside her waist and her left hand catches the outer corner of the billowing wrap. Both arms remain visible from their shoulders. Feet stay unspecified under water.\nFraming: Vertical knee-up composition with the pool current, the lifted wrap, both hands and her face all readable; camera near water height.\nOutfit family (required): swimwear — any swimwear outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nTemperament: haughty, with a streak of collecting — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): early morning — low clean light, long soft shadows — set your scene at this time.\nOutfit: A fully lined cobalt-blue swimsuit with an asymmetric folded fan-cup bodice, two offset shoulder straps, a narrow side bridge and secure high-leg bottoms, with a detachable pale-coral organza hip wrap. Its inner opaque coverage remains secure while the water current lifts only the outer wrap.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "8a13d684b0a51fb5d88ce4fa13105792e226fca20ea9fa27be71980cd73074fe",
+  "reference_source_sha256": "faa4fb9830fc062a6c759bdc6f213ed3d38e70a58da443f98a60e242f25f2a46",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "8d9b5145a2cc8e4abcdaa8f35e4e7f1da95fb62d7ee2027d13b526680afef917",
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "447ce98b58df0254c76d6e203bf6c0693eddc0d7cca1ea98d05a657fd69d13a3",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  }
+ },
+ "execution": "caorui-20261215-a49850",
+ "imported": "2026-12-15",
+ "acceptance": "User authorized completion and normal main update",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "8d9b5145a2cc8e4abcdaa8f35e4e7f1da95fb62d7ee2027d13b526680afef917",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "수영장 레인 줄을 잡고 다른 손으로 얇은 랩을 듦. 물살과 랩의 들림이 보임."
+  ]
+ }
+}

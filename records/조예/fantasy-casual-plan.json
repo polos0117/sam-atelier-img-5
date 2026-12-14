@@ -1,0 +1,420 @@
+{
+ "card": "조예",
+ "world": "fantasy",
+ "seed": 289765766,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:code_geass/latex · situ:sheer_light · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "caorui/index-usage",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "camper_van",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_jewel_chain",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "qt_strand_tuck",
+   "time": "neon",
+   "light": "side",
+   "turn": "",
+   "ostyle": {
+    "material": "embroidery",
+    "wear": "off_shoulder",
+    "acc": "earrings"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "haughty.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 내려다봄",
+    "en": "she has stopped with her chin raised and her shoulders turned a little aside, looking down her nose at them",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_moon_glade",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mg_wand",
+   "use": "wand_flick",
+   "kind": "hold",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "dongtan_offshoulder",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "night",
+   "weather": "rain",
+   "turn": "left",
+   "ostyle": {
+    "material": "w_elven_silk",
+    "layer": "cropped_jacket"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_walk",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_latex__zip_catsuit",
+   "cosplay": {
+    "game": "code_geass",
+    "character": "C.C.",
+    "cut": "latex",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_latex__zip_catsuit",
+     "design": "cosplay.latex.zip_catsuit",
+     "ko": "지퍼 라텍스 캣수트",
+     "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "f_wei_verse",
+   "time": "night",
+   "hair": "hairband",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "haughty.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆에서 턱 들고 어깨 돌림",
+    "en": "she watches from the side with her chin raised and her shoulders turned away from it",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_inkshop",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stride_prop",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "item": "of_trench_suit",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; the open side door of a camper van parked by a lake at night — frames a shot on a smartphone held out in both hands; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — flicks a slender wooden wand; a stage under a painted night sky of crystal stars — walking; a Guan Yu temple — holds her keepsake in both hands in front of her; a riverside cycle path with a parked bicycle — standing; an underwater palace hall behind great glass arches — lifts a small hand lantern to chest height",
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_guandi",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "stand_use",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "stand_relaxed",
+   "gaze": "",
+   "item": "wk_shearling",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "charcoal",
+   "time": "forenoon",
+   "hair": "messy_bun",
+   "spot": "low_small",
+   "turn": "left",
+   "ostyle": {
+    "fit": "oversized",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "cup_peek",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "od_camp_set",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "stillness",
+   "time": "morning",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; the open side door of a camper van parked by a lake at night — frames a shot on a smartphone held out in both hands; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — flicks a slender wooden wand; a stage under a painted night sky of crystal stars — walking; a Guan Yu temple — holds her keepsake in both hands in front of her; a riverside cycle path with a parked bicycle — standing; an underwater palace hall behind great glass arches — lifts a small hand lantern to chest height",
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "st_croc_trench",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "denier": "d40",
+   "time": "golden",
+   "hair": "half_up",
+   "light": "back",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "wear": "layer_peek",
+    "acc": "baseball_cap",
+    "pattern": "plain",
+    "placement": "tonal_layers"
+   },
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_underwater",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "light_check",
+   "use": "lantern_raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "rt_sixties_shift",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "sheer_light",
+   "time": "dusk",
+   "light": "back",
+   "turn": "right",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "layer": "cardigan",
+    "acc": "beret"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  }
+ ]
+}

@@ -1,0 +1,421 @@
+{
+ "card": "조예",
+ "world": "mecha",
+ "seed": 289765767,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:tower_of_god/backless · situ:waist_tied · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "caorui/index-usage",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_raise_3q",
+   "use": "fan_raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_leopard_satin_set",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "day_indoor",
+   "light": "low_warm",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "haughty.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 돌리고 머리 넘김",
+    "en": "she has turned her shoulder to the people around her, chin lifted high, her left hand flicking her hair back over her shoulder",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_hangar",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mc_deck_walk",
+   "use": "",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_cellar_vest",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "tr_lavish_gold",
+   "time": "lamplight",
+   "light": "top",
+   "spot": "left_third",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "wear": "collar_open",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "amuse_parade",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_backless__sundress_backless",
+   "cosplay": {
+    "game": "tower_of_god",
+    "character": "Hwaryun",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_backless__sundress_backless",
+     "design": "resort.sundress_backless",
+     "ko": "등 파인 선드레스",
+     "en": "a backless halter sundress with a short flared hem and espadrilles",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "resort",
+      "item": "sundress_backless"
+     }
+    }
+   },
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "qt_sunbeam_eyes",
+   "time": "golden",
+   "hair": "tucked",
+   "light": "back",
+   "depth": "deep",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 4,
+   "era": "nation",
+   "place": "nation_platform",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "camera_cap",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "ac_running_singlet",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "dawn",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a mirrored labyrinth of endless reflections and soft coloured light — lifts a folding fan open to just below her eyes; a hangar maintenance bay of her world — carries a sleek pilot helmet with a tinted visor low at her side by its rim; an amusement-park parade street lined with spectators — holds a smartphone at chest height; the long stone stairway of Baidicheng above the Yangtze gorge — holds her keepsake at chest height; the wicker basket of a hot-air balloon drifting at sunrise — standing; a floating sky garden of hanging vines and flowering terraces above the clouds — holds a small bouquet at chest height",
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_baidi",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "bench_sit",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_left",
+   "item": "of_shirt_trousers",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "dusk",
+   "weather": "rain",
+   "hair": "down",
+   "view": "foreground",
+   "turn": "right",
+   "ostyle": {
+    "material": "knit",
+    "wear": "half_tuck",
+    "layer": "vest",
+    "acc": "belt"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "반짝이는 것 쪽으로 고개",
+    "en": "her eyes have caught on something small and shiny nearby, her head turning to follow it",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "balloon_basket",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "st_leopard_leather_biker",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "denier": "d80",
+   "time": "neon",
+   "light": "side",
+   "turn": "right",
+   "ostyle": {
+    "wear": "layer_peek",
+    "acc": "earrings",
+    "placement": "tonal_layers"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "heritage",
+   "place": "heritage_filmset",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_cape_coat",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "encounter",
+   "time": "noon",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a mirrored labyrinth of endless reflections and soft coloured light — lifts a folding fan open to just below her eyes; a hangar maintenance bay of her world — carries a sleek pilot helmet with a tinted visor low at her side by its rim; an amusement-park parade street lined with spectators — holds a smartphone at chest height; the long stone stairway of Baidicheng above the Yangtze gorge — holds her keepsake at chest height; the wicker basket of a hot-air balloon drifting at sunrise — standing; a floating sky garden of hanging vines and flowering terraces above the clouds — holds a small bouquet at chest height",
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_skygarden",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_head",
+   "use": "bouquet_hold",
+   "kind": "hold",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "cs_elf_costume_tailored",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "situ": "waist_tied",
+   "time": "overcast",
+   "weather": "autumn",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}

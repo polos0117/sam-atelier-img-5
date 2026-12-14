@@ -1,0 +1,113 @@
+{
+ "atelier": "samguk",
+ "card": "조예",
+ "faction": "wei",
+ "role": "lord",
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "chestnut_brown",
+   "impression": "haughty",
+   "expr": "proud",
+   "skin_tone": "fair",
+   "age": "early_20s",
+   "eye_size": "medium",
+   "eye_tilt": "up",
+   "mark": "mole_eye",
+   "brows": "high_arched",
+   "nose": "upturned",
+   "lips": "soft_medium",
+   "face_shape": "diamond",
+   "eyes": "phoenix"
+  },
+  "silhouette": {
+   "body": "pear_curvy",
+   "hair_color": "peach",
+   "hair": "drill_curls",
+   "bangs": "wispy"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "조예_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Cao Rui of the Romance of the Three Kingdoms, reimagined as an adult woman — the emperor who held back Shu and Wu in her predecessors' shadow.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early twenties — an adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a haughty, untouchable pride — a cool, superior gaze and a proud, straight-backed poise; fair skin; diamond-shaped face with high, sculpted cheekbones and a narrow pointed chin; long phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible, not squinting, outer eye corners lifted; gracefully arched brows; a small nose with an upturned tip; soft medium lips; warm chestnut-brown eyes, not amber or gold; a small beauty mark under one eye.\nBody and hair: pear-shaped and curvaceous — slimmer shoulders over a narrow waist, full rounded hips and thick thighs, a full bust build; glossy spiral drill curls with wispy see-through bangs; peach-blonde hair.\nLegend, carried in her design and bearing: sharp judgment and a love of grand palaces, imperial robes heavy with ornament.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a medieval monarch's regalia — a crown or circlet, an ornate breastplate under a fur-trimmed royal mantle, heraldic embroidery in her faction's colours, a sword of state. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a great crown and a fur-trimmed royal mantle over an ornate breastplate — a ceremonial, regal silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nColours: steel blue, black lacquer, ivory white, silver trim and a touch of jade green.\nSignature item: an imperial jade seal, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a stern northern empire of medieval high fantasy: black-stone citadels with blue banners, iron-shod heavy cavalry, snowy plains and pine forests, a court ruled by strict law, cold blue sigil-magic.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her seal held loosely at her side, a cool, faint smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-14",
+ "record": "records/조예/fantasy.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "조예",
+  "out": "world",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "조예|fantasy": {}
+  },
+  "looks": {
+   "조예|fantasy": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "조예|fantasy": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "execution": "caorui-20261215-a49850",
+ "imported": "2026-12-15",
+ "acceptance": "user selection 5 2 6; commit and main update authorized",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected_world"
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "variant": "ours1",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "dc8af4b8d7bc68fb2f5d9d56ab999d5c25ffd4a1286a67f45a23fe6d195592d4",
+  "prompt_sha256": "580820d7c4709a4990f4a6ac4f1ad2ccd167b49f148bf2c12a1764c4f14ee393",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "selection_number": 2
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "image_sha256": "dc8af4b8d7bc68fb2f5d9d56ab999d5c25ffd4a1286a67f45a23fe6d195592d4",
+  "observations": [
+   "사용자가 세계컷 시트에서 선택한 원본. 성인 여성, 해당 세계의 의상과 배경."
+  ]
+ }
+}
