@@ -1,0 +1,415 @@
+{
+ "card": "원담",
+ "world": "samguk",
+ "seed": 1214122,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:claymore/sheer_robe · situ:strap · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/d5bccb03998b/sundeng/usage,/workspace/scratch/d5bccb03998b/sam-atelier-img-5/records,/workspace/scratch/908bd388ef22/sam-atelier-img-5/records",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    "../d5bccb03998b/sundeng",
+    "../908bd388ef22"
+   ],
+   "cuts": 174
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "night_livehouse",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_out_bustier_skirt",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "tr_heir_sleeves",
+   "time": "lamplight",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "material": "embroidery",
+    "layer": "sheer_robe",
+    "acc": "choker"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_moon_roof",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "behind_head_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "behind_head",
+   "left": "out",
+   "legs": "",
+   "gaze": "up",
+   "item": "festival_chain",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night",
+   "light": "side",
+   "turn": "left",
+   "ostyle": {
+    "layer": "cropped_jacket",
+    "acc": "hair_ribbon"
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.any.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 내밀고 턱 내지름",
+    "en": "her shoulders are hunched forward and her chin thrust out, her whole upper body tense as if about to go off",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_full",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sheer_robe__lg_kimono_robe",
+   "cosplay": {
+    "game": "claymore",
+    "character": "Deneve",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sheer_robe__lg_kimono_robe",
+     "design": "cosplay.sheer_robe.lg_kimono_robe",
+     "ko": "와이드 소매 숏 로브 + 홀터 세트",
+     "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_kimono_robe"
+     }
+    }
+   },
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "wear_robe_tuho",
+   "time": "night",
+   "hair": "half_up",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "travel_lake",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "step_pause",
+   "use": "",
+   "posture": "step_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "hip",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "punk_tartan",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "neon",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the central atrium of a space station — holds her keepsake up beside her face; a busy street market of food stalls and strung bulbs — standing; overgrown jungle temple ruins — lying on her left side; A present-day urban botanical conservatory with a shallow reflecting channel in late-morning light — She tests how a tiny folded paper boat carrying a single purple ribbon floats; the grand staircase of an old castle — carries her keepsake low at her side; A private civilian orbital apartment balcony at golden hour beside a flowering window planter — She has just discovered a folded affection note tucked beneath her breakfast plate; her bedroom — standing and leaning her upper body forward toward the camera from the hips; a pilot ready room beside a hangar — sets a cup down on the surface in front of her; a small live house with a low stage — hugs a striped tub of popcorn against her side; the curved black-tiled roof ridge of a great hall under a huge full moon — standing; a stage under a painted night sky of crystal stars — lying on her left side; terraced tea fields on a misty Sichuan hillside — standing; the grand lobby and staircase of an opera house — walking down the stairs one step at a time; a floating sky garden of hanging vines and flowering terraces above the clouds — standing close to a high shelf or line",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_tea_terrace",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "flower_chin",
+   "left": "flower_chin",
+   "legs": "",
+   "gaze": "camera",
+   "item": "st_croc_trench",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "denier": "d80",
+   "time": "dawn",
+   "light": "back",
+   "turn": "right",
+   "ostyle": {
+    "wear": "layer_peek",
+    "pattern": "quilted"
+   },
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "nation",
+   "place": "nation_field",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "wetsuit_half",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "festival",
+   "time": "overcast",
+   "ofreeRecent": "the central atrium of a space station — holds her keepsake up beside her face; a busy street market of food stalls and strung bulbs — standing; overgrown jungle temple ruins — lying on her left side; A present-day urban botanical conservatory with a shallow reflecting channel in late-morning light — She tests how a tiny folded paper boat carrying a single purple ribbon floats; the grand staircase of an old castle — carries her keepsake low at her side; A private civilian orbital apartment balcony at golden hour beside a flowering window planter — She has just discovered a folded affection note tucked beneath her breakfast plate; her bedroom — standing and leaning her upper body forward toward the camera from the hips; a pilot ready room beside a hangar — sets a cup down on the surface in front of her; a small live house with a low stage — hugs a striped tub of popcorn against her side; the curved black-tiled roof ridge of a great hall under a huge full moon — standing; a stage under a painted night sky of crystal stars — lying on her left side; terraced tea fields on a misty Sichuan hillside — standing; the grand lobby and staircase of an opera house — walking down the stairs one step at a time; a floating sky garden of hanging vines and flowering terraces above the clouds — standing close to a high shelf or line",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "evening_opera",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "hw2_devil_gown",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "fluorescent",
+   "turn": "left",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.stranger.1+sulky.accent",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "돌아서서 손가락으로 따짐 · 소매 꾹 당김 · 볼 부풂",
+    "en": "she has rounded on someone just out of frame, her right hand jabbing a finger at them, her shoulders pushed forward; her left hand tugs her sleeve down hard over her knuckles, her cheeks puffed out",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_skygarden",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "reception_backless",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "morning",
+   "hair": "one_side",
+   "light": "dappled",
+   "spot": "left_third",
+   "ostyle": {
+    "material": "satin",
+    "acc": "pearls"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 내밀고 렌즈를 노려봄",
+    "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+    "expr": "determined"
+   }
+  }
+ ]
+}

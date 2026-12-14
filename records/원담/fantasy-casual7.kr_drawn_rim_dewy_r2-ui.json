@@ -1,0 +1,145 @@
+{
+  "atelier": "samguk",
+  "card": "원담",
+  "faction": "qun",
+  "slot": "casual7",
+  "treeV": 2,
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "원담_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "travel_lake",
+    "ofam": "drape",
+    "item": "toga_mini",
+    "posture": "kneel",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "prop",
+    "left": "lap",
+    "use": "cup_peek",
+    "legs": "",
+    "gaze": "at_prop",
+    "time": "dusk",
+    "evkind": "breakdown",
+    "ofree": true,
+    "ofreeRecent": "the central atrium of a space station — holds her keepsake up beside her face; a busy street market of food stalls and strung bulbs — standing; overgrown jungle temple ruins — lying on her left side; A present-day urban botanical conservatory with a shallow reflecting channel in late-morning light — She tests how a tiny folded paper boat carrying a single purple ribbon floats; the grand staircase of an old castle — carries her keepsake low at her side; A private civilian orbital apartment balcony at golden hour beside a flowering window planter — She has just discovered a folded affection note tucked beneath her breakfast plate; her bedroom — standing and leaning her upper body forward toward the camera from the hips; a pilot ready room beside a hangar — sets a cup down on the surface in front of her; a Korean jjimjilbang hall with heated floors and sleeping mats — standing and leaning her upper body forward toward the camera from the hips; a castle kitchen with a great hearth — wrings out a towel between her hands; an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front; a futuristic spa of white curves and soft light — chest-deep in the water; a penthouse window wall over the city at night — standing; a Three Kingdoms festival street — standing",
+    "expr": "sensual",
+    "preset": "kneel_high_prop",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "fiery",
+      "second": "sulky"
+    }
+  },
+  "file": "원담_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Yuan Tan of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — bitter rivalry, northern golden armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (old gilt yellow, deep navy, ivory white, silver trim and a touch of amber). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a long sword) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the central atrium of a space station — holds her keepsake up beside her face; a busy street market of food stalls and strung bulbs — standing; overgrown jungle temple ruins — lying on her left side; A present-day urban botanical conservatory with a shallow reflecting channel in late-morning light — She tests how a tiny folded paper boat carrying a single purple ribbon floats; the grand staircase of an old castle — carries her keepsake low at her side; A private civilian orbital apartment balcony at golden hour beside a flowering window planter — She has just discovered a folded affection note tucked beneath her breakfast plate; her bedroom — standing and leaning her upper body forward toward the camera from the hips; a pilot ready room beside a hangar — sets a cup down on the surface in front of her; a Korean jjimjilbang hall with heated floors and sleeping mats — standing and leaning her upper body forward toward the camera from the hips; a castle kitchen with a great hearth — wrings out a towel between her hands; an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front; a futuristic spa of white curves and soft light — chest-deep in the water; a penthouse window wall over the city at night — standing; a Three Kingdoms festival street — standing.\nPlace: …\nActivity: …\nPose: …\nFraming: …\nEvent (required — kind: something has just broken down or she has lost her way — a snapped key, a slipped chain, a dead end): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react.\nEvent distance: close (chest-up, waist-up, face-only), cause and reaction both in frame, or wide; contrast this set's other events.\nTemperament: hot-tempered, with a streak of sulky — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): dusk — blue hour, lights coming on — set your scene at this time.\nOutfit: … (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack)\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-14",
+  "record": "records/원담/fantasy-casual7.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "원담",
+    "out": "casual",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 7,
+    "scenes": {
+      "원담": {
+        "era": "now",
+        "place": "travel_lake",
+        "ofam": "drape",
+        "treeV": 2,
+        "prop": "",
+        "preset": "kneel_high_prop",
+        "use": "cup_peek",
+        "posture": "kneel",
+        "support": "none",
+        "frame": "three_quarter",
+        "body": "front_3q",
+        "head": "tilt",
+        "camera": "high",
+        "right": "prop",
+        "left": "lap",
+        "legs": "",
+        "gaze": "at_prop",
+        "item": "toga_mini",
+        "expr": "sensual",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "ofree": true,
+        "evkind": "breakdown",
+        "time": "dusk",
+        "ofreeRecent": "the central atrium of a space station — holds her keepsake up beside her face; a busy street market of food stalls and strung bulbs — standing; overgrown jungle temple ruins — lying on her left side; A present-day urban botanical conservatory with a shallow reflecting channel in late-morning light — She tests how a tiny folded paper boat carrying a single purple ribbon floats; the grand staircase of an old castle — carries her keepsake low at her side; A private civilian orbital apartment balcony at golden hour beside a flowering window planter — She has just discovered a folded affection note tucked beneath her breakfast plate; her bedroom — standing and leaning her upper body forward toward the camera from the hips; a pilot ready room beside a hangar — sets a cup down on the surface in front of her; a Korean jjimjilbang hall with heated floors and sleeping mats — standing and leaning her upper body forward toward the camera from the hips; a castle kitchen with a great hearth — wrings out a towel between her hands; an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front; a futuristic spa of white curves and soft light — chest-deep in the water; a penthouse window wall over the city at night — standing; a Three Kingdoms festival street — standing",
+        "temper": {
+          "base": "fiery",
+          "second": "sulky"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "ec16319e27398baf25cccd1b27e41fe3740bb52624960a7c175aa9272171475a",
+    "ref_sha256": "882d42fae89cae6007e7e2a658277b29595d90da4742e143f3b8ebbb351d05be",
+    "staged_ref_sha256": "c36e86a63680844384834312c03a4595d202ee94ddc97f993d3e2e853edac56f",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "prompt_form": "gpt-structured",
+    "prompt_sha256": "46f1f77f2cfc6dc524c0cdac56262959a68d7753e0387fb12e6ce20f4a73a80b",
+    "retries": [],
+    "free_prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Yuan Tan of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — bitter rivalry, northern golden armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (old gilt yellow, deep navy, ivory white, silver trim and a touch of amber). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a long sword) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the central atrium of a space station — holds her keepsake up beside her face; a busy street market of food stalls and strung bulbs — standing; overgrown jungle temple ruins — lying on her left side; A present-day urban botanical conservatory with a shallow reflecting channel in late-morning light — She tests how a tiny folded paper boat carrying a single purple ribbon floats; the grand staircase of an old castle — carries her keepsake low at her side; A private civilian orbital apartment balcony at golden hour beside a flowering window planter — She has just discovered a folded affection note tucked beneath her breakfast plate; her bedroom — standing and leaning her upper body forward toward the camera from the hips; a pilot ready room beside a hangar — sets a cup down on the surface in front of her; a Korean jjimjilbang hall with heated floors and sleeping mats — standing and leaning her upper body forward toward the camera from the hips; a castle kitchen with a great hearth — wrings out a towel between her hands; an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front; a futuristic spa of white curves and soft light — chest-deep in the water; a penthouse window wall over the city at night — standing; a Three Kingdoms festival street — standing.\nPlace: A quiet riverside ferry landing at dusk, where a short floating boarding pontoon ends at a closed gate and the warm lights of the correct ferry glow far across the water.\nActivity: She has marched confidently onto the wrong pontoon because she held the blank pictogram route map upside down; now a slack gate chain blocks her way. Caught at the instant of recognition, she turns the map over sharply and swivels her body back toward shore with an indignant little pout. The gate, wrong landing and map all explain the mishap.\nPose: Standing mid-turn with both feet on the dry pontoon, she bends her right elbow in front of her torso to turn over the small pictogram map with her right hand; her left arm reaches toward shore with her left palm open in exasperation. She looks toward the distant ferry, not at the camera.\nFraming: Vertical full-body image from the open shore end of the pontoon, with the dead-end gate close beside her and the distant ferry lights visible.\nEvent (required — kind: something has just broken down or she has lost her way — a snapped key, a slipped chain, a dead end): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react.\nEvent distance: close (chest-up, waist-up, face-only), cause and reaction both in frame, or wide; contrast this set's other events.\nTemperament: hot-tempered, with a streak of sulky — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): dusk — blue hour, lights coming on — set your scene at this time.\nOutfit: A persimmon-orange sleeveless folded wrap vest with a deep V neckline and open side waist, paired with charcoal accordion-pleat culotte shorts under two floating translucent side panels and flat leather travel sandals; an original civilian evening outfit, opaque over intimate areas.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+    "free_design": {
+      "Place": "A quiet riverside ferry landing at dusk, where a short floating boarding pontoon ends at a closed gate and the warm lights of the correct ferry glow far across the water.",
+      "Activity": "She has marched confidently onto the wrong pontoon because she held the blank pictogram route map upside down; now a slack gate chain blocks her way. Caught at the instant of recognition, she turns the map over sharply and swivels her body back toward shore with an indignant little pout. The gate, wrong landing and map all explain the mishap.",
+      "Pose": "Standing mid-turn with both feet on the dry pontoon, she bends her right elbow in front of her torso to turn over the small pictogram map with her right hand; her left arm reaches toward shore with her left palm open in exasperation. She looks toward the distant ferry, not at the camera.",
+      "Framing": "Vertical full-body image from the open shore end of the pontoon, with the dead-end gate close beside her and the distant ferry lights visible.",
+      "Outfit": "A persimmon-orange sleeveless folded wrap vest with a deep V neckline and open side waist, paired with charcoal accordion-pleat culotte shorts under two floating translucent side panels and flat leather travel sandals; an original civilian evening outfit, opaque over intimate areas."
+    }
+  },
+  "execution": "sam-yuantan-20261214T2105",
+  "imported": "2026-12-14",
+  "acceptance": "user_approval_2026-11-02",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "ec16319e27398baf25cccd1b27e41fe3740bb52624960a7c175aa9272171475a",
+    "passed": false,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "Closed gate, map and distant ferry make wrong-landing event clear; surroundings rendered with medieval architectural cues.",
+      "No obvious duplicated or disconnected primary arms or legs in the reviewed image.",
+      "Original preserved without regeneration."
+    ],
+    "cause": "Generated interpretation differs from selected appearance, planned wardrobe or setting; retained for user review."
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "atelier": "samguk",
+  "card": "원담",
+  "faction": "qun",
+  "slot": "casual1",
+  "treeV": 2,
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "원담_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "layer": "sheer_robe",
+      "acc": "bangles"
+    },
+    "era": "now",
+    "place": "spa_jjimjil",
+    "ofam": "lingerie",
+    "item": "lg_overbust_corset",
+    "posture": "lean_in",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "low",
+    "right": "lap",
+    "left": "natural",
+    "use": "",
+    "legs": "contrapposto",
+    "gaze": "camera",
+    "turn": "right",
+    "time": "fluorescent",
+    "light": "top",
+    "depth": "flat",
+    "view": "foreground",
+    "wcol": true,
+    "expr": "nostalgic",
+    "preset": "lean_in_low",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "fiery",
+      "second": "sulky"
+    },
+    "reaction": {
+      "id": "fiery.face.2",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "눈 이글 · 이 드러냄",
+      "en": "her eyes blaze and her teeth are bared, her shoulders bunched tight with impatience",
+      "expr": "determined"
+    }
+  },
+  "file": "원담_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Yuan Tan of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — bitter rivalry, northern golden armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (old gilt yellow, deep navy, ivory white, silver trim and a touch of amber). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a long sword) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a Korean jjimjilbang hall with heated floors and sleeping mats\nTime of day: cool white overhead light, flat and bright; flat white light with crisp edges, no warm glow.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: an overbust corset with a sweetheart top edge and matching high-waisted lingerie briefs; styled with a sheer chiffon robe falling open over it and a few thin stacked bangles on one wrist\nWorld colours: this everyday outfit takes the colour combination of her outfit in the attached image — old gilt yellow, deep navy, ivory white, silver trim and a touch of amber: its first, base colour as the outfit's main colour, the other colours on the secondary pieces and any metal or accent only as small accents. It stays an everyday outfit in those colours, not the costume.\nPOSTURE: standing and leaning her upper body forward toward the camera from the hips, her back gently arched and her shoulders lowered toward the viewer, as if leaning in close.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera slightly below, looking up at her; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests on her knee — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nLEGS: weight on one leg, the other knee softly bent.\nREACTION: her eyes blaze and her teeth are bared, her shoulders bunched tight with impatience. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nWORLD CUT: SCENE's World colours line is the one exception to the rules above that keep the attached image's palette out of the clothes — follow it exactly, on the everyday outfit SCENE names; the attached image's garment, armor, regalia, ornaments and mecha plates still stay behind, and the outfit is never restyled into armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-14",
+  "record": "records/원담/fantasy-casual1.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "원담",
+    "out": "casual",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 1,
+    "scenes": {
+      "원담": {
+        "era": "now",
+        "place": "spa_jjimjil",
+        "ofam": "lingerie",
+        "treeV": 2,
+        "prop": "",
+        "preset": "lean_in_low",
+        "use": "",
+        "posture": "lean_in",
+        "support": "none",
+        "frame": "full_body",
+        "body": "front_3q",
+        "head": "tilt",
+        "camera": "low",
+        "right": "lap",
+        "left": "natural",
+        "legs": "contrapposto",
+        "gaze": "camera",
+        "item": "lg_overbust_corset",
+        "expr": "nostalgic",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "time": "fluorescent",
+        "light": "top",
+        "depth": "flat",
+        "view": "foreground",
+        "turn": "right",
+        "ostyle": {
+          "layer": "sheer_robe",
+          "acc": "bangles"
+        },
+        "wcol": true,
+        "temper": {
+          "base": "fiery",
+          "second": "sulky"
+        },
+        "reaction": {
+          "id": "fiery.face.2",
+          "sit": "camera",
+          "lead": "base",
+          "gap": false,
+          "ko": "눈 이글 · 이 드러냄",
+          "en": "her eyes blaze and her teeth are bared, her shoulders bunched tight with impatience",
+          "expr": "determined"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "3da88038427d353d9f0167f6ca63f2a4ba9d48be49774c16b2c362be50a49529",
+    "ref_sha256": "882d42fae89cae6007e7e2a658277b29595d90da4742e143f3b8ebbb351d05be",
+    "staged_ref_sha256": "c36e86a63680844384834312c03a4595d202ee94ddc97f993d3e2e853edac56f",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "prompt_form": "gpt-structured",
+    "prompt_sha256": "e0b11610442bd79fadc8da1c402598dfbba02c3dc70a74aa5201dae30fde029a",
+    "retries": []
+  },
+  "execution": "sam-yuantan-20261214T2105",
+  "imported": "2026-12-14",
+  "acceptance": "user_approval_2026-11-02",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "3da88038427d353d9f0167f6ca63f2a4ba9d48be49774c16b2c362be50a49529",
+    "passed": true,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "Sauna, corset outfit and forward lean visible.",
+      "No obvious duplicated or disconnected primary arms or legs in the reviewed image.",
+      "Original preserved without regeneration."
+    ],
+    "cause": ""
+  }
+}

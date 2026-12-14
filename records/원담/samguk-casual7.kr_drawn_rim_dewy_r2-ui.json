@@ -1,0 +1,157 @@
+{
+  "atelier": "samguk",
+  "card": "원담",
+  "faction": "qun",
+  "slot": "casual7",
+  "treeV": 2,
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "원담_samguk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "evening_opera",
+    "ofam": "halloween",
+    "item": "hw2_devil_gown",
+    "posture": "stair_down",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "down",
+    "turn": "left",
+    "time": "fluorescent",
+    "expr": "proud",
+    "preset": "stair_down_env",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "temper": {
+      "base": "fiery",
+      "second": "sulky"
+    },
+    "reaction": {
+      "id": "fiery.stranger.1+sulky.accent",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "돌아서서 손가락으로 따짐 · 소매 꾹 당김 · 볼 부풂",
+      "en": "she has rounded on someone just out of frame, her right hand jabbing a finger at them, her shoulders pushed forward; her left hand tugs her sleeve down hard over her knuckles, her cheeks puffed out",
+      "expr": "mildly_annoyed"
+    }
+  },
+  "file": "원담_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Yuan Tan of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — bitter rivalry, northern golden armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (old gilt yellow, deep navy, ivory white, silver trim and a touch of amber). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a long sword) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: the grand lobby and staircase of an opera house\nTime of day: cool white overhead light, flat and bright; flat white light with crisp edges, no warm glow.\nOutfit: a she-devil costume cut as a floor-length gown with a high side slit — glossy red, small curved horns and a pointed tail\nPOSTURE: walking down the stairs one step at a time, her front foot reaching for the next step.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nREACTION: she has rounded on someone just out of frame, her right hand jabbing a finger at them, her shoulders pushed forward; her left hand tugs her sleeve down hard over her knuckles, her cheeks puffed out. Each arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-14",
+  "record": "records/원담/samguk-casual7.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "원담",
+    "out": "casual",
+    "world": "samguk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 7,
+    "scenes": {
+      "원담": {
+        "era": "now",
+        "place": "evening_opera",
+        "ofam": "halloween",
+        "treeV": 2,
+        "prop": "",
+        "preset": "stair_down_env",
+        "use": "",
+        "posture": "stair_down",
+        "support": "none",
+        "frame": "environmental",
+        "body": "front_3q",
+        "head": "turn_side",
+        "camera": "eye",
+        "right": "natural",
+        "left": "natural",
+        "legs": "",
+        "gaze": "down",
+        "item": "hw2_devil_gown",
+        "expr": "proud",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "3:2",
+        "unlocked": [],
+        "time": "fluorescent",
+        "turn": "left",
+        "ostyle": {
+          "pattern": "plain"
+        },
+        "temper": {
+          "base": "fiery",
+          "second": "sulky"
+        },
+        "reaction": {
+          "id": "fiery.stranger.1+sulky.accent",
+          "sit": "stranger",
+          "lead": "base",
+          "gap": false,
+          "ko": "돌아서서 손가락으로 따짐 · 소매 꾹 당김 · 볼 부풂",
+          "en": "she has rounded on someone just out of frame, her right hand jabbing a finger at them, her shoulders pushed forward; her left hand tugs her sleeve down hard over her knuckles, her cheeks puffed out",
+          "expr": "mildly_annoyed"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "size": [
+      1536,
+      1024
+    ],
+    "png_sha256": "33d05ee8d9938bd6ef8ed551b7a1549fc90f96d710bf4174a3369ce0789e7e2d",
+    "ref_sha256": "0c0462ef94f955c55bd7a7c6f775c949d95f2495de26f817d2adaa8fcc18e718",
+    "staged_ref_sha256": "0838b81d9ed995d72d49d902705356a5c220dbd420daa209838a9ad4cb410834",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "prompt_form": "gpt-structured",
+    "prompt_sha256": "86198940de22bafb5c0f4ffed26cf589ef9ff1ea9822436013eeaa61eef216c4",
+    "retries": []
+  },
+  "execution": "sam-yuantan-20261214T2105",
+  "imported": "2026-12-14",
+  "acceptance": "user_approval_2026-11-02",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "33d05ee8d9938bd6ef8ed551b7a1549fc90f96d710bf4174a3369ce0789e7e2d",
+    "passed": true,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "Opera stair setting, demon costume and accusatory gesture visible.",
+      "No obvious duplicated or disconnected primary arms or legs in the reviewed image.",
+      "Original preserved without regeneration."
+    ],
+    "cause": ""
+  }
+}

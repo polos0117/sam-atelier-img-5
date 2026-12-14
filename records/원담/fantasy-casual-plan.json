@@ -1,0 +1,423 @@
+{
+ "card": "원담",
+ "world": "fantasy",
+ "seed": 1214123,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:overwatch/cutout_dress · situ:wet · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/d5bccb03998b/sundeng/usage,/workspace/scratch/d5bccb03998b/sam-atelier-img-5/records,/workspace/scratch/908bd388ef22/sam-atelier-img-5/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    "../d5bccb03998b/sundeng",
+    "../908bd388ef22"
+   ],
+   "cuts": 174
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "spa_jjimjil",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_low",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "lap",
+   "left": "natural",
+   "legs": "contrapposto",
+   "gaze": "camera",
+   "item": "lg_overbust_corset",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "fluorescent",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "turn": "right",
+   "ostyle": {
+    "layer": "sheer_robe",
+    "acc": "bangles"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.face.2",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈 이글 · 이 드러냄",
+    "en": "her eyes blaze and her teeth are bared, her shoulders bunched tight with impatience",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_kitchen",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_lean_use",
+   "use": "towel_wring",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "hoodie_shorts",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "day_indoor",
+   "light": "side",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "material": "w_handspun",
+    "wear": "off_shoulder"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.familiar.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 웅크려 몰아치듯",
+    "en": "she hunches over her task with her shoulders bunched, going at it faster than it needs",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_cutout_dress__cutout_mini",
+   "cosplay": {
+    "game": "overwatch",
+    "character": "Torbjörn",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_cutout_dress__cutout_mini",
+     "design": "evening.cutout_mini",
+     "ko": "컷아웃 미니",
+     "en": "a cut-out mini dress",
+     "features": [
+      "act_evening",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "cutout_mini"
+     }
+    }
+   },
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "tr_heir_likeness",
+   "time": "lamplight",
+   "hair": "messy_bun",
+   "light": "low_warm",
+   "spot": "low_small",
+   "depth": "deep",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw2_wolf_sculpt",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "wet",
+   "time": "day_indoor",
+   "hair": "side_tail",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "front",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "moment": "mirror_palm",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "evening_penthouse",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_wall",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "visual_kei",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "gift_wrap.lipstick",
+   "time": "night",
+   "hair": "hairband",
+   "light": "top",
+   "depth": "flat",
+   "view": "glass",
+   "turn": "",
+   "ostyle": {
+    "acc": "square_glasses"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_tower",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "lantern_carry",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "club_cutout",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the central atrium of a space station — holds her keepsake up beside her face; a busy street market of food stalls and strung bulbs — standing; overgrown jungle temple ruins — lying on her left side; A present-day urban botanical conservatory with a shallow reflecting channel in late-morning light — She tests how a tiny folded paper boat carrying a single purple ribbon floats; the grand staircase of an old castle — carries her keepsake low at her side; A private civilian orbital apartment balcony at golden hour beside a flowering window planter — She has just discovered a folded affection note tucked beneath her breakfast plate; her bedroom — standing and leaning her upper body forward toward the camera from the hips; a pilot ready room beside a hangar — sets a cup down on the surface in front of her; a Korean jjimjilbang hall with heated floors and sleeping mats — standing and leaning her upper body forward toward the camera from the hips; a castle kitchen with a great hearth — wrings out a towel between her hands; an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front; a futuristic spa of white curves and soft light — chest-deep in the water; a penthouse window wall over the city at night — standing; a Three Kingdoms festival street — standing",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "travel_lake",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_high_prop",
+   "use": "cup_peek",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "toga_mini",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "breakdown",
+   "time": "dusk",
+   "ofreeRecent": "the central atrium of a space station — holds her keepsake up beside her face; a busy street market of food stalls and strung bulbs — standing; overgrown jungle temple ruins — lying on her left side; A present-day urban botanical conservatory with a shallow reflecting channel in late-morning light — She tests how a tiny folded paper boat carrying a single purple ribbon floats; the grand staircase of an old castle — carries her keepsake low at her side; A private civilian orbital apartment balcony at golden hour beside a flowering window planter — She has just discovered a folded affection note tucked beneath her breakfast plate; her bedroom — standing and leaning her upper body forward toward the camera from the hips; a pilot ready room beside a hangar — sets a cup down on the surface in front of her; a Korean jjimjilbang hall with heated floors and sleeping mats — standing and leaning her upper body forward toward the camera from the hips; a castle kitchen with a great hearth — wrings out a towel between her hands; an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front; a futuristic spa of white curves and soft light — chest-deep in the water; a penthouse window wall over the city at night — standing; a Three Kingdoms festival street — standing",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_festival",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gardener_set",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "morning",
+   "hair": "half_up",
+   "turn": "front",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "layer": "vest",
+    "acc": "hair_ribbon"
+   },
+   "moment": "bubbles_float",
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 내밀고 렌즈를 노려봄",
+    "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+    "expr": "determined"
+   }
+  }
+ ]
+}

@@ -1,0 +1,415 @@
+{
+ "card": "원담",
+ "world": "mecha",
+ "seed": 1214124,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:xxxholic/sheer_robe · situ:sheer_light · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/d5bccb03998b/sundeng/usage,/workspace/scratch/d5bccb03998b/sam-atelier-img-5/records,/workspace/scratch/908bd388ef22/sam-atelier-img-5/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [
+    "../d5bccb03998b/sundeng",
+    "../908bd388ef22"
+   ],
+   "cuts": 174
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_waist",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "knit_lingerie",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "qt_whisper",
+   "time": "lamplight",
+   "light": "top",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "hair_clip"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "sulky.ev.2",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 입 삐죽",
+    "en": "her cheeks are puffed and her lower lip pushed out in a pout, even in the middle of it",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_orbit_berth",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_flip",
+   "use": "",
+   "posture": "float_flip",
+   "support": "zero_g",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "esports_jersey",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "tr_heir_portrait",
+   "hair": "hairband",
+   "turn": "",
+   "ostyle": {
+    "acc": "hair_scarf"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "상체 확 · 이 드러냄",
+    "en": "she has jerked her whole upper body toward it with her shoulders bunched and her teeth bared",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "home_living",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_sheer_robe__lg_feather_robe",
+   "cosplay": {
+    "game": "xxxholic",
+    "character": "Ame-Warashi",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sheer_robe__lg_feather_robe",
+     "design": "cosplay.sheer_robe.lg_feather_robe",
+     "ko": "깃털 트림 숏 로브 + 새틴 세트",
+     "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_feather_robe"
+     }
+    }
+   },
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "sheer_light",
+   "time": "golden",
+   "weather": "autumn",
+   "light": "back",
+   "turn": "front",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_museum",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "specs_peek",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "st_leopard_leather_biker",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "fluorescent",
+   "hair": "down",
+   "turn": "left",
+   "ostyle": {
+    "wear": "layer_peek",
+    "placement": "contrast_trim"
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "home_bath",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sideways_lookback",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "disco_halter",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "day_indoor",
+   "hair": "tied",
+   "light": "side",
+   "ostyle": {
+    "material": "corduroy",
+    "wear": "belted",
+    "fit": "tailored",
+    "layer": "cardigan"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "studio_art",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chin_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "chin_table",
+   "left": "out",
+   "legs": "",
+   "gaze": "window",
+   "item": "hw2_bat_sculpt",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "forenoon",
+   "ofreeRecent": "the central atrium of a space station — holds her keepsake up beside her face; a busy street market of food stalls and strung bulbs — standing; overgrown jungle temple ruins — lying on her left side; A present-day urban botanical conservatory with a shallow reflecting channel in late-morning light — She tests how a tiny folded paper boat carrying a single purple ribbon floats; the grand staircase of an old castle — carries her keepsake low at her side; A private civilian orbital apartment balcony at golden hour beside a flowering window planter — She has just discovered a folded affection note tucked beneath her breakfast plate; her bedroom — standing and leaning her upper body forward toward the camera from the hips; a pilot ready room beside a hangar — sets a cup down on the surface in front of her; a circus tent ring under a striped canopy — dropping into a curtain-call curtsy; a narrow crew sleeping berth of an orbital station of her world — floating upside down in weightlessness relative to the camera; her living room with a deep sofa — lying on her front; a present-day museum gallery of Three Kingdoms relics — lowers a pair of thin-framed glasses she is wearing slightly with one finger to look over the top; a bright bathroom with a mirror — seated sideways on a stool or bench; a mirrored labyrinth of endless reflections and soft coloured light — standing",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 7,
+   "era": "nation",
+   "place": "nation_orbit_berth",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_curl",
+   "use": "",
+   "posture": "float_curl",
+   "support": "zero_g",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_kaftan_short",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "celebration",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the central atrium of a space station — holds her keepsake up beside her face; a busy street market of food stalls and strung bulbs — standing; overgrown jungle temple ruins — lying on her left side; A present-day urban botanical conservatory with a shallow reflecting channel in late-morning light — She tests how a tiny folded paper boat carrying a single purple ribbon floats; the grand staircase of an old castle — carries her keepsake low at her side; A private civilian orbital apartment balcony at golden hour beside a flowering window planter — She has just discovered a folded affection note tucked beneath her breakfast plate; her bedroom — standing and leaning her upper body forward toward the camera from the hips; a pilot ready room beside a hangar — sets a cup down on the surface in front of her; a circus tent ring under a striped canopy — dropping into a curtain-call curtsy; a narrow crew sleeping berth of an orbital station of her world — floating upside down in weightlessness relative to the camera; her living room with a deep sofa — lying on her front; a present-day museum gallery of Three Kingdoms relics — lowers a pair of thin-framed glasses she is wearing slightly with one finger to look over the top; a bright bathroom with a mirror — seated sideways on a stool or bench; a mirrored labyrinth of endless reflections and soft coloured light — standing",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_white_fox_shrug",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "yarn_tangle",
+   "time": "lamplight",
+   "light": "low_warm",
+   "spot": "right_third",
+   "ostyle": {
+    "fit": "bodycon"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.face.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈 이글 · 이 드러냄",
+    "en": "her eyes blaze and her teeth are bared, her shoulders bunched tight with impatience",
+    "expr": "determined"
+   }
+  }
+ ]
+}
