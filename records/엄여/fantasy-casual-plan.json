@@ -1,0 +1,422 @@
+{
+ "card": "엄여",
+ "world": "fantasy",
+ "seed": 42,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:the_king_of_fighters_2002/sheer_robe · situ:sleeves_up · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/988544d84480/yanyu/usage",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "home_bath",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_balconette_bikini",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "lamplight",
+   "hair": "one_side",
+   "light": "side",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "acc": "wide_hat"
+   },
+   "moment": "foam_crown",
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "bold.camera.4+defiant.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 살짝 젖히고 거만한 웃음 · 허리에 손 · 팔꿈치 툭",
+    "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back; her right hand is cocked on her hip, the elbow jutting out",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_fix",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "offshoulder_knit",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d80",
+   "event": "qt_snowflake_lashes",
+   "time": "dusk",
+   "hair": "hairband",
+   "turn": "",
+   "ostyle": {
+    "acc": "pearls"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_lookback",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sheer_robe__lg_kimono_robe",
+   "cosplay": {
+    "game": "the_king_of_fighters_2002",
+    "character": "Vanessa",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_sheer_robe__lg_kimono_robe",
+     "design": "cosplay.sheer_robe.lg_kimono_robe",
+     "ko": "와이드 소매 숏 로브 + 홀터 세트",
+     "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_kimono_robe"
+     }
+    }
+   },
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "wear_robe_sandal",
+   "time": "day_indoor",
+   "spot": "right_third",
+   "depth": "deep",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "bold.face.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 휙 · 자신만만한 웃음",
+    "en": "she has tossed her head with a wide, cocky grin, her eyebrows raised in a challenge",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "spa_hammam",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lounger_drink",
+   "use": "polish_dry",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "legs_extended",
+   "gaze": "camera",
+   "item": "sw_techwear_shell",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "charcoal_mustard",
+   "situ": "sleeves_up",
+   "time": "fluorescent",
+   "light": "top",
+   "spot": "low_small",
+   "turn": "right",
+   "ostyle": {
+    "material": "leather",
+    "wear": "sleeves_up",
+    "fit": "cropped",
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "moment": "mirror_palm",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "bold.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 정면 · 턱 듦 · 활짝",
+    "en": "she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_jungle_ruins",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw2_spider_gown",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "overcast",
+   "weather": "snow",
+   "light": "back",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "placement": "contrast_trim"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "턱 내밀고 마주 노려봄",
+    "en": "her chin juts out and she stares straight back, her brows drawn hard",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 6,
+   "era": "nation",
+   "place": "nation_inn",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "painter_dungaree",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "rush",
+   "time": "lamplight",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a misty enchanted garden of moss — perched on a ledge or edge; a PC-bang gaming booth — standing; a ship laundry deck — standing; a high arched stone bridge over a canal of an old water town in fine rain — standing at a waist-high railing or sill; the wicker basket of a hot-air balloon drifting at sunrise — holds her keepsake up beside her face; a Three Kingdoms film-set street — holds her keepsake up beside her face; a sunny garden lawn with a low picket fence and a bench — carries her keepsake low at her side; a restored wooden plank road bolted to a sheer cliff in Sichuan — perched on a ledge or edge; a bright bathroom with a mirror — standing and leaning her upper body forward toward the camera from the hips; a castle bathhouse with a stone pool — wrings out a towel between her hands; an editorial photo studio with a seamless backdrop and dramatic lights — lying on her left side; a domed marble hammam with warm stone slabs and brass bowls — holds a small bottle of nail polish; overgrown jungle temple ruins — standing; a Three Kingdoms festival street — holds a gourd-shaped wine flask on a red cord by its cord at chest height",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "heritage_studio",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "ff_hide",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_left",
+   "item": "emo",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "fluorescent",
+   "ofreeRecent": "a misty enchanted garden of moss — perched on a ledge or edge; a PC-bang gaming booth — standing; a ship laundry deck — standing; a high arched stone bridge over a canal of an old water town in fine rain — standing at a waist-high railing or sill; the wicker basket of a hot-air balloon drifting at sunrise — holds her keepsake up beside her face; a Three Kingdoms film-set street — holds her keepsake up beside her face; a sunny garden lawn with a low picket fence and a bench — carries her keepsake low at her side; a restored wooden plank road bolted to a sheer cliff in Sichuan — perched on a ledge or edge; a bright bathroom with a mirror — standing and leaning her upper body forward toward the camera from the hips; a castle bathhouse with a stone pool — wrings out a towel between her hands; an editorial photo studio with a seamless backdrop and dramatic lights — lying on her left side; a domed marble hammam with warm stone slabs and brass bowls — holds a small bottle of nail polish; overgrown jungle temple ruins — standing; a Three Kingdoms festival street — holds a gourd-shaped wine flask on a red cord by its cord at chest height",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_festival",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dongtan_turtleneck_pencil",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "tr_outlaw_pickpocket",
+   "time": "golden",
+   "hair": "hat",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "layer": "cardigan",
+    "acc": "hair_ribbon"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}

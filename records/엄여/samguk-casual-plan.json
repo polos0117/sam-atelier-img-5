@@ -1,0 +1,417 @@
+{
+ "card": "엄여",
+ "world": "samguk",
+ "seed": 41,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:omniscient_reader/cutout_dress · situ:strap · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/988544d84480/yanyu/usage",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "water_waterfall",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_dive_zip_high",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "wear_rash_zip",
+   "time": "dusk",
+   "hair": "one_side",
+   "spot": "left_third",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "material": "glossy_swim"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "bold.face.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 휙 · 자신만만한 웃음",
+    "en": "she has tossed her head with a wide, cocky grin, her eyebrows raised in a challenge",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_horizon",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "soft_tank_shorts",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "tr_outlaw_toast",
+   "time": "golden",
+   "hair": "tucked",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "layer": "boyfriend_shirt"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 턱 내밀어 맞섬",
+    "en": "she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sideways_lookback",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_cutout_dress__pt_cutout_mini",
+   "cosplay": {
+    "game": "omniscient_reader",
+    "character": "Han Sooyoung",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__pt_cutout_mini",
+     "design": "party.pt_cutout_mini",
+     "ko": "사이드 컷아웃 미니",
+     "en": "a fitted mini dress with small side cutouts and pointed heels",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_cutout_mini"
+     }
+    }
+   },
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night",
+   "weather": "rain",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_tower",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_glove_veil",
+   "expr": "pout_kiss",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "dawn",
+   "ofreeRecent": "a misty enchanted garden of moss — perched on a ledge or edge; a PC-bang gaming booth — standing; a ship laundry deck — standing; a high arched stone bridge over a canal of an old water town in fine rain — standing at a waist-high railing or sill; the wicker basket of a hot-air balloon drifting at sunrise — holds her keepsake up beside her face; a Three Kingdoms film-set street — holds her keepsake up beside her face; a sunny garden lawn with a low picket fence and a bench — carries her keepsake low at her side; a restored wooden plank road bolted to a sheer cliff in Sichuan — perched on a ledge or edge; a rocky waterfall pool under green trees — chest-deep in the water; inside a general's command tent — sitting on the ground; a stage under a painted night sky of crystal stars — seated sideways on a stool or bench; a sunlit white marble temple — standing; a rooftop drying terrace with laundry lines overhead — holding a side plank on a mat; a hanfu photo studio with costume racks — standing",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "sports_track",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "boubou_flow",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "breakdown",
+   "time": "neon",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a misty enchanted garden of moss — perched on a ledge or edge; a PC-bang gaming booth — standing; a ship laundry deck — standing; a high arched stone bridge over a canal of an old water town in fine rain — standing at a waist-high railing or sill; the wicker basket of a hot-air balloon drifting at sunrise — holds her keepsake up beside her face; a Three Kingdoms film-set street — holds her keepsake up beside her face; a sunny garden lawn with a low picket fence and a bench — carries her keepsake low at her side; a restored wooden plank road bolted to a sheer cliff in Sichuan — perched on a ledge or edge; a rocky waterfall pool under green trees — chest-deep in the water; inside a general's command tent — sitting on the ground; a stage under a painted night sky of crystal stars — seated sideways on a stool or bench; a sunlit white marble temple — standing; a rooftop drying terrace with laundry lines overhead — holding a side plank on a mat; a hanfu photo studio with costume racks — standing",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "ceramic_plate",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "neon_lime",
+   "time": "noon",
+   "light": "side",
+   "turn": "right",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain",
+    "placement": "tonal_layers"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "bold.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+    "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "drying_terrace",
+   "ofam": "active",
+   "item": "tennis_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "side_plank_full",
+   "use": "",
+   "posture": "side_plank",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "color": "pop",
+   "shade": "white_red",
+   "event": "wear_racket_strings",
+   "time": "overcast",
+   "spot": "left_third",
+   "turn": "",
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "cropped",
+    "layer": "waist_tied",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "bold.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "온몸 실어 어깨 폄",
+    "en": "she leans into it with her whole weight, shoulders squared and jaw set",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_studio",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lip",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "lip_touch",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "one_shoulder_satin",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "lamplight",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "fit": "tailored",
+    "acc": "earrings"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}

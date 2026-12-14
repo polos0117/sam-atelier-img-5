@@ -1,0 +1,127 @@
+{
+ "atelier": "samguk",
+ "card": "엄여",
+ "faction": "qun",
+ "role": "general",
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "rose",
+   "impression": "icy",
+   "expr": "confident",
+   "skin_tone": "golden_tan",
+   "age": "early_20s",
+   "eye_size": "medium",
+   "eye_tilt": "down",
+   "mark": "freckles",
+   "brows": "straight_thin",
+   "nose": "high_bridge",
+   "lips": "soft_medium",
+   "face_shape": "round",
+   "eyes": "round_large",
+   "eye_detail": "long_lashes"
+  },
+  "silhouette": {
+   "body": "petite_voluptuous",
+   "hair_color": "strawberry_blonde",
+   "hair": "braids",
+   "bangs": "none",
+   "parting": "none"
+  },
+  "sil": "riding_habit",
+  "outfit_detail": [
+   "feather_epaulettes",
+   "sweetheart"
+  ]
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "엄여_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Yan Yu of the Romance of the Three Kingdoms, reimagined as an adult woman — Yan Baihu's sibling who faced Sun Ce in Wu commandery.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early twenties — an adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: an icy, cold beauty — piercing, emotionless eyes; light warm-beige skin with a golden undertone; softly rounded adult face with gentle cheekbones and a defined chin; round, open eyes, outer eye corners turned down, long, thick lashes; thin straight brows; a slim nose with a high, refined bridge; soft medium lips; rose-pink eyes; a dusting of freckles across nose and cheeks.\nBody and hair: petite and short in stature yet voluptuous — a very full, heavy bust, a narrow waist and generously rounded hips on a small, compact frame, with realistic thighs and legs build; long braids with no bangs, forehead bare and no visible parting; strawberry-blonde hair.\nLegend, carried in her design and bearing: local warlord pride, rough armor.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a knight-champion's armor — articulated plate with a heraldic tabard in her faction's colours, a plumed helm or circlet, a battle cape, her weapon at hand. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a plumed riding hat, a fitted short riding jacket and a long split riding skirt over tall boots — crisp above, long and split below. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: feathered epaulettes; a gold-filigree sweetheart neckline.\nColours: lake jade-teal, reed green, river-stone grey, copper trim and a touch of rust brown, with small accents of undyed linen white and bamboo green (her years as a recluse).\nSignature item: a short spear, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: the shattered realms of medieval high fantasy, an age of rival warlords after a fallen empire: a ruined imperial capital, mercenary camps, border keeps, outlaw marches and wild southern jungles, dark violet battle-magic.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her weapon resting on her shoulder, a confident smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-14",
+ "variant": 2,
+ "record": "records/엄여/fantasy.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "엄여",
+  "out": "world",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "엄여|fantasy": {}
+  },
+  "looks": {
+   "엄여|fantasy": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "엄여|fantasy": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "24025bbca8f1ff428462818b647067a1d56695b0572f9ad33736d4c074c74285",
+  "variant": "ours2",
+  "design": "ours",
+  "prompt_file": "pack/fantasy-prompt2.txt",
+  "prompt_sha256": "091c0549a377869400120b386a16a38d478e04d4b690359696916eb237517226",
+  "retries": [],
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "en-prompt"
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "성인 여성 한 명, 두 팔과 두 다리, 세계별 배경과 전신 확인.",
+   "인물이 지시문의 화면 높이 약 4/5보다 크게 배치됨."
+  ],
+  "cause": "구도 또는 실루엣의 지시문 대비 차이를 기록하며 생성 결과를 보존함.",
+  "image_sha256": "24025bbca8f1ff428462818b647067a1d56695b0572f9ad33736d4c074c74285"
+ },
+ "execution": "sam-yanyu-20261214-988544",
+ "imported": "2026-12-14",
+ "acceptance": "User selected samguk 3 / fantasy 4 / mecha 3; commit and normal push authorized.",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected",
+  "selection": 4
+ }
+}
