@@ -1,0 +1,164 @@
+{
+  "atelier": "samguk",
+  "card": "손등",
+  "faction": "wu",
+  "slot": "casual6",
+  "treeV": 2,
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "손등_samguk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "wear": "sleeves_up",
+      "fit": "cropped",
+      "acc": "beret"
+    },
+    "era": "fantasy",
+    "place": "fx_ballroom",
+    "ofam": "subculture",
+    "item": "steampunk",
+    "posture": "lean_counter",
+    "support": "none",
+    "frame": "full_body",
+    "body": "rear_3q",
+    "head": "turn_side",
+    "camera": "eye",
+    "right": "natural",
+    "left": "down",
+    "use": "",
+    "legs": "stand_relaxed",
+    "gaze": "down",
+    "time": "day_indoor",
+    "hair": "down",
+    "light": "side",
+    "color": "neutral",
+    "shade": "stone",
+    "expr": "curious",
+    "preset": "counter_rear",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "gentle",
+      "second": "caring"
+    },
+    "reaction": {
+      "id": "gentle.stranger.2",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+      "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+      "expr": "soft_smile"
+    }
+  },
+  "file": "손등_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Sun Deng of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — benevolence and gentle grace, princely robes — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (vermilion, river teal, black lacquer, silver trim and a touch of pearl white). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: a chandelier ballroom at a masquerade\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nHair: her hair let down loose over her shoulders — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: steampunk — a brocade underbust corset belt over a blouse, a short bustle skirt and brass goggles — in pale stone beige; the outfit colour reads clearly at first glance; styled with sleeves pushed up to the elbows, a slightly cropped cut and a soft beret tilted to one side\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters away from the camera; head turned to the side; camera at her eye level; her shoulders, chest and hips turn away from the camera together, no twist at the waist; her chest stays turned away.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — her far arm, on the image's right side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEFT HAND: her own left arm hangs relaxed at her side — her near arm, on the image's left side toward the camera.\nLEGS: weight even on both legs.\nREACTION: she has turned her shoulders aside to make room for others, her head tilted in welcome. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: softly plush and curvy — a full bust, a soft, gently rounded tummy, wide soft hips and full thighs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-14",
+  "record": "records/손등/samguk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "손등",
+    "out": "casual",
+    "world": "samguk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 6,
+    "scenes": {
+      "손등": {
+        "era": "fantasy",
+        "place": "fx_ballroom",
+        "ofam": "subculture",
+        "treeV": 2,
+        "prop": "",
+        "preset": "counter_rear",
+        "use": "",
+        "posture": "lean_counter",
+        "support": "none",
+        "frame": "full_body",
+        "body": "rear_3q",
+        "head": "turn_side",
+        "camera": "eye",
+        "right": "natural",
+        "left": "down",
+        "legs": "stand_relaxed",
+        "gaze": "down",
+        "item": "steampunk",
+        "expr": "curious",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "color": "neutral",
+        "shade": "stone",
+        "time": "day_indoor",
+        "hair": "down",
+        "light": "side",
+        "ostyle": {
+          "wear": "sleeves_up",
+          "fit": "cropped",
+          "acc": "beret"
+        },
+        "temper": {
+          "base": "gentle",
+          "second": "caring"
+        },
+        "reaction": {
+          "id": "gentle.stranger.2",
+          "sit": "stranger",
+          "lead": "base",
+          "gap": false,
+          "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+          "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+          "expr": "soft_smile"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "8a2c1f97640ecf722ed5676412da9e65a5144222f30d6acd3da8c8b3b52a19ac",
+    "ref_sha256": "95dc71265297496584ef55071a580360699fb61b241158260dc607475d867fe8",
+    "staged_ref_sha256": "84a0ca6a99480eb003ec7e82a011c2701c2f688addae2feef7e2a2b958978d2e",
+    "webp": {
+      "quality": 90
+    },
+    "prompt_form": "gpt-structured",
+    "prompt_sha256": "35b1de2600aa7271743cee436369ba25713b4f3f64b138fcf2b35d98cf6bbd77",
+    "retries": []
+  },
+  "execution": "sam-sundeng-20261214",
+  "imported": "2026-12-14",
+  "acceptance": "user_approval_2026-11-02",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  },
+  "qa": {
+    "reviewer": "codex",
+    "image_sha256": "8a2c1f97640ecf722ed5676412da9e65a5144222f30d6acd3da8c8b3b52a19ac",
+    "passed": false,
+    "anatomy": "no obvious extra human limbs",
+    "exposure": "match",
+    "observations": [
+      "Costume and facing differ from planned steampunk rear three-quarter scene."
+    ],
+    "cause": "Generated scene or wardrobe interpretation differs from prompt; preserved without regeneration."
+  }
+}

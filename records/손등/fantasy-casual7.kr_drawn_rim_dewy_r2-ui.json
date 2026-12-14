@@ -1,0 +1,160 @@
+{
+  "atelier": "samguk",
+  "card": "손등",
+  "faction": "wu",
+  "slot": "casual7",
+  "treeV": 2,
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "손등_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "acc": "square_glasses"
+    },
+    "era": "now",
+    "place": "sports_track",
+    "ofam": "streetwear",
+    "item": "sw_bomber_mini",
+    "posture": "stand",
+    "support": "none",
+    "frame": "face_close",
+    "body": "front",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "shush",
+    "left": "out",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "turn": "front",
+    "weather": "summer",
+    "time": "noon",
+    "denier": "d80",
+    "wcol": true,
+    "expr": "gentle",
+    "preset": "shush_close",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "gentle",
+      "second": "caring"
+    },
+    "reaction": {
+      "id": "gentle.camera.3",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+      "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+      "expr": "gentle"
+    }
+  },
+  "file": "손등_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Sun Deng of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — benevolence and gentle grace, princely robes — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (vermilion, river teal, black lacquer, silver trim and a touch of pearl white). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a running track with lane lines and a grandstand\nWeather / season: high summer — strong sunlight and deep shadows.\nTime of day: midday — bright even light; hard bright sun, crisp short shadows on the ground.\nOutfit: an oversized satin bomber jacket over a ribbed crop top and a pleated mini skirt; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 80-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 60-denier nylon; shorts, skirts, leather, denim and other heavy materials stay opaque; styled with black square-framed glasses\nWorld colours: this everyday outfit takes the colour combination of her outfit in the attached image — vermilion, river teal, black lacquer, silver trim and a touch of pearl white: its first, base colour as the outfit's main colour, the other colours on the secondary pieces and any metal or accent only as small accents. It stays an everyday outfit in those colours, not the costume.\nPOSTURE: standing.\nCOMPOSITION: a close-up of her face and hair; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right index finger rests against her lips in a hush — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nREACTION: she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — inside the crop, the chosen outfit is worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders and collarbones, skin clearly showing; the crop stays exactly where CROP sets it and never moves down to show more; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nWORLD CUT: SCENE's World colours line is the one exception to the rules above that keep the attached image's palette out of the clothes — follow it exactly, on the everyday outfit SCENE names; the attached image's garment, armor, regalia, ornaments and mecha plates still stay behind, and the outfit is never restyled into armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: softly plush and curvy — a full bust, a soft, gently rounded tummy, wide soft hips and full thighs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-14",
+  "record": "records/손등/fantasy-casual7.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "손등",
+    "out": "casual",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 7,
+    "scenes": {
+      "손등": {
+        "era": "now",
+        "place": "sports_track",
+        "ofam": "streetwear",
+        "treeV": 2,
+        "prop": "",
+        "preset": "shush_close",
+        "use": "",
+        "posture": "stand",
+        "support": "none",
+        "frame": "face_close",
+        "body": "front",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "shush",
+        "left": "out",
+        "legs": "",
+        "gaze": "camera",
+        "item": "sw_bomber_mini",
+        "expr": "gentle",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "denier": "d80",
+        "time": "noon",
+        "weather": "summer",
+        "turn": "front",
+        "ostyle": {
+          "acc": "square_glasses"
+        },
+        "wcol": true,
+        "temper": {
+          "base": "gentle",
+          "second": "caring"
+        },
+        "reaction": {
+          "id": "gentle.camera.3",
+          "sit": "camera",
+          "lead": "base",
+          "gap": false,
+          "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+          "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+          "expr": "gentle"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "5630dd86ff719b941b96a4a733c2bb6dce7d94ad02505477c599223b3880d0d4",
+    "ref_sha256": "74fb83bfae9e574dec9f2844bad09916a8b97785b0079a251526e55b61a889b5",
+    "staged_ref_sha256": "62bcf5965d48c36b8310c25824926f315133c087817094ca0b083e40a3854722",
+    "webp": {
+      "quality": 90
+    },
+    "prompt_form": "gpt-structured",
+    "prompt_sha256": "1326fc71cad3842ff4da64c5c4a3ccbfbe7583e4d50eafe9bb89e2b1545a6b6f",
+    "retries": []
+  },
+  "execution": "sam-sundeng-20261214",
+  "imported": "2026-12-14",
+  "acceptance": "user_approval_2026-11-02",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  },
+  "qa": {
+    "reviewer": "codex",
+    "image_sha256": "5630dd86ff719b941b96a4a733c2bb6dce7d94ad02505477c599223b3880d0d4",
+    "passed": false,
+    "anatomy": "no obvious extra human limbs",
+    "exposure": "match",
+    "observations": [
+      "Glasses added to quiet gesture."
+    ],
+    "cause": "Generated scene or wardrobe interpretation differs from prompt; preserved without regeneration."
+  }
+}

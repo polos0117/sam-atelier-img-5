@@ -1,0 +1,411 @@
+{
+  "card": "손등",
+  "world": "fantasy",
+  "seed": 202612144,
+  "tree": 2,
+  "style": "kr_drawn_rim_dewy_r2",
+  "size": 8,
+  "required": "swimwear · nation · cosplay:fate_grand_order/cutout_dress · situ:wet · free:roleplay+free",
+  "slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "fresh": false,
+  "cosplayRead": "../sundeng/usage",
+  "read": {
+    "otherWorlds": {
+      "samguk": 8,
+      "mecha": 0
+    },
+    "pending": {
+      "roots": [],
+      "cuts": 0
+    }
+  },
+  "cuts": [
+    {
+      "n": 1,
+      "era": "now",
+      "place": "water_dive_pool",
+      "ofam": "swimwear",
+      "treeV": 2,
+      "prop": "",
+      "preset": "uw_glass_side",
+      "use": "",
+      "posture": "underwater_float",
+      "support": "underwater",
+      "frame": "environmental",
+      "body": "side",
+      "head": "over_shoulder",
+      "camera": "eye",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "monokini",
+      "expr": "smug",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "event": "tr_heir_portrait",
+      "time": "fluorescent",
+      "hair": "twin_tails",
+      "light": "side",
+      "view": "glass_water",
+      "ostyle": {
+        "material": "textured_swim"
+      },
+      "wcol": true,
+      "poseBy": "event",
+      "eventPose": "stand",
+      "temper": {
+        "base": "gentle",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "caring.ev.2",
+        "sit": "ev.mishap",
+        "lead": "second",
+        "gap": false,
+        "ko": "사람 없으면 둘레 것부터 챙김",
+        "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+        "expr": "gentle"
+      }
+    },
+    {
+      "n": 2,
+      "era": "nation",
+      "place": "nation_bath",
+      "ofam": "homewear",
+      "treeV": 2,
+      "prop": "",
+      "preset": "lace_stool",
+      "use": "",
+      "posture": "sit_sideways",
+      "support": "none",
+      "frame": "full_body",
+      "body": "side",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "lace_tie",
+      "left": "lace_tie",
+      "legs": "",
+      "gaze": "down",
+      "item": "satin_pyjamas",
+      "expr": "relieved",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "time": "overcast",
+      "light": "dappled",
+      "depth": "deep",
+      "turn": "right",
+      "wcol": true,
+      "temper": {
+        "base": "gentle",
+        "second": "caring"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 3,
+      "era": "fantasy",
+      "place": "fx_studio",
+      "ofam": "game_cosplay",
+      "treeV": 2,
+      "prop": "",
+      "preset": "bench_fix",
+      "use": "camera_cap",
+      "posture": "sit_sideways",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "front_3q",
+      "head": "with_body",
+      "camera": "high",
+      "right": "prop",
+      "left": "prop",
+      "legs": "",
+      "gaze": "at_prop",
+      "item": "gc_cutout_dress__club_cutout",
+      "cosplay": {
+        "game": "fate_grand_order",
+        "character": "Ashiya Douman",
+        "cut": "cutout_dress",
+        "round": 1,
+        "source": "game",
+        "outfit": {
+          "key": "gc_cutout_dress__club_cutout",
+          "design": "cosplay.cutout_dress.club_cutout",
+          "ko": "기하학 컷아웃 미니",
+          "en": "a fitted bodycon mini dress with geometric waist cut-outs and a low back",
+          "features": [
+            "allure",
+            "heels"
+          ],
+          "kind": "variation",
+          "ref": {
+            "family": "dongtan",
+            "item": "club_cutout"
+          }
+        }
+      },
+      "expr": "curious",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "situ": "wet",
+      "time": "lamplight",
+      "hair": "half_up",
+      "spot": "right_third",
+      "depth": "flat",
+      "turn": "left",
+      "temper": {
+        "base": "gentle",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "gentle.stranger.2",
+        "sit": "stranger",
+        "lead": "base",
+        "gap": false,
+        "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+        "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+        "expr": "soft_smile"
+      }
+    },
+    {
+      "n": 4,
+      "era": "fantasy",
+      "place": "fx_marble_temple",
+      "ofam": "halloween",
+      "treeV": 2,
+      "prop": "",
+      "preset": "curtsy_waist",
+      "use": "",
+      "posture": "curtsy",
+      "support": "none",
+      "frame": "waist_up",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "eye",
+      "right": "skirt_spread",
+      "left": "skirt_spread",
+      "legs": "",
+      "gaze": "down",
+      "item": "hw2_dark_angel_cape_layer",
+      "expr": "half_smile",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "ofree": true,
+      "evkind": "festival",
+      "time": "golden",
+      "ofreeRecent": "an editorial photo studio with a seamless backdrop and dramatic lights — kneeling on the ground; a pilot ready room — seated on a chair; a small balcony with potted plants — kneeling upright on a soft surface; a medieval market square — holds her keepsake in both hands in front of her; An empty outdoor lecture amphitheatre in a high-fantasy university garden at golden hour — She finishes an extravagant lecture bow with one hand extended to receive applause; a Three Kingdoms film-set street — holds her keepsake in both hands in front of her; a surf beach of clean rolling waves under a bright sky — swimming breaststroke; A modern portable planetarium demonstration court — She proudly demonstrates a constellation route from memory; a deep indoor diving pool with a large glass observation window set into its side wall — floating fully underwater; a castle bathhouse with a stone pool — seated sideways on a stool or bench; an editorial photo studio with a seamless backdrop and dramatic lights — pulls the lens cap off a camera; a Roman marble bath hall — holds her keepsake at chest height; a running track with lane lines and a grandstand — standing; a hanfu photo studio with costume racks — standing two rungs up a short step ladder set against the high shelves",
+      "temper": {
+        "base": "gentle",
+        "second": "caring"
+      }
+    },
+    {
+      "n": 5,
+      "era": "fantasy",
+      "place": "fx_marble_bath",
+      "ofam": "subculture",
+      "treeV": 2,
+      "prop": "0",
+      "preset": "recline_head",
+      "use": "sig_hold",
+      "kind": "hold",
+      "posture": "recline",
+      "support": "back_lounger",
+      "frame": "chest_up",
+      "body": "front",
+      "head": "with_body",
+      "camera": "high",
+      "right": "behind_head",
+      "left": "prop",
+      "legs": "",
+      "gaze": "camera",
+      "item": "romantic_goth",
+      "expr": "soft_smile",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "time": "day_indoor",
+      "light": "top",
+      "turn": "front",
+      "ostyle": {
+        "layer": "cropped_jacket",
+        "acc": "hair_ribbon"
+      },
+      "moment": "foam_crown",
+      "temper": {
+        "base": "gentle",
+        "second": "caring"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 6,
+      "era": "nation",
+      "place": "nation_laundry",
+      "ofam": "dongtan",
+      "treeV": 2,
+      "prop": "",
+      "preset": "sideways_lookback",
+      "use": "",
+      "posture": "sit_sideways",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "rear_3q",
+      "head": "over_shoulder",
+      "camera": "eye",
+      "right": "lap",
+      "left": "natural",
+      "legs": "",
+      "gaze": "camera",
+      "item": "dongtan_knit_mini",
+      "expr": "sensual",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "ofree": true,
+      "time": "night",
+      "ofreeFamily": "roleplay",
+      "ofreeSitu": "free",
+      "ofreeRecent": "an editorial photo studio with a seamless backdrop and dramatic lights — kneeling on the ground; a pilot ready room — seated on a chair; a small balcony with potted plants — kneeling upright on a soft surface; a medieval market square — holds her keepsake in both hands in front of her; An empty outdoor lecture amphitheatre in a high-fantasy university garden at golden hour — She finishes an extravagant lecture bow with one hand extended to receive applause; a Three Kingdoms film-set street — holds her keepsake in both hands in front of her; a surf beach of clean rolling waves under a bright sky — swimming breaststroke; A modern portable planetarium demonstration court — She proudly demonstrates a constellation route from memory; a deep indoor diving pool with a large glass observation window set into its side wall — floating fully underwater; a castle bathhouse with a stone pool — seated sideways on a stool or bench; an editorial photo studio with a seamless backdrop and dramatic lights — pulls the lens cap off a camera; a Roman marble bath hall — holds her keepsake at chest height; a running track with lane lines and a grandstand — standing; a hanfu photo studio with costume racks — standing two rungs up a short step ladder set against the high shelves",
+      "temper": {
+        "base": "gentle",
+        "second": "caring"
+      }
+    },
+    {
+      "n": 7,
+      "era": "now",
+      "place": "sports_track",
+      "ofam": "streetwear",
+      "treeV": 2,
+      "prop": "",
+      "preset": "shush_close",
+      "use": "",
+      "posture": "stand",
+      "support": "none",
+      "frame": "face_close",
+      "body": "front",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "shush",
+      "left": "out",
+      "legs": "",
+      "gaze": "camera",
+      "item": "sw_bomber_mini",
+      "expr": "gentle",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "denier": "d80",
+      "time": "noon",
+      "weather": "summer",
+      "turn": "front",
+      "ostyle": {
+        "acc": "square_glasses"
+      },
+      "wcol": true,
+      "temper": {
+        "base": "gentle",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "gentle.camera.3",
+        "sit": "camera",
+        "lead": "base",
+        "gap": false,
+        "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+        "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+        "expr": "gentle"
+      }
+    },
+    {
+      "n": 8,
+      "era": "heritage",
+      "place": "heritage_studio",
+      "ofam": "traditional",
+      "treeV": 2,
+      "prop": "",
+      "preset": "ladder_look_waist",
+      "use": "",
+      "posture": "ladder_climb",
+      "support": "none",
+      "frame": "waist_up",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "high",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "huipil_modern",
+      "expr": "flustered",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "color": "tonal",
+      "shade": "tonal_brown",
+      "event": "pot_boilover",
+      "time": "fluorescent",
+      "hair": "hairband",
+      "light": "low_warm",
+      "view": "foreground",
+      "turn": "",
+      "ostyle": {
+        "acc": "pearls"
+      },
+      "poseBy": "event",
+      "temper": {
+        "base": "gentle",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "gentle.any.2",
+        "sit": "ev.mishap",
+        "lead": "base",
+        "gap": false,
+        "ko": "어깨 풀고 고개 기울임",
+        "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+        "expr": "gentle"
+      }
+    }
+  ]
+}

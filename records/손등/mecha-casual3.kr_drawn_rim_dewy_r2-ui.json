@@ -1,0 +1,173 @@
+{
+  "atelier": "samguk",
+  "card": "손등",
+  "faction": "wu",
+  "slot": "casual3",
+  "treeV": 2,
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "손등_mecha_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "fantasy",
+    "place": "fx_starstage",
+    "ofam": "game_cosplay",
+    "item": "gc_faithful",
+    "posture": "walk",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "natural",
+    "left": "down",
+    "use": "",
+    "legs": "walk_stride",
+    "gaze": "camera",
+    "turn": "left",
+    "time": "night",
+    "light": "side",
+    "depth": "deep",
+    "cosplay": {
+      "game": "marvel_endgame",
+      "character": "Mantis",
+      "cut": "faithful",
+      "round": 1,
+      "source": "anime"
+    },
+    "expr": "soft_smile",
+    "preset": "walk_high",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "gentle",
+      "second": "caring"
+    },
+    "reaction": {
+      "id": "gentle.camera.4",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "오랜 벗 보듯 렌즈를",
+      "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+      "expr": "soft_smile"
+    }
+  },
+  "file": "손등_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Sun Deng of the Three Kingdoms, off duty in an anime cosplay. Keep her face, eye and hair colours, skin tone and body proportions; expression and hair motion may change. In this cut she wears another character's costume: she is herself in that character's cosplay, not that character — her own face, hair colour and body stay exactly as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her wearing the anime cosplay chosen in SCENE — a daring adult cosplay of the anime or manga character named there, as worn to a cosplay event, an arcade night or a photo shoot. In this cut the outfit itself shows that anime or manga character: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: a stage under a painted night sky of crystal stars\nTime of day: night — the scene lit by lamps, screens or windows, dark outside.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Mantis from Marvel Comics — the costume's recognisable colours and parts, cut as the costume as designed — a faithful replica, nothing shortened or opened\nCOSPLAY SIGNATURE: whatever the cut, keep Mantis's most recognisable signature item or detail clearly visible — the prop, accessory, emblem or colour block fans know the character by — so the cosplay reads as that character at first glance; a signature weapon appears only as a small charm or emblem, never held.\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera slightly above, looking down at her; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left arm hangs relaxed at her side.\nLEGS: mid-stride, one heel lifting.\nREACTION: she gives the lens a soft, fond look with her head inclined, as if greeting an old friend. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face, hair colour and body — not its garment, armor, regalia, ornaments, mecha plates or background, and none of her Three Kingdoms colours or emblems. The costume must read at first glance as that anime or manga character's look, rebuilt as a glamorous adult outfit in the cut SCENE names; she is a real woman in a cosplay, not the character — never the character's face, body or creature shape, no logo or readable text, and no weapon or prop weapon in her hands.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: softly plush and curvy — a full bust, a soft, gently rounded tummy, wide soft hips and full thighs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-14",
+  "record": "records/손등/mecha-casual3.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "손등",
+    "out": "casual",
+    "world": "mecha",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 3,
+    "scenes": {
+      "손등": {
+        "era": "fantasy",
+        "place": "fx_starstage",
+        "ofam": "game_cosplay",
+        "treeV": 2,
+        "prop": "",
+        "preset": "walk_high",
+        "use": "",
+        "posture": "walk",
+        "support": "none",
+        "frame": "full_body",
+        "body": "front_3q",
+        "head": "tilt",
+        "camera": "high",
+        "right": "natural",
+        "left": "down",
+        "legs": "walk_stride",
+        "gaze": "camera",
+        "item": "gc_faithful",
+        "cosplay": {
+          "game": "marvel_endgame",
+          "character": "Mantis",
+          "cut": "faithful",
+          "round": 1,
+          "source": "anime"
+        },
+        "expr": "soft_smile",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "time": "night",
+        "light": "side",
+        "depth": "deep",
+        "turn": "left",
+        "temper": {
+          "base": "gentle",
+          "second": "caring"
+        },
+        "reaction": {
+          "id": "gentle.camera.4",
+          "sit": "camera",
+          "lead": "base",
+          "gap": false,
+          "ko": "오랜 벗 보듯 렌즈를",
+          "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+          "expr": "soft_smile"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "1ed56ba6438a77e48053de7da3ad8ac7a7cf161befc6c2322df9b74ac4a227be",
+    "ref_sha256": "e2818662a9e39cf843f581e970a529a72c8d0d17f73da6086b8dc9dd8dd54168",
+    "staged_ref_sha256": "4291dd62449d883da8ed4cd68cf29d3e79a2f75312db02c600e6b135fd41da29",
+    "webp": {
+      "quality": 90
+    },
+    "prompt_form": "gpt-structured",
+    "prompt_sha256": "91f661a228f2ca8670a71e8b0cb903cb235ebd38d81ee0907b02e78393e69149",
+    "retries": [],
+    "cosplay": {
+      "game": "marvel_endgame",
+      "character": "Mantis",
+      "cut": "faithful",
+      "round": 1,
+      "source": "anime"
+    }
+  },
+  "execution": "sam-sundeng-20261214",
+  "imported": "2026-12-14",
+  "acceptance": "user_approval_2026-11-02",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  },
+  "qa": {
+    "reviewer": "codex",
+    "image_sha256": "1ed56ba6438a77e48053de7da3ad8ac7a7cf161befc6c2322df9b74ac4a227be",
+    "passed": false,
+    "anatomy": "no obvious extra human limbs",
+    "exposure": "match",
+    "observations": [
+      "Mantis signature antennae and costume visible; body parts remain human."
+    ],
+    "cause": "Generated scene or wardrobe interpretation differs from prompt; preserved without regeneration."
+  }
+}
