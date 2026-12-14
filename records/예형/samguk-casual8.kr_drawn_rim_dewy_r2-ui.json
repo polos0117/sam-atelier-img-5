@@ -1,0 +1,148 @@
+{
+ "atelier": "samguk",
+ "card": "예형",
+ "faction": "qun",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "예형_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "nation",
+  "place": "nation_balcony",
+  "ofam": "bath",
+  "item": "peshtemal",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "time": "golden",
+  "evkind": "seasonal",
+  "ofree": true,
+  "ofreeRecent": "a misty enchanted garden of moss — perched on a ledge or edge; a PC-bang gaming booth — standing; a ship laundry deck — standing; a high arched stone bridge over a canal of an old water town in fine rain — standing at a waist-high railing or sill; the wicker basket of a hot-air balloon drifting at sunrise — holds her keepsake up beside her face; a Three Kingdoms film-set street — holds her keepsake up beside her face; a sunny garden lawn with a low picket fence and a bench — carries her keepsake low at her side; a restored wooden plank road bolted to a sheer cliff in Sichuan — perched on a ledge or edge; her home kitchen with a counter — standing; a narrow path through a tall bamboo grove — standing; a stage under a painted night sky of crystal stars — lying on her front; a chandelier ballroom at a masquerade — taps her chin with a folding fan; a calligraphy classroom with low wooden desks — carries her keepsake low at her side; the rail of a harbour ferry deck in the wind — holds a smartphone up at arm's length to take a selfie",
+  "expr": "",
+  "preset": "floor_rear",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "defiant"
+  }
+ },
+ "file": "예형_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Mi Heng of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — scornful brilliance, a plain hemp robe, a drumstick tucked through her sash — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (verdigris, river blue, ivory, pale gold trim and a touch of jade green, with small accents of deep navy blue and black lacquer (Cao Wei)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a misty enchanted garden of moss — perched on a ledge or edge; a PC-bang gaming booth — standing; a ship laundry deck — standing; a high arched stone bridge over a canal of an old water town in fine rain — standing at a waist-high railing or sill; the wicker basket of a hot-air balloon drifting at sunrise — holds her keepsake up beside her face; a Three Kingdoms film-set street — holds her keepsake up beside her face; a sunny garden lawn with a low picket fence and a bench — carries her keepsake low at her side; a restored wooden plank road bolted to a sheer cliff in Sichuan — perched on a ledge or edge; her home kitchen with a counter — standing; a narrow path through a tall bamboo grove — standing; a stage under a painted night sky of crystal stars — lying on her front; a chandelier ballroom at a masquerade — taps her chin with a folding fan; a calligraphy classroom with low wooden desks — carries her keepsake low at her side; the rail of a harbour ferry deck in the wind — holds a smartphone up at arm's length to take a selfie.\nPlace: An outdoor apple-harvest fair at golden hour, with wooden apple baskets and autumn bunting, a few distant adults behind the stall.\nActivity: At the harvest apple-scooping contest she has just lifted a heap of apples with an oversized wooden serving spoon; one apple is still bouncing at its rim as she thrusts it proudly toward the startled stall attendant in the distant background, refusing the small consolation basket offered nearby.\nPose: Leaning forward over a low barrel, right hand gripping the long spoon handle and left palm planted on the barrel rim, shoulders turned toward her lifted prize and chin proudly extended; each arm has one task.\nFraming: A wide full-body environmental composition inside the vertical frame, with the airborne apple, spoon, barrel and her planted feet all visible.\nEvent (required — kind: a seasonal festivity of the year — blossom viewing, harvest day, a first-snow fair, summer night stalls (not a religious rite)): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react.\nEvent distance: close (chest-up, waist-up, face-only), cause and reaction both in frame, or wide; contrast this set's other events.\nTemperament: haughty, with a streak of defiant — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): golden hour — warm low sun, long shadows — set your scene at this time.\nOutfit: A rust-orange sculptural one-shoulder culotte romper, its top folded into a diagonal fan pleat and its open back fastened with one round ceramic clasp, short overlapping culotte legs, a fine cream waist cord and flat woven sandals.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-14",
+ "refDesign": "gpt_free",
+ "record": "records/예형/samguk-casual8.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "예형",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 8,
+  "scenes": {
+   "예형": {
+    "era": "nation",
+    "place": "nation_balcony",
+    "ofam": "bath",
+    "treeV": 2,
+    "prop": "",
+    "preset": "floor_rear",
+    "use": "",
+    "posture": "sit_floor",
+    "support": "none",
+    "frame": "environmental",
+    "body": "back",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "legs": "",
+    "gaze": "horizon",
+    "item": "peshtemal",
+    "expr": "",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "ofree": true,
+    "evkind": "seasonal",
+    "time": "golden",
+    "ofreeRecent": "a misty enchanted garden of moss — perched on a ledge or edge; a PC-bang gaming booth — standing; a ship laundry deck — standing; a high arched stone bridge over a canal of an old water town in fine rain — standing at a waist-high railing or sill; the wicker basket of a hot-air balloon drifting at sunrise — holds her keepsake up beside her face; a Three Kingdoms film-set street — holds her keepsake up beside her face; a sunny garden lawn with a low picket fence and a bench — carries her keepsake low at her side; a restored wooden plank road bolted to a sheer cliff in Sichuan — perched on a ledge or edge; her home kitchen with a counter — standing; a narrow path through a tall bamboo grove — standing; a stage under a painted night sky of crystal stars — lying on her front; a chandelier ballroom at a masquerade — taps her chin with a folding fan; a calligraphy classroom with low wooden desks — carries her keepsake low at her side; the rail of a harbour ferry deck in the wind — holds a smartphone up at arm's length to take a selfie",
+    "temper": {
+     "base": "haughty",
+     "second": "defiant"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "4f57f91bc8947a0de047630b82d418f2fd4bfedf817b8fb6dae31ce9e84b6758",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "1c5ba044f1aea97efc81b1feeffa15cf048ba9f996a05bb40a4a30e1a0192dad",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "a0c139b7f3e7b8e9e088a1f9e243efd54d87ffb8766a2136ef64a71f289b859c",
+  "retries": [],
+  "free_design": {
+   "Place": "An outdoor apple-harvest fair at golden hour, with wooden apple baskets and autumn bunting, a few distant adults behind the stall.",
+   "Activity": "At the harvest apple-scooping contest she has just lifted a heap of apples with an oversized wooden serving spoon; one apple is still bouncing at its rim as she thrusts it proudly toward the startled stall attendant in the distant background, refusing the small consolation basket offered nearby.",
+   "Pose": "Leaning forward over a low barrel, right hand gripping the long spoon handle and left palm planted on the barrel rim, shoulders turned toward her lifted prize and chin proudly extended; each arm has one task.",
+   "Framing": "A wide full-body environmental composition inside the vertical frame, with the airborne apple, spoon, barrel and her planted feet all visible.",
+   "Outfit": "A rust-orange sculptural one-shoulder culotte romper, its top folded into a diagonal fan pleat and its open back fastened with one round ceramic clasp, short overlapping culotte legs, a fine cream waist cord and flat woven sandals."
+  },
+  "free_prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Mi Heng of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — scornful brilliance, a plain hemp robe, a drumstick tucked through her sash — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (verdigris, river blue, ivory, pale gold trim and a touch of jade green, with small accents of deep navy blue and black lacquer (Cao Wei)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a misty enchanted garden of moss — perched on a ledge or edge; a PC-bang gaming booth — standing; a ship laundry deck — standing; a high arched stone bridge over a canal of an old water town in fine rain — standing at a waist-high railing or sill; the wicker basket of a hot-air balloon drifting at sunrise — holds her keepsake up beside her face; a Three Kingdoms film-set street — holds her keepsake up beside her face; a sunny garden lawn with a low picket fence and a bench — carries her keepsake low at her side; a restored wooden plank road bolted to a sheer cliff in Sichuan — perched on a ledge or edge; her home kitchen with a counter — standing; a narrow path through a tall bamboo grove — standing; a stage under a painted night sky of crystal stars — lying on her front; a chandelier ballroom at a masquerade — taps her chin with a folding fan; a calligraphy classroom with low wooden desks — carries her keepsake low at her side; the rail of a harbour ferry deck in the wind — holds a smartphone up at arm's length to take a selfie.\nPlace: An outdoor apple-harvest fair at golden hour, with wooden apple baskets and autumn bunting, a few distant adults behind the stall.\nActivity: At the harvest apple-scooping contest she has just lifted a heap of apples with an oversized wooden serving spoon; one apple is still bouncing at its rim as she thrusts it proudly toward the startled stall attendant in the distant background, refusing the small consolation basket offered nearby.\nPose: Leaning forward over a low barrel, right hand gripping the long spoon handle and left palm planted on the barrel rim, shoulders turned toward her lifted prize and chin proudly extended; each arm has one task.\nFraming: A wide full-body environmental composition inside the vertical frame, with the airborne apple, spoon, barrel and her planted feet all visible.\nEvent (required — kind: a seasonal festivity of the year — blossom viewing, harvest day, a first-snow fair, summer night stalls (not a religious rite)): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react.\nEvent distance: close (chest-up, waist-up, face-only), cause and reaction both in frame, or wide; contrast this set's other events.\nTemperament: haughty, with a streak of defiant — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): golden hour — warm low sun, long shadows — set your scene at this time.\nOutfit: A rust-orange sculptural one-shoulder culotte romper, its top folded into a diagonal fan pleat and its open back fastened with one round ceramic clasp, short overlapping culotte legs, a fine cream waist cord and flat woven sandals.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "refDesign": "gpt_free"
+ },
+ "execution": "sam-miheng-20261214",
+ "imported": "2026-12-15",
+ "qa": {
+  "reviewer": "gpt-session",
+  "image_sha256": "1c5ba044f1aea97efc81b1feeffa15cf048ba9f996a05bb40a4a30e1a0192dad",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Face and hair colour compared with the selected world reference.",
+   "Visible limbs connect naturally; framing and clothing checked against prompt."
+  ]
+ },
+ "acceptance": "user approved generation, commit and normal main update; selected worlds 5 4 4",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ }
+}

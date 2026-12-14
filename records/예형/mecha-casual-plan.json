@@ -1,0 +1,416 @@
+{
+ "card": "예형",
+ "world": "mecha",
+ "seed": 1214546,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:code_geass/formal · situ:wet · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/988544d84480/yanyu/usage",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [
+    "../988544d84480",
+    "../e9536b42b1c8",
+    "../d5bccb03998b",
+    "../908bd388ef22"
+   ],
+   "cuts": 228
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_luofeng",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_strap",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_drape_knot_bikini",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "stopped_working.lantern",
+   "time": "overcast",
+   "light": "dappled",
+   "view": "foreground",
+   "turn": "",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_mech_catwalk",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_high_prop",
+   "use": "phelmet_hug",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "golf_wear",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "lamplight",
+   "hair": "tucked",
+   "light": "side",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "material": "matte_tech",
+    "acc": "hair_ribbon"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.familiar.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "제 것 꽉 · 턱 내밂",
+    "en": "she grips her own thing tightly in her left hand, her chin jutted out as if someone might try to take it",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "home_living",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_head",
+   "use": "phones_neck",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_formal__halter_evening",
+   "cosplay": {
+    "game": "code_geass",
+    "character": "Cornelia li Britannia",
+    "cut": "formal",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_formal__halter_evening",
+     "design": "cosplay.formal.halter_evening",
+     "ko": "플런지 홀터 가운",
+     "en": "a floor-length halter gown with a plunging neckline and a deeply open back",
+     "features": [
+      "act_evening",
+      "allure",
+      "cleavage",
+      "heels",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "evening",
+      "item": "halter_evening"
+     }
+    }
+   },
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "wet",
+   "time": "morning",
+   "light": "back",
+   "view": "glass",
+   "turn": "front",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꼬리로 렌즈 · 눈썹 아치",
+    "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_skygarden",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_head",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "cs_ballet_tutu_cape_layer",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "encounter",
+   "time": "night",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a misty enchanted garden of moss — perched on a ledge or edge; a PC-bang gaming booth — standing; a ship laundry deck — standing; a high arched stone bridge over a canal of an old water town in fine rain — standing at a waist-high railing or sill; the wicker basket of a hot-air balloon drifting at sunrise — holds her keepsake up beside her face; a Three Kingdoms film-set street — holds her keepsake up beside her face; a sunny garden lawn with a low picket fence and a bench — carries her keepsake low at her side; a restored wooden plank road bolted to a sheer cliff in Sichuan — perched on a ledge or edge; a small mountain-path shrine at the Slope of the Fallen Phoenix — standing with her back gently arched and her weight shifted onto one hip; a steel catwalk high inside a giant hangar — holds a sleek pilot helmet with a tinted visor tucked under her arm against her side; her living room with a deep sofa — touches one ear cup of a pair of over-ear headphones hung around her neck; a night observatory under an open dome — holds her keepsake at chest height; a neighbourhood grocery or convenience store with bright aisles — standing; a fashion runway under white spotlights — standing",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_observatory",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "side_chair_cross",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "camera",
+   "item": "swing_dress",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night",
+   "weather": "night_snow",
+   "depth": "layered",
+   "turn": "right",
+   "ostyle": {
+    "material": "w_bonded",
+    "wear": "belted"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.camera.3+defiant.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄 · 허리에 손 · 팔꿈치 툭",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside; her left hand is cocked on her hip, the elbow jutting out",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "nation",
+   "place": "nation_platform",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "painter_dungaree",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "dusk",
+   "ofreeRecent": "a misty enchanted garden of moss — perched on a ledge or edge; a PC-bang gaming booth — standing; a ship laundry deck — standing; a high arched stone bridge over a canal of an old water town in fine rain — standing at a waist-high railing or sill; the wicker basket of a hot-air balloon drifting at sunrise — holds her keepsake up beside her face; a Three Kingdoms film-set street — holds her keepsake up beside her face; a sunny garden lawn with a low picket fence and a bench — carries her keepsake low at her side; a restored wooden plank road bolted to a sheer cliff in Sichuan — perched on a ledge or edge; a small mountain-path shrine at the Slope of the Fallen Phoenix — standing with her back gently arched and her weight shifted onto one hip; a steel catwalk high inside a giant hangar — holds a sleek pilot helmet with a tinted visor tucked under her arm against her side; her living room with a deep sofa — touches one ear cup of a pair of over-ear headphones hung around her neck; a night observatory under an open dome — holds her keepsake at chest height; a neighbourhood grocery or convenience store with bright aisles — standing; a fashion runway under white spotlights — standing",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "street_grocery",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gt_tulle_corset",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "fluorescent",
+   "turn": "front",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.camera.1",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 손등 브이 · 새끼손가락",
+    "en": "she lifts her chin and turns her face a little aside; her right hand shows a small V sign at shoulder height with the back of the hand to the camera, two fingers clearly up, little finger lifted",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_runway",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw2_bat_sculpt",
+   "expr": "smug",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_pink",
+   "event": "g_miheng_drum",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "spot": "left_third",
+   "depth": "deep",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}

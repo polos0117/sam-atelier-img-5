@@ -1,0 +1,170 @@
+{
+ "atelier": "samguk",
+ "card": "예형",
+ "faction": "qun",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "예형_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles",
+   "pattern": "plain"
+  },
+  "era": "fantasy",
+  "place": "fx_ballroom",
+  "ofam": "halloween",
+  "item": "hw2_black_cat_sculpt",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "day_indoor",
+  "event": "tr_proud_ribbon",
+  "light": "low_warm",
+  "view": "foreground",
+  "expr": "determined",
+  "preset": "chair_cross_prop",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "defiant"
+  },
+  "reaction": {
+   "id": "defiant.ev",
+   "sit": "ev.festive",
+   "lead": "second",
+   "gap": false,
+   "ko": "어깨 펴고 턱 내밀어 맞섬",
+   "en": "she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground",
+   "expr": "mildly_annoyed"
+  },
+  "poseBy": "event"
+ },
+ "file": "예형_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Mi Heng of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — scornful brilliance, a plain hemp robe, a drumstick tucked through her sash — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (verdigris, river blue, ivory, pale gold trim and a touch of jade green, with small accents of deep navy blue and black lacquer (Cao Wei)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: a chandelier ballroom at a masquerade\nEVENT — the picture is about this instant, caught mid-way: she has just been handed the second-place ribbon and is holding it at arm's length, staring at the first-place winner's back.\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a black cat costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a cat-ear headband, a curling tail and a bell collar; styled with a few thin stacked bangles on one wrist\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus; the people around her belong to the same event and react to it — the crowd applauds the winner — same ground, light and style, sized for their distance, never posing beside her or facing the camera. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-14",
+ "refDesign": "gpt_free",
+ "record": "records/예형/samguk-casual4.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "예형",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 4,
+  "scenes": {
+   "예형": {
+    "era": "fantasy",
+    "place": "fx_ballroom",
+    "ofam": "halloween",
+    "treeV": 2,
+    "prop": "",
+    "preset": "chair_cross_prop",
+    "use": "",
+    "posture": "sit_chair",
+    "support": "back_seat",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "hw2_black_cat_sculpt",
+    "expr": "determined",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "event": "tr_proud_ribbon",
+    "time": "day_indoor",
+    "light": "low_warm",
+    "view": "foreground",
+    "turn": "",
+    "ostyle": {
+     "acc": "bangles",
+     "pattern": "plain"
+    },
+    "poseBy": "event",
+    "temper": {
+     "base": "haughty",
+     "second": "defiant"
+    },
+    "reaction": {
+     "id": "defiant.ev",
+     "sit": "ev.festive",
+     "lead": "second",
+     "gap": false,
+     "ko": "어깨 펴고 턱 내밀어 맞섬",
+     "en": "she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground",
+     "expr": "mildly_annoyed"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "4f57f91bc8947a0de047630b82d418f2fd4bfedf817b8fb6dae31ce9e84b6758",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "abcf34593b162a8b7c575732b8922a169a58877d06b477ffab579710feed944d",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "f6bd4031170831289f3eaac50dcfbd3e603a7227101ca6e2257835bbcb7805bb",
+  "retries": [],
+  "refDesign": "gpt_free"
+ },
+ "execution": "sam-miheng-20261214",
+ "imported": "2026-12-15",
+ "qa": {
+  "reviewer": "gpt-session",
+  "image_sha256": "abcf34593b162a8b7c575732b8922a169a58877d06b477ffab579710feed944d",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Face and hair colour compared with the selected world reference.",
+   "Visible limbs connect naturally; framing and clothing checked against prompt."
+  ]
+ },
+ "acceptance": "user approved generation, commit and normal main update; selected worlds 5 4 4",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ }
+}

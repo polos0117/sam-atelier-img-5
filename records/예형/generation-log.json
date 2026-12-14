@@ -1,0 +1,19 @@
+{
+ "execution": "sam-miheng-20261214",
+ "selected": {
+  "samguk": 5,
+  "fantasy": 4,
+  "mecha": 4
+ },
+ "batch_error": {
+  "status": "moderation_blocked",
+  "request_id": "e3365cd7-e93a-49cf-bbd9-8cf851448bf1",
+  "scope": [
+   "fantasy-casual6",
+   "fantasy-casual8",
+   "fantasy-casual90"
+  ],
+  "slot_identity": "The concurrent batch returned one rejection without the slot key; these slots had no returned original at that point.",
+  "resolution": "Each missing slot was requested again with its unchanged original prompt; all three returned an image. No existing generated image was replaced or deleted."
+ }
+}

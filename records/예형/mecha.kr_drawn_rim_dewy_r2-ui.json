@@ -1,0 +1,124 @@
+{
+ "atelier": "samguk",
+ "card": "예형",
+ "faction": "qun",
+ "role": "official",
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "lilac",
+   "impression": "innocent",
+   "expr": "cold_smile",
+   "skin_tone": "porcelain",
+   "age": "nineteen",
+   "eye_size": "small",
+   "eye_tilt": "down",
+   "mark": "mole_cheek",
+   "brows": "thick_arched",
+   "nose": "small_button",
+   "lips": "m_lip",
+   "face_shape": "oval",
+   "eyes": "sleepy",
+   "eye_spacing": "wide",
+   "cheeks": "full"
+  },
+  "silhouette": {
+   "body": "voluptuous",
+   "hair_color": "chestnut",
+   "hair": "blunt_long",
+   "bangs": "wispy"
+  },
+  "sil": "long_coat_plate",
+  "outfit_detail": [
+   "swept_shoulder_fins",
+   "hinged_flaps"
+  ]
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "예형_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Mi Heng of the Romance of the Three Kingdoms, reimagined as an adult woman — the arrogant prodigy who, made a drummer by Cao Cao, stripped at the banquet and shamed him instead.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a clear, innocent purity; porcelain-pale skin; smooth oval face with a gently tapered chin, soft, full cheeks; smaller eyes — sleepy, half-lidded eyes, outer eye corners turned down, wide-set eyes; thick, boldly arched brows; a small button nose with a rounded tip; an M-shaped upper lip with a sharp cupid's bow over a fuller lower lip; pale lilac eyes; two tiny moles on one cheekbone.\nBody and hair: voluptuous, generously curved at bust, hips and thighs build; long blunt-cut straight hair with a sharp, even hemline with wispy see-through bangs; warm chestnut-brown hair.\nLegend, carried in her design and bearing: scornful brilliance, a plain hemp robe, a drumstick tucked through her sash.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as a support and logistics mecha frame — lighter plating, data panels and shield units, utility sub-arms. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: a long coat made of rigid plates from the shoulders to below the knees, open at the front to show the body armor, with an angular collar. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: swept-back shoulder fins; hinged hip side flaps.\nColours: deep lagoon teal, river blue, ivory, brass trim and a touch of amethyst, with small accents of deep navy blue and black lacquer (Cao Wei). Faction frame: teal and river-blue plating with silver trim and ivory panels, smooth naval silhouette, wave motifs, cyan glow lines.\nSignature item: a pair of war-drum sticks, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — bare upper arms below the pauldrons, which stay seated on top of her shoulders, and a deep open chest window with natural cleavage framed by the chest plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Free Zones — a lawless asteroid belt between the three powers: warlord fortresses carved into asteroids, wrecked starships drifting in the dark, a violet nebula, warning lights blinking.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her signature item held loosely at hip height, a cool, faint smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-14",
+ "variant": 2,
+ "record": "records/예형/mecha.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "예형",
+  "out": "world",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "예형|mecha": {}
+  },
+  "looks": {
+   "예형|mecha": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "예형|mecha": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "world": "mecha",
+  "number": 4,
+  "variant": "ours2",
+  "png_sha256": "34f9271358e5a96db196adef37203b91377b9d064cec6a2b5b063fd180132ecb",
+  "prompt_sha256": "93c21222bd7baaa8b5c85b3fdc72760589f50aa77e2d567fbf9922af2f03e64b",
+  "size": [
+   1024,
+   1536
+  ],
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "selected_number": 4,
+  "webp": {
+   "quality": 90,
+   "method": 6
+  }
+ },
+ "execution": "sam-miheng-20261214",
+ "imported": "2026-12-15",
+ "qa": {
+  "reviewed": true,
+  "observations": [
+   "Single adult woman; whole figure inside frame; world-specific costume.",
+   "Generated costume and prop details can depart from the design; retained without regeneration."
+  ],
+  "anatomy": "ok",
+  "exposure": "weaker",
+  "passed": false,
+  "cause": "Some armour openings are covered; signature sticks may merge or differ in count."
+ },
+ "acceptance": "user selected 5 4 4; user approval for commit and normal main update",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ }
+}

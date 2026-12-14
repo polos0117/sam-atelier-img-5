@@ -1,0 +1,122 @@
+{
+ "atelier": "samguk",
+ "card": "예형",
+ "faction": "qun",
+ "role": "official",
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "lilac",
+   "impression": "innocent",
+   "expr": "cold_smile",
+   "skin_tone": "porcelain",
+   "age": "nineteen",
+   "eye_size": "medium",
+   "eye_tilt": "down",
+   "mark": "mole_cheek",
+   "brows": "thick_arched",
+   "nose": "small_button",
+   "lips": "m_lip",
+   "face_shape": "heart",
+   "eyes": "double_lid",
+   "eye_spacing": "wide"
+  },
+  "silhouette": {
+   "body": "voluptuous",
+   "hair_color": "chestnut",
+   "hair": "lob",
+   "bangs": "baby"
+  },
+  "sil": "alchemist",
+  "outfit_detail": [
+   "spike_tiara",
+   "slashed_cuffs"
+  ]
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "예형_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Mi Heng of the Romance of the Three Kingdoms, reimagined as an adult woman — the arrogant prodigy who, made a drummer by Cao Cao, stripped at the banquet and shamed him instead.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a clear, innocent purity; porcelain-pale skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; bright eyes with a pronounced double-eyelid crease, outer eye corners turned down, wide-set eyes; thick, boldly arched brows; a small button nose with a rounded tip; an M-shaped upper lip with a sharp cupid's bow over a fuller lower lip; pale lilac eyes; two tiny moles on one cheekbone.\nBody and hair: voluptuous, generously curved at bust, hips and thighs build; a shoulder-length lob with short baby bangs; warm chestnut-brown hair.\nLegend, carried in her design and bearing: scornful brilliance, a plain hemp robe, a drumstick tucked through her sash.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a royal chancellor's or court scholar's dress — a long embroidered coat with a stole, a seal ring, ledgers and a quill. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a long leather apron over a dress, several tool belts crossing her waist and chest, rolled-up sleeves and long gloves — a strapped, workmanlike silhouette. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: a slender-spiked iron tiara; slashed forearm sleeves with bright lining.\nColours: deep lagoon teal, river blue, ivory, brass trim and a touch of amethyst, with small accents of deep navy blue and black lacquer (Cao Wei).\nSignature item: a pair of war-drum sticks, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: the shattered realms of medieval high fantasy, an age of rival warlords after a fallen empire: a ruined imperial capital, mercenary camps, border keeps, outlaw marches and wild southern jungles, dark violet battle-magic.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her signature item held loosely at hip height, a cool, faint smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-14",
+ "variant": 2,
+ "record": "records/예형/fantasy.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "예형",
+  "out": "world",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "예형|fantasy": {}
+  },
+  "looks": {
+   "예형|fantasy": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "예형|fantasy": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "world": "fantasy",
+  "number": 4,
+  "variant": "ours2",
+  "png_sha256": "d47831b583d28c154b7e263777973c5d7170a0de270ff9ebb60a8e1b416b235e",
+  "prompt_sha256": "1b94d9d82467663e1dadc26d1bae46d04f91f29a74724e1b735816fc59389e91",
+  "size": [
+   1024,
+   1536
+  ],
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "selected_number": 4,
+  "webp": {
+   "quality": 90,
+   "method": 6
+  }
+ },
+ "execution": "sam-miheng-20261214",
+ "imported": "2026-12-15",
+ "qa": {
+  "reviewed": true,
+  "observations": [
+   "Single adult woman; whole figure inside frame; world-specific costume.",
+   "Generated costume and prop details can depart from the design; retained without regeneration."
+  ],
+  "anatomy": "ok",
+  "exposure": "match",
+  "passed": true
+ },
+ "acceptance": "user selected 5 4 4; user approval for commit and normal main update",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ }
+}

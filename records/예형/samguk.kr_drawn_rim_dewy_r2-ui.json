@@ -1,0 +1,117 @@
+{
+ "atelier": "samguk",
+ "card": "예형",
+ "faction": "qun",
+ "role": "official",
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "ember",
+   "impression": "provocative",
+   "expr": "cold_smile",
+   "skin_tone": "fair",
+   "age": "nineteen",
+   "eye_size": "large",
+   "eye_tilt": "level",
+   "mark": "freckles",
+   "brows": "angled_sharp",
+   "nose": "straight_narrow",
+   "lips": "heart_full",
+   "face_shape": "round",
+   "eyes": "almond_wide"
+  },
+  "silhouette": {
+   "body": "strong_curvy",
+   "hair_color": "ombre_azure",
+   "hair": "updo_bun",
+   "bangs": "swept_back"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "예형_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "SUMMARY: hairstyle a chin-length blunt bob with a centre part and straight brow-length bangs; costume silhouette no armor — a long floor-length robe with wide sleeves and a broad sash, a long elegant falling silhouette; design idea Paired long robe panels overlap like the curved sides of a court drum, fastened with cross-laced tension cords at the waist.; face an elegant, refined presence; expression cool faint smile.\n\nA full-body character image, vertical 2:3 (1024×1536): Mi Heng of the Romance of the Three Kingdoms, reimagined as an adult woman — the arrogant prodigy who, made a drummer by Cao Cao, stripped at the banquet and shamed him instead.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: an elegant, refined presence; porcelain-pale skin; smooth oval face with a gently tapered chin; round, open eyes; amber eyes; thick, straight brows; an aquiline nose with a visibly curved bridge; full lips; high, prominent cheekbones; close-set eyes; a soft, plump aegyo-sal fold under the eyes.\nBody and hair: athletic build; a chin-length blunt bob with a centre part and straight brow-length bangs; bright red hair.\nLegend, carried in her design and bearing: scornful brilliance, a plain hemp robe, a drumstick tucked through her sash.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: a Han court official's dress — layered robes with a broad belt and a hanging seal cord, a black jinxian guan cap, an ink brush and bound bamboo slips. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: no armor — a long floor-length robe with wide sleeves and a broad sash, a long elegant falling silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: wide sleeves trailing past the hands; an embroidered-band cross collar.\nDesign idea: Paired long robe panels overlap like the curved sides of a court drum, fastened with cross-laced tension cords at the waist.\nColours: verdigris, river blue, ivory, pale gold trim and a touch of jade green, with small accents of deep navy blue and black lacquer (Cao Wei).\nSignature item: a pair of war-drum sticks. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: the chaos of the late Eastern Han, around 184–200 AD: burning Luoyang, the Hulao Pass, Yellow Turban fields, warlord camps of rival banners, frontier steppe and the southern jungles of the Nanman.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her signature item held loosely at hip height, a cool, faint smile.\nStance and hands: Her head is level and her face looks toward the viewer; her feet stand naturally apart, one hand holding the paired drumsticks at hip height.\nSetting detail: A deserted ceremonial drum terrace beside a warlord courtyard.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 雄 or 禰, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-14",
+ "record": "records/예형/samguk.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "예형",
+  "out": "world",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "예형|samguk": {}
+  },
+  "looks": {
+   "예형|samguk": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "예형|samguk": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "world": "samguk",
+  "number": 5,
+  "variant": "gpt1",
+  "png_sha256": "4f57f91bc8947a0de047630b82d418f2fd4bfedf817b8fb6dae31ce9e84b6758",
+  "prompt_sha256": "30901df012c794fddcde22bbed73106777a0e3b9183b4efd3a459abce63f543a",
+  "size": [
+   1024,
+   1536
+  ],
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "selected_number": 5,
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "design": "gpt_free",
+  "free_prompt": "SUMMARY: hairstyle a chin-length blunt bob with a centre part and straight brow-length bangs; costume silhouette no armor — a long floor-length robe with wide sleeves and a broad sash, a long elegant falling silhouette; design idea Paired long robe panels overlap like the curved sides of a court drum, fastened with cross-laced tension cords at the waist.; face an elegant, refined presence; expression cool faint smile.\n\nA full-body character image, vertical 2:3 (1024×1536): Mi Heng of the Romance of the Three Kingdoms, reimagined as an adult woman — the arrogant prodigy who, made a drummer by Cao Cao, stripped at the banquet and shamed him instead.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: an elegant, refined presence; porcelain-pale skin; smooth oval face with a gently tapered chin; round, open eyes; amber eyes; thick, straight brows; an aquiline nose with a visibly curved bridge; full lips; high, prominent cheekbones; close-set eyes; a soft, plump aegyo-sal fold under the eyes.\nBody and hair: athletic build; a chin-length blunt bob with a centre part and straight brow-length bangs; bright red hair.\nLegend, carried in her design and bearing: scornful brilliance, a plain hemp robe, a drumstick tucked through her sash.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: a Han court official's dress — layered robes with a broad belt and a hanging seal cord, a black jinxian guan cap, an ink brush and bound bamboo slips. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: no armor — a long floor-length robe with wide sleeves and a broad sash, a long elegant falling silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: wide sleeves trailing past the hands; an embroidered-band cross collar.\nDesign idea: Paired long robe panels overlap like the curved sides of a court drum, fastened with cross-laced tension cords at the waist.\nColours: verdigris, river blue, ivory, pale gold trim and a touch of jade green, with small accents of deep navy blue and black lacquer (Cao Wei).\nSignature item: a pair of war-drum sticks. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: the chaos of the late Eastern Han, around 184–200 AD: burning Luoyang, the Hulao Pass, Yellow Turban fields, warlord camps of rival banners, frontier steppe and the southern jungles of the Nanman.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her signature item held loosely at hip height, a cool, faint smile.\nStance and hands: Her head is level and her face looks toward the viewer; her feet stand naturally apart, one hand holding the paired drumsticks at hip height.\nSetting detail: A deserted ceremonial drum terrace beside a warlord courtyard.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 雄 or 禰, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "summary": "SUMMARY: hairstyle a chin-length blunt bob with a centre part and straight brow-length bangs; costume silhouette no armor — a long floor-length robe with wide sleeves and a broad sash, a long elegant falling silhouette; design idea Paired long robe panels overlap like the curved sides of a court drum, fastened with cross-laced tension cords at the waist.; face an elegant, refined presence; expression cool faint smile."
+ },
+ "execution": "sam-miheng-20261214",
+ "imported": "2026-12-15",
+ "qa": {
+  "reviewed": true,
+  "observations": [
+   "Single adult woman; whole figure inside frame; world-specific costume."
+  ],
+  "anatomy": "ok",
+  "exposure": "match",
+  "passed": true
+ },
+ "acceptance": "user selected 5 4 4; user approval for commit and normal main update",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ }
+}
