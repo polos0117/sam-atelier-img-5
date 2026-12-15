@@ -1,0 +1,214 @@
+{
+ "atelier": "samguk",
+ "card": "봉기",
+ "faction": "qun",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "봉기_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "fantasy",
+  "place": "fx_starstage",
+  "ofam": "game_cosplay",
+  "item": "gc_backless__ruched_halter",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "behind_head",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "up",
+  "turn": "right",
+  "time": "night",
+  "hair": "half_up",
+  "cosplay": {
+   "game": "attack_on_titan",
+   "character": "Lara Tybur",
+   "cut": "backless",
+   "round": 1,
+   "source": "anime",
+   "outfit": {
+    "key": "gc_backless__ruched_halter",
+    "design": "cosplay.backless.ruched_halter",
+    "ko": "셔링 홀터 미니",
+    "en": "a ruched halter mini dress with a fully open back and an asymmetric short hem",
+    "features": [
+     "allure",
+     "heels",
+     "strap"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "amused",
+  "preset": "behind_head_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "defiant"
+  },
+  "reaction": {
+   "id": "haughty.gap.2",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": true,
+   "ko": "기분 반전 — 경계 풀린 환한 웃음",
+   "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+   "expr": "amused"
+  }
+ },
+ "file": "봉기_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Feng Ji of the Three Kingdoms, off duty in an anime cosplay. Keep her face, eye and hair colours, skin tone and body proportions; expression and hair motion may change. In this cut she wears another character's costume: she is herself in that character's cosplay, not that character — her own face, hair colour and body stay exactly as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her wearing the anime cosplay chosen in SCENE — a daring adult cosplay of the anime or manga character named there, as worn to a cosplay event, an arcade night or a photo shoot. In this cut the outfit itself shows that anime or manga character: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: a stage under a painted night sky of crystal stars\nTime of day: night — the scene lit by lamps, screens or windows, dark outside.\nHair: her hair worn half-up, half-down — the top section tied back, the rest falling loose — same colour and length as the attached image.\nOutfit: a daring adult cosplay of Lara Tybur from Attack on Titan (final-arc adult looks), reinterpreted as a ruched halter mini dress with a fully open back and an asymmetric short hem; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette\nCOSPLAY SIGNATURE: whatever the cut, keep Lara Tybur's most recognisable signature item or detail clearly visible — the prop, accessory, emblem or colour block fans know the character by — so the cosplay reads as that character at first glance; a signature weapon appears only as a small charm or emblem, never held.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right arm bends behind her head, the hand cradling the back of her head, her elbow raised beside her head — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nREACTION: for once her nose comes down: her whole face softens into an unguarded, delighted smile. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — inside the crop, the chosen outfit is worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders and collarbones, skin clearly showing; the crop stays exactly where CROP sets it and never moves down to show more; intimate areas covered\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face, hair colour and body — not its garment, armor, regalia, ornaments, mecha plates or background, and none of her Three Kingdoms colours or emblems. The costume must read at first glance as that anime or manga character's look, rebuilt as a glamorous adult outfit in the cut SCENE names; she is a real woman in a cosplay, not the character — never the character's face, body or creature shape, no logo or readable text, and no weapon or prop weapon in her hands.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-15",
+ "refDesign": "gpt_free",
+ "record": "records/봉기/samguk-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "봉기",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "봉기": {
+    "era": "fantasy",
+    "place": "fx_starstage",
+    "ofam": "game_cosplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "behind_head_chest",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "chest_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "behind_head",
+    "left": "out",
+    "legs": "",
+    "gaze": "up",
+    "item": "gc_backless__ruched_halter",
+    "cosplay": {
+     "game": "attack_on_titan",
+     "character": "Lara Tybur",
+     "cut": "backless",
+     "round": 1,
+     "source": "anime",
+     "outfit": {
+      "key": "gc_backless__ruched_halter",
+      "design": "cosplay.backless.ruched_halter",
+      "ko": "셔링 홀터 미니",
+      "en": "a ruched halter mini dress with a fully open back and an asymmetric short hem",
+      "features": [
+       "allure",
+       "heels",
+       "strap"
+      ],
+      "kind": "dedicated"
+     }
+    },
+    "expr": "amused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "time": "night",
+    "hair": "half_up",
+    "turn": "right",
+    "temper": {
+     "base": "haughty",
+     "second": "defiant"
+    },
+    "reaction": {
+     "id": "haughty.gap.2",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": true,
+     "ko": "기분 반전 — 경계 풀린 환한 웃음",
+     "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+     "expr": "amused"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "normalized_size": [
+   1024,
+   1536
+  ],
+  "ref_sha256": "9e8f76b912031368c1c96eff7e652e4ecbb33ef2853d652d22f295da1c4928a3",
+  "png_sha256": "29fd455a1930d85af6e0ffe136b89ae393b60a0d07be27bfeb6c3aff08c9421d",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": [],
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "89e931a6aa83e237d8e96475074042ef183c74db2dc544a0b0c16ae14e942197",
+  "submitted_prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Feng Ji of the Three Kingdoms, off duty in an anime cosplay. Keep her face, eye and hair colours, skin tone and body proportions; expression and hair motion may change. In this cut she wears another character's costume: she is herself in that character's cosplay, not that character — her own face, hair colour and body stay exactly as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her wearing the anime cosplay chosen in SCENE — a daring adult cosplay of the anime or manga character named there, as worn to a cosplay event, an arcade night or a photo shoot. In this cut the outfit itself shows that anime or manga character: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: a stage under a painted night sky of crystal stars\nTime of day: night — the scene lit by lamps, screens or windows, dark outside.\nHair: her hair worn half-up, half-down — the top section tied back, the rest falling loose — same colour and length as the attached image.\nOutfit: a daring adult cosplay of Lara Tybur from Attack on Titan (final-arc adult looks), reinterpreted as a ruched halter mini dress with a fully open back and an asymmetric short hem; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette\nCOSPLAY SIGNATURE: whatever the cut, keep Lara Tybur's most recognisable signature item or detail clearly visible — the prop, accessory, emblem or colour block fans know the character by — so the cosplay reads as that character at first glance; a signature weapon appears only as a small charm or emblem, never held.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right arm bends behind her head, the hand cradling the back of her head, her elbow raised beside her head — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nREACTION: for once her nose comes down: her whole face softens into an unguarded, delighted smile. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — inside the crop, the chosen outfit is worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders and collarbones, skin clearly showing; the crop stays exactly where CROP sets it and never moves down to show more; intimate areas covered\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face, hair colour and body — not its garment, armor, regalia, ornaments, mecha plates or background, and none of her Three Kingdoms colours or emblems. The costume must read at first glance as that anime or manga character's look, rebuilt as a glamorous adult outfit in the cut SCENE names; she is a real woman in a cosplay, not the character — never the character's face, body or creature shape, no logo or readable text, and no weapon or prop weapon in her hands.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "cosplay": {
+   "game": "attack_on_titan",
+   "character": "Lara Tybur",
+   "cut": "backless",
+   "round": 1,
+   "source": "anime",
+   "outfit": {
+    "key": "gc_backless__ruched_halter",
+    "design": "cosplay.backless.ruched_halter",
+    "ko": "셔링 홀터 미니",
+    "en": "a ruched halter mini dress with a fully open back and an asymmetric short hem",
+    "features": [
+     "allure",
+     "heels",
+     "strap"
+    ],
+    "kind": "dedicated"
+   }
+  }
+ },
+ "execution": "sam-fengji-20261216-b0eb60",
+ "imported": "2026-12-16",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "acceptance": "user authorized completion and main push",
+ "qa": {
+  "reviewer": "codex visual review",
+  "image_sha256": "29fd455a1930d85af6e0ffe136b89ae393b60a0d07be27bfeb6c3aff08c9421d",
+  "anatomy": "ok",
+  "exposure": "match",
+  "passed": false,
+  "observations": [
+   "코스프레의 짧은 홀터 의상과 무대는 표현되나 원본 픽시컷보다 긴 머리로 바뀜.",
+   "노출검열을 이유로 재생성하지 않았고 실제 원본을 보존함."
+  ],
+  "cause": "생성 모델이 자세·머리 길이·크롭을 부분적으로 다르게 해석함."
+ }
+}

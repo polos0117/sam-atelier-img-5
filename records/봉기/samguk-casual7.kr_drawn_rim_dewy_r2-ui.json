@@ -1,0 +1,151 @@
+{
+ "atelier": "samguk",
+ "card": "봉기",
+ "faction": "qun",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "봉기_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "nation",
+  "place": "nation_training",
+  "ofam": "active",
+  "item": "cropped_jersey",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "hair_tuck",
+  "left": "down",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "forenoon",
+  "ofree": true,
+  "ofreeFamily": "swimwear",
+  "ofreeSitu": "free",
+  "ofreeRecent": "a glamping deck beside a lake — chest-deep in the water; a high arched stone bridge over a canal of an old water town in fine rain — standing with one foot up on a step; a stage under a painted night sky of crystal stars — standing; an indoor velodrome — racing a track bike low over the handlebar drops around the banked track; the Changban Bridge memorial — perched on a ledge or edge; overgrown jungle temple ruins — carries her keepsake low at her side",
+  "expr": "serious",
+  "preset": "stand_high_3q",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "defiant"
+  }
+ },
+ "file": "봉기_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Feng Ji of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — proud and divisive, ornate robes — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (old gilt yellow, deep navy, ivory white, rose gold trim and a touch of vermilion). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: A heated rooftop mineral-water pool beside sculptural ceramic steam chimneys, empty except for her, in clear late-morning light.\nActivity: She imperiously claims the warmest jet by bracing one palm on its ceramic rim; its unexpected upward spray lifts the detachable hip flounce of her swimsuit, revealing its securely fitted, fully lined high-cut base while she holds her ground.\nPose: Standing in shallow water with her torso three-quarter toward the camera, right arm down to the pool rim and right palm planted, left elbow forward and left hand holding a rolled towel against her ribs; her chin turns toward the plume, not the viewer.\nFraming: Vertical 2:3, seated camera height, full figure with the visible ceramic jet and the raised hip flounce fully in frame; water hides the lower legs naturally.\nTime of day (fixed): late morning — clear fresh daylight, soft short shadows — set your scene at this time.\nOutfit: A glacier-white architectural swimsuit with one sculpted diagonal shoulder bridge, a deep angular neckline, high-cut fully lined briefs joined by a narrow side panel, and a snap-on pleated peach hip flounce lifted by the mineral-water jet; opaque intimate coverage.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.\n",
+ "date": "2026-12-15",
+ "refDesign": "gpt_free",
+ "record": "records/봉기/samguk-casual7.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "봉기",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 7,
+  "scenes": {
+   "봉기": {
+    "era": "nation",
+    "place": "nation_training",
+    "ofam": "active",
+    "treeV": 2,
+    "prop": "",
+    "preset": "stand_high_3q",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front",
+    "head": "tilt",
+    "camera": "high",
+    "right": "hair_tuck",
+    "left": "down",
+    "legs": "",
+    "gaze": "camera",
+    "item": "cropped_jersey",
+    "expr": "serious",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "ofree": true,
+    "time": "forenoon",
+    "ofreeFamily": "swimwear",
+    "ofreeSitu": "free",
+    "ofreeRecent": "a glamping deck beside a lake — chest-deep in the water; a high arched stone bridge over a canal of an old water town in fine rain — standing with one foot up on a step; a stage under a painted night sky of crystal stars — standing; an indoor velodrome — racing a track bike low over the handlebar drops around the banked track; the Changban Bridge memorial — perched on a ledge or edge; overgrown jungle temple ruins — carries her keepsake low at her side",
+    "temper": {
+     "base": "haughty",
+     "second": "defiant"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "normalized_size": [
+   1024,
+   1536
+  ],
+  "ref_sha256": "9e8f76b912031368c1c96eff7e652e4ecbb33ef2853d652d22f295da1c4928a3",
+  "png_sha256": "069e8584054f43218008d43c537dfdf26129290f458dbb8f601f8917cbbc8f2b",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": [],
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "3f3172a47fc829ca6144656ccda660501bda955131aad351c97467d91c58aec7",
+  "submitted_prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Feng Ji of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — proud and divisive, ornate robes — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (old gilt yellow, deep navy, ivory white, rose gold trim and a touch of vermilion). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: A heated rooftop mineral-water pool beside sculptural ceramic steam chimneys, empty except for her, in clear late-morning light.\nActivity: She imperiously claims the warmest jet by bracing one palm on its ceramic rim; its unexpected upward spray lifts the detachable hip flounce of her swimsuit, revealing its securely fitted, fully lined high-cut base while she holds her ground.\nPose: Standing in shallow water with her torso three-quarter toward the camera, right arm down to the pool rim and right palm planted, left elbow forward and left hand holding a rolled towel against her ribs; her chin turns toward the plume, not the viewer.\nFraming: Vertical 2:3, seated camera height, full figure with the visible ceramic jet and the raised hip flounce fully in frame; water hides the lower legs naturally.\nTime of day (fixed): late morning — clear fresh daylight, soft short shadows — set your scene at this time.\nOutfit: A glacier-white architectural swimsuit with one sculpted diagonal shoulder bridge, a deep angular neckline, high-cut fully lined briefs joined by a narrow side panel, and a snap-on pleated peach hip flounce lifted by the mineral-water jet; opaque intimate coverage.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.\n",
+  "free_design": {
+   "Place": "A heated rooftop mineral-water pool beside sculptural ceramic steam chimneys, empty except for her, in clear late-morning light.",
+   "Activity": "She imperiously claims the warmest jet by bracing one palm on its ceramic rim; its unexpected upward spray lifts the detachable hip flounce of her swimsuit, revealing its securely fitted, fully lined high-cut base while she holds her ground.",
+   "Pose": "Standing in shallow water with her torso three-quarter toward the camera, right arm down to the pool rim and right palm planted, left elbow forward and left hand holding a rolled towel against her ribs; her chin turns toward the plume, not the viewer.",
+   "Framing": "Vertical 2:3, seated camera height, full figure with the visible ceramic jet and the raised hip flounce fully in frame; water hides the lower legs naturally.",
+   "Outfit": "A glacier-white architectural swimsuit with one sculpted diagonal shoulder bridge, a deep angular neckline, high-cut fully lined briefs joined by a narrow side panel, and a snap-on pleated peach hip flounce lifted by the mineral-water jet; opaque intimate coverage."
+  },
+  "free_prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Feng Ji of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — proud and divisive, ornate robes — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (old gilt yellow, deep navy, ivory white, rose gold trim and a touch of vermilion). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place). Show one moment only — never pair a calm, nothing-happens moment (no accident, all is well) with a mishap or event in the same Activity. Write Framing for this image's own aspect ratio, the one in the Output or FRAME line — never name another ratio or orientation. Choose a framing that keeps everything your Activity depends on fully in view — if it happens at her feet or on the ground, show her feet and that ground. Only your filled lines (Place, Activity, Pose, Framing, Outfit) and the fixed time, situation and world lines reach the image model — the guidance lines in this block do not — so write the event, the situation and the outfit family you chose into your own lines.\nRecent scenes to avoid: a glamping deck beside a lake — chest-deep in the water; a high arched stone bridge over a canal of an old water town in fine rain — standing with one foot up on a step; a stage under a painted night sky of crystal stars — standing; an indoor velodrome — racing a track bike low over the handlebar drops around the banked track; the Changban Bridge memorial — perched on a ledge or edge; overgrown jungle temple ruins — carries her keepsake low at her side.\nPlace: A heated rooftop mineral-water pool beside sculptural ceramic steam chimneys, empty except for her, in clear late-morning light.\nActivity: She imperiously claims the warmest jet by bracing one palm on its ceramic rim; its unexpected upward spray lifts the detachable hip flounce of her swimsuit, revealing its securely fitted, fully lined high-cut base while she holds her ground.\nPose: Standing in shallow water with her torso three-quarter toward the camera, right arm down to the pool rim and right palm planted, left elbow forward and left hand holding a rolled towel against her ribs; her chin turns toward the plume, not the viewer.\nFraming: Vertical 2:3, seated camera height, full figure with the visible ceramic jet and the raised hip flounce fully in frame; water hides the lower legs naturally.\nOutfit family (required): swimwear — any swimwear outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nTemperament: haughty, with a streak of defiant — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): late morning — clear fresh daylight, soft short shadows — set your scene at this time.\nOutfit: A glacier-white architectural swimsuit with one sculpted diagonal shoulder bridge, a deep angular neckline, high-cut fully lined briefs joined by a narrow side panel, and a snap-on pleated peach hip flounce lifted by the mineral-water jet; opaque intimate coverage.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin."
+ },
+ "execution": "sam-fengji-20261216-b0eb60",
+ "imported": "2026-12-16",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "acceptance": "user authorized completion and main push",
+ "qa": {
+  "reviewer": "codex visual review",
+  "image_sha256": "069e8584054f43218008d43c537dfdf26129290f458dbb8f601f8917cbbc8f2b",
+  "anatomy": "ok",
+  "exposure": "match",
+  "passed": false,
+  "observations": [
+   "짧은 머리·수영복·도자기 분출수·수건과 두 팔 연결 확인. 물속 하체는 자연스럽게 일부 가림.",
+   "노출검열을 이유로 재생성하지 않았고 실제 원본을 보존함."
+  ],
+  "cause": "생성 모델이 자세·머리 길이·크롭을 부분적으로 다르게 해석함."
+ }
+}

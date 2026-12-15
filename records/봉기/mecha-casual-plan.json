@@ -1,0 +1,408 @@
+{
+ "card": "봉기",
+ "world": "mecha",
+ "seed": 377140846,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:the_apothecary_diaries/latex · situ:undone · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/b0eb60ad9e34/fengji/cosplay-usage/records,/workspace/scratch/cb01e615837b/pkm-atelier-img-2/records,/workspace/scratch/cb01e615837b/pkm-atelier-img-5/records,/workspace/scratch/cb01e615837b/pkm-atelier-img-6/records,/workspace/scratch/cb01e615837b/pkm-atelier-img/records,/workspace/scratch/cb01e615837b/pkm-atelier-img-4/records,/workspace/scratch/cb01e615837b/pkm-atelier-img-3/records,/workspace/scratch/88baf51779e2/element-atelier-img/records,/workspace/scratch/9e5996f65116/element-atelier-img/records,/workspace/scratch/9e5996f65116/element-atelier-img-5/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_archery",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_3q_high",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_bartender_gown",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "qt_snowflake_lashes",
+   "time": "forenoon",
+   "light": "dappled",
+   "turn": "",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_room",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_satin_long_pj",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "tr_proud_rematch",
+   "time": "lamplight",
+   "weather": "rain",
+   "light": "top",
+   "spot": "left_third",
+   "depth": "layered",
+   "turn": "",
+   "ostyle": {
+    "layer": "cardigan",
+    "acc": "anklet"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 휙 · 턱 높이",
+    "en": "she tosses her head back, chin high and shoulders back, as if the result were obvious",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "reach_shelf",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "tiptoe",
+   "gaze": "",
+   "item": "gc_latex__halter_catsuit",
+   "cosplay": {
+    "game": "the_apothecary_diaries",
+    "character": "Gyokuyou",
+    "cut": "latex",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_latex__halter_catsuit",
+     "design": "cosplay.latex.halter_catsuit",
+     "ko": "홀터 라텍스 캣수트",
+     "en": "a glossy latex halter catsuit with bare shoulders and an open back",
+     "features": [
+      "allure",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "fluorescent",
+   "hair": "one_side",
+   "depth": "flat",
+   "turn": "right",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 돌리고 머리 넘김",
+    "en": "she has turned her shoulder to the people around her, chin lifted high, her left hand flicking her hair back over her shoulder",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "active",
+   "item": "esports_jersey",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jog_full",
+   "use": "",
+   "posture": "jog",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "jog_arms",
+   "left": "jog_arms",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "color": "denim",
+   "shade": "indigo",
+   "situ": "undone",
+   "time": "noon",
+   "hair": "tucked",
+   "light": "back",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "acc": "sun_visor",
+    "pattern": "stripe"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wave_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "wave",
+   "left": "chest_hand",
+   "legs": "",
+   "gaze": "camera",
+   "item": "forest_spirit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "day_indoor",
+   "hair": "tied",
+   "light": "low_warm",
+   "turn": "front",
+   "ostyle": {
+    "placement": "piping"
+   },
+   "moment": "confetti",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꼬리로 렌즈 · 눈썹 아치",
+    "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_lookback",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_pause",
+   "gaze": "camera",
+   "item": "pt_slip_fur",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "dawn",
+   "light": "side",
+   "spot": "right_third",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "moment": "heels_kicked",
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "nation",
+   "place": "nation_orbit_berth",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_vsign",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "v_sign",
+   "left": "natural",
+   "legs": "float_tucked",
+   "gaze": "camera",
+   "item": "rs_crochet_cover",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a traditional archery ground beside a temple wall — seated on a chair; her crew cabin aboard a starship — lying on her front; an escape room dressed as an old study — standing close to a high shelf or line; a riverside cycle path with a parked bicycle — jogging at an easy pace; a mirrored labyrinth of endless reflections and soft coloured light — standing; a sunlit white marble temple — carries her keepsake low at her side",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_tower",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wall_hair",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "od_anorak_skirt",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "rush",
+   "time": "golden",
+   "ofreeRecent": "a traditional archery ground beside a temple wall — seated on a chair; her crew cabin aboard a starship — lying on her front; an escape room dressed as an old study — standing close to a high shelf or line; a riverside cycle path with a parked bicycle — jogging at an easy pace; a mirrored labyrinth of endless reflections and soft coloured light — standing; a sunlit white marble temple — carries her keepsake low at her side",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   }
+  }
+ ]
+}

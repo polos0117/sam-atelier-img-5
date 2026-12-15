@@ -1,0 +1,420 @@
+{
+ "card": "봉기",
+ "world": "samguk",
+ "seed": 377140844,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:attack_on_titan/backless · situ:sweat · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/b0eb60ad9e34/fengji/cosplay-usage/records,/workspace/scratch/cb01e615837b/pkm-atelier-img-2/records,/workspace/scratch/cb01e615837b/pkm-atelier-img-5/records,/workspace/scratch/cb01e615837b/pkm-atelier-img-6/records,/workspace/scratch/cb01e615837b/pkm-atelier-img/records,/workspace/scratch/cb01e615837b/pkm-atelier-img-4/records,/workspace/scratch/cb01e615837b/pkm-atelier-img-3/records,/workspace/scratch/88baf51779e2/element-atelier-img/records,/workspace/scratch/9e5996f65116/element-atelier-img/records,/workspace/scratch/9e5996f65116/element-atelier-img-5/records",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "glamping_deck",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_dance_crew_corset",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "wear_stage_inear",
+   "time": "dusk",
+   "hair": "down",
+   "spot": "right_third",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "acc": "hair_clip"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 휙 · 턱 높이",
+    "en": "she tosses her head back, chin high and shoulders back, as if the result were obvious",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_rain_bridge",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "step_pause",
+   "use": "",
+   "posture": "step_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_chore_jacket",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "peach",
+   "denier": "d60",
+   "event": "tr_proud_chest",
+   "light": "side",
+   "spot": "left_third",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "material": "tweed",
+    "wear": "half_tuck",
+    "fit": "cropped",
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 턱 내밀어 맞섬",
+    "en": "she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "behind_head_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "behind_head",
+   "left": "out",
+   "legs": "",
+   "gaze": "up",
+   "item": "gc_backless__ruched_halter",
+   "cosplay": {
+    "game": "attack_on_titan",
+    "character": "Lara Tybur",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_backless__ruched_halter",
+     "design": "cosplay.backless.ruched_halter",
+     "ko": "셔링 홀터 미니",
+     "en": "a ruched halter mini dress with a fully open back and an asymmetric short hem",
+     "features": [
+      "allure",
+      "heels",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night",
+   "hair": "half_up",
+   "turn": "right",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 경계 풀린 환한 웃음",
+    "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "ac_cycling_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cycle_sprint_env",
+   "use": "",
+   "posture": "cycle_sprint",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "handle_both",
+   "left": "handle_both",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "color": "vivid",
+   "shade": "cobalt",
+   "denier": "d40",
+   "situ": "sweat",
+   "time": "lamplight",
+   "light": "low_warm",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "fit": "cropped",
+    "acc": "cap_backward",
+    "pattern": "gradient"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_changban",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_brace",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "knees_together",
+   "gaze": "camera",
+   "item": "gt_harness_mini",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "overcast",
+   "weather": "autumn",
+   "hair": "side_tail",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_jungle_ruins",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "slit_wedding",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "morning",
+   "hair": "hairband",
+   "spot": "right_third",
+   "turn": "right",
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "nation",
+   "place": "nation_training",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_high_3q",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "item": "cropped_jersey",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "forenoon",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a glamping deck beside a lake — chest-deep in the water; a high arched stone bridge over a canal of an old water town in fine rain — standing with one foot up on a step; a stage under a painted night sky of crystal stars — standing; an indoor velodrome — racing a track bike low over the handlebar drops around the banked track; the Changban Bridge memorial — perched on a ledge or edge; overgrown jungle temple ruins — carries her keepsake low at her side",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "library_reading",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_work",
+   "use": "laptop_type",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "visual_kei",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "celebration",
+   "time": "dawn",
+   "ofreeRecent": "a glamping deck beside a lake — chest-deep in the water; a high arched stone bridge over a canal of an old water town in fine rain — standing with one foot up on a step; a stage under a painted night sky of crystal stars — standing; an indoor velodrome — racing a track bike low over the handlebar drops around the banked track; the Changban Bridge memorial — perched on a ledge or edge; overgrown jungle temple ruins — carries her keepsake low at her side",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   }
+  }
+ ]
+}
