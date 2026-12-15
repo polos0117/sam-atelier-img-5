@@ -1,0 +1,406 @@
+{
+ "card": "손호",
+ "world": "mecha",
+ "seed": 1512436,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:marvel_endgame/street · situ:sweat · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/03abab26998b/usage-index-records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "swan_boat",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_cross_prop",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_sculpt_wireframe",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "f_wu_leap",
+   "time": "neon",
+   "hair": "braid",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "bangles"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "fiery",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_cockpit",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mc_locker",
+   "use": "phelmet_hug",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "amuse_date",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "dusk",
+   "weather": "snow",
+   "spot": "right_third",
+   "depth": "layered",
+   "view": "foreground",
+   "turn": "right",
+   "ostyle": {
+    "fit": "high_waist"
+   },
+   "moment": "holo_glow",
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_street__short_jacket",
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Ultron",
+    "cut": "street",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_street__short_jacket",
+     "design": "cosplay.street.short_jacket",
+     "ko": "오픈 숏 재킷 + 브라렛 + 미니",
+     "en": "an open cropped jacket over a bralette and a fitted micro mini skirt",
+     "features": [
+      "allure",
+      "cleavage",
+      "collar",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "umbrella_share",
+   "time": "night",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.ev",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 볼 가득 우물우물",
+    "en": "even in the middle of it her cheeks are round and full with a mouthful she has not finished, still chewing",
+    "expr": "relieved"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_wall_use",
+   "use": "pop_unwrap",
+   "posture": "sit_floor",
+   "support": "back_wall",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "od_bib_overall",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "rush",
+   "time": "golden",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; a moonlit forest glade carpeted with softly glowing mushrooms and flowers; a neon-lit game arcade; a resort cabana with a shaded daybed by the water; Her private home audio-recording nook beside a dawn-lit window — While recording a fierce spoken-word take she has just struck the desk to accent her final line; a Roman marble bath hall; An empty indoor squash court under cool white ceiling lights — Between games she casually bounces a squash ball on the strings of her racket while holding a tall drink in the other hand; an underwater palace hall behind great glass arches; a swan-shaped pedal boat on a calm park lake — tucks a smartphone into the neckline of her top; the cockpit of a small starship of her world — holds a sleek pilot helmet with a tinted visor tucked under her arm against her side; a stage under a painted night sky of crystal stars — holds a microphone close to her lips; a night river covered with floating paper lanterns — holds her keepsake in both hands in front of her; a wrestling room — in a taekwondo front stance on the mat; the riverside park at the Red Cliffs on the Yangtze — holds a wide-brimmed straw sun hat loosely by the brim at her side",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "glutton"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_lanternriver",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "recline_both",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "sea_nymph",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "denier": "d60",
+   "time": "night",
+   "light": "side",
+   "spot": "left_third",
+   "turn": "front",
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_lookback",
+   "use": "camera_carry",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "contrapposto",
+   "gaze": "camera",
+   "item": "ac_dance_set",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; a moonlit forest glade carpeted with softly glowing mushrooms and flowers; a neon-lit game arcade; a resort cabana with a shaded daybed by the water; Her private home audio-recording nook beside a dawn-lit window — While recording a fierce spoken-word take she has just struck the desk to accent her final line; a Roman marble bath hall; An empty indoor squash court under cool white ceiling lights — Between games she casually bounces a squash ball on the strings of her racket while holding a tall drink in the other hand; an underwater palace hall behind great glass arches; a swan-shaped pedal boat on a calm park lake — tucks a smartphone into the neckline of her top; the cockpit of a small starship of her world — holds a sleek pilot helmet with a tinted visor tucked under her arm against her side; a stage under a painted night sky of crystal stars — holds a microphone close to her lips; a night river covered with floating paper lanterns — holds her keepsake in both hands in front of her; a wrestling room — in a taekwondo front stance on the mat; the riverside park at the Red Cliffs on the Yangtze — holds a wide-brimmed straw sun hat loosely by the brim at her side",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "glutton"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "wrestling_room",
+   "ofam": "active",
+   "item": "tkd_dobok_crop",
+   "treeV": 2,
+   "prop": "",
+   "preset": "tkd_punch_full",
+   "use": "",
+   "posture": "tkd_punch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "move_arms",
+   "left": "move_arms",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "situ": "sweat",
+   "time": "fluorescent",
+   "light": "low_warm",
+   "turn": "left",
+   "ostyle": {
+    "material": "ribbed",
+    "acc": "cap_backward",
+    "pattern": "stripe"
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "fiery.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 내밀고 렌즈를 노려봄",
+    "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_redcliff",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "sunhat_side",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "od_convertible",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "dusty_lilac",
+   "denier": "d80",
+   "time": "forenoon",
+   "hair": "pinned_up",
+   "light": "back",
+   "depth": "deep",
+   "ostyle": {
+    "material": "washed_denim",
+    "layer": "vest",
+    "pattern": "plain"
+   }
+  }
+ ]
+}

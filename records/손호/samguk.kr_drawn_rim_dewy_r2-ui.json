@@ -1,0 +1,124 @@
+{
+ "atelier": "samguk",
+ "card": "손호",
+ "faction": "wu",
+ "role": "lord",
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "azure",
+   "impression": "elegant",
+   "expr": "cold_smile",
+   "skin_tone": "golden_tan",
+   "age": "early_20s",
+   "eye_size": "large",
+   "eye_tilt": "level",
+   "mark": "smoky",
+   "brows": "straight_thick",
+   "nose": "pointed_tip",
+   "lips": "plush_pout",
+   "face_shape": "diamond",
+   "eyes": "droopy_soft"
+  },
+  "silhouette": {
+   "body": "athletic_hourglass",
+   "hair_color": "lime",
+   "hair": "side_ponytail",
+   "bangs": "wispy"
+  },
+  "sil": "tiger_pelt",
+  "outfit_detail": [
+   "banded_collar",
+   "bracer_sleeves"
+  ],
+  "chest": "sideboob"
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "손호_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Sun Hao of the Romance of the Three Kingdoms, reimagined as an adult woman — the cruel last emperor of Wu who hastened its end.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early twenties — an adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: an elegant, refined presence; light warm-beige skin with a golden undertone; diamond-shaped face with high, sculpted cheekbones and a narrow pointed chin; large eyes — soft, gently downturned eyes, level outer eye corners; thick, straight brows; a slim nose with a delicately pointed tip; soft, full lips; azure-blue eyes; smoky dark eye makeup.\nBody and hair: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips build; a side ponytail over one shoulder with wispy see-through bangs; lime-green hair.\nLegend, carried in her design and bearing: tyranny and decadence, lavish dark-red imperial robes.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: Han-dynasty ruler's regalia — layered silk robes in her faction's colours with broad embroidered sleeves, a jade-and-gold guan headpiece or a mian crown with beaded strings, jade pendants at the sash, a ceremonial jian sword at the belt. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: a tiger-pelt cape, its head draped over one shoulder so her hair stays uncovered, forelegs knotted at her chest, over a short lamellar skirt — a fierce, beast-pelted silhouette. It sets the shape and any material it names; keep ornaments and rank.\nCostume details: an embroidered-band cross collar; sleeves tucked into bronze bracers.\nColours: scarlet, river teal, black lacquer, bronze trim and a touch of plum wine.\nSignature item: a jeweled wine cup. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the top open at both sides from the underarm, showing the side curve of her bust, no cleavage line, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Eastern Wu along the Yangtze, around 200–280 AD: the river capital Jianye, great war junks with crimson sails, river fortresses, southern rain and lotus marshes, the fire ships of the Red Cliffs.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her cup gripped firmly at chest height, a determined look.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 吳 or 孫, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-15",
+ "variant": 2,
+ "record": "records/손호/samguk.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "손호",
+  "out": "world",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "손호|samguk": {}
+  },
+  "looks": {
+   "손호|samguk": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "손호|samguk": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "variant": "ours2",
+  "design": "ours",
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "7833a46e5231a6e705fa0c006342fab2d79dfeda90be82ac260aecfba9d18230",
+  "png_sha256": "b3ceae54eec675b2e0f5f1dfcd06fd1ec139d270333307a368fdc47cf659a37c",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": []
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "성인 여성 한 명, 전신과 양발 확인, 세계별 배경 및 술잔 소품 확인",
+   "뚜렷한 추가 팔·다리는 보이지 않음; 가려진 손가락의 세부 확인은 제한됨"
+  ],
+  "cause": ""
+ },
+ "execution": "sam-sunhao-03abab-20261215",
+ "imported": "2026-12-15",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected",
+  "selection": "4 3 4"
+ },
+ "acceptance": "user_selection_2026-12-15 4 3 4"
+}

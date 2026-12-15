@@ -1,0 +1,415 @@
+{
+ "card": "손호",
+ "world": "fantasy",
+ "seed": 1512435,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:claymore/festival · situ:strap · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/03abab26998b/usage-index-records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_plank",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_sculpt_ruffle_wave",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "snowball_ambush",
+   "time": "noon",
+   "light": "dappled",
+   "spot": "left_third",
+   "depth": "deep",
+   "view": "foreground",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_spirit_spring",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mg_potion",
+   "use": "",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_knit_bodycon",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "butter",
+   "denier": "d40",
+   "event": "stopped_working.wand",
+   "light": "side",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "floral"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.ev.2",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 먹을 것 쪽으로 고개 · 코",
+    "en": "her head has turned toward the nearest food even in the middle of it, her nose lifted to the smell and her eyes lit up",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "cinema_lobby",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_prop",
+   "use": "cup_peek",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "at_prop",
+   "item": "gc_festival__yukata_offshoulder",
+   "cosplay": {
+    "game": "claymore",
+    "character": "Irene",
+    "cut": "festival",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_festival__yukata_offshoulder",
+     "design": "cosplay.festival.yukata_offshoulder",
+     "ko": "오프숄더 유카타",
+     "en": "a short off-shoulder yukata with bare shoulders, wide sleeves and a fitted obi",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "day_indoor",
+   "hair": "tucked",
+   "depth": "flat",
+   "turn": "front",
+   "temper": {
+    "base": "fiery",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_cloudpavilion",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_raise_3q",
+   "use": "tamb_shake",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "",
+   "item": "hw2_skeleton_tailored",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "turn": "left",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "fiery.gap.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 수줍게 볼 붉음",
+    "en": "for once she is soft and shy, her shoulders dropped and her cheeks pink",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_night",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "of_shirt_trousers",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "r_lord_shelter",
+   "time": "neon",
+   "spot": "right_third",
+   "turn": "",
+   "ostyle": {
+    "material": "knit",
+    "wear": "sleeves_up",
+    "acc": "round_glasses"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 볼 가득 우물우물",
+    "en": "even in the middle of it her cheeks are round and full with a mouthful she has not finished, still chewing",
+    "expr": "relieved"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_tower",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_chin_high",
+   "use": "book_hold",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "chin_table",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_flannel_vest",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "seasonal",
+   "time": "morning",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; a moonlit forest glade carpeted with softly glowing mushrooms and flowers; a neon-lit game arcade; a resort cabana with a shaded daybed by the water; Her private home audio-recording nook beside a dawn-lit window — While recording a fierce spoken-word take she has just struck the desk to accent her final line; a Roman marble bath hall; An empty indoor squash court under cool white ceiling lights — Between games she casually bounces a squash ball on the strings of her racket while holding a tall drink in the other hand; an underwater palace hall behind great glass arches; a restored wooden plank road bolted to a sheer cliff in Sichuan — holds a small hand lantern low at her side; a clear spring glowing with soft blue light in a mossy grotto — holds a small potion bottle of glowing liquid up to the light; a cinema lobby with a popcorn counter — tilts a cup; an open pavilion floating above a sea of clouds at sunrise — shakes a tambourine high above her head; an amusement park at night — peels the wrapper off an ice pop on a wooden stick; a circus tent ring under a striped canopy — holds her keepsake in both hands in front of her",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "glutton"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "kneel_work",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "ed_balloon_sleeve",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "lamplight",
+   "light": "top",
+   "view": "foreground",
+   "turn": "right",
+   "ostyle": {
+    "material": "w_elven_silk",
+    "acc": "hair_ribbon"
+   },
+   "moment": "heels_kicked",
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "fiery.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+    "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "umbrella_shoulder",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "od_flannel_vest",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; a moonlit forest glade carpeted with softly glowing mushrooms and flowers; a neon-lit game arcade; a resort cabana with a shaded daybed by the water; Her private home audio-recording nook beside a dawn-lit window — While recording a fierce spoken-word take she has just struck the desk to accent her final line; a Roman marble bath hall; An empty indoor squash court under cool white ceiling lights — Between games she casually bounces a squash ball on the strings of her racket while holding a tall drink in the other hand; an underwater palace hall behind great glass arches; a restored wooden plank road bolted to a sheer cliff in Sichuan — holds a small hand lantern low at her side; a clear spring glowing with soft blue light in a mossy grotto — holds a small potion bottle of glowing liquid up to the light; a cinema lobby with a popcorn counter — tilts a cup; an open pavilion floating above a sea of clouds at sunrise — shakes a tambourine high above her head; an amusement park at night — peels the wrapper off an ice pop on a wooden stick; a circus tent ring under a striped canopy — holds her keepsake in both hands in front of her",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "glutton"
+   }
+  }
+ ]
+}
