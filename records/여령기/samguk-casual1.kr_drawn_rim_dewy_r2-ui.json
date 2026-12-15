@@ -1,0 +1,151 @@
+{
+ "atelier": "samguk",
+ "card": "여령기",
+ "faction": "qun",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "여령기_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "heritage",
+  "place": "heritage_filmset",
+  "ofam": "roleplay",
+  "item": "rp_vinyl_stage_leotard",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "dusk",
+  "event": "tr_filial_parcels",
+  "light": "back",
+  "depth": "flat",
+  "view": "foreground",
+  "wcol": true,
+  "expr": "flustered",
+  "preset": "stand_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "fiery"
+  },
+  "reaction": {
+   "id": "haughty.ev.challenge",
+   "sit": "ev.challenge",
+   "lead": "base",
+   "gap": false,
+   "ko": "고개 휙 · 턱 높이",
+   "en": "she tosses her head back, chin high and shoulders back, as if the result were obvious",
+   "expr": "proud"
+  },
+  "poseBy": "event"
+ },
+ "file": "여령기_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Lü Lingqi of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — fierce pride and martial skill, two pheasant-tail plumes like her father, red-and-black armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (cardinal red, black lacquer, white plume accents, silver trim and a touch of sky blue). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a crescent-bladed halberd) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: a present-day place where the Three Kingdoms is remembered — a museum of Han relics, a restored plank road, the Red Cliffs park, an old city wall, a Chengdu teahouse, the Wuhou Shrine, a Guan Yu temple, Baidicheng, the Changban Bridge, a film set, an opera dressing room, a calligraphy class or a festival street.\n\nSCENE (chosen):\nPlace: a Three Kingdoms film-set street — painted Han-style gates, banners on poles, prop carts and set lights between takes\nEVENT — the picture is about this instant, caught mid-way: she is setting off home with so many wrapped gifts for her family piled in her arms that she can barely see over them — one parcel is sliding off the top as she staggers.\nTime of day: dusk — blue hour, lights coming on; a deep blue sky, the first lights coming on around her.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a vinyl stage costume cut as a stage leotard with sheer tights — glossy vinyl and high boots\nWorld colours: this everyday outfit takes the colour combination of her outfit in the attached image — cardinal red, black lacquer, white plume accents, silver trim and a touch of sky blue: its first, base colour as the outfit's main colour, the other colours on the secondary pieces and any metal or accent only as small accents. It stays an everyday outfit in those colours, not the costume.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she tosses her head back, chin high and shoulders back, as if the result were obvious, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nWORLD CUT: SCENE's World colours line is the one exception to the rules above that keep the attached image's palette out of the clothes — follow it exactly, on the everyday outfit SCENE names; the attached image's garment, armor, regalia, ornaments and mecha plates still stay behind, and the outfit is never restyled into armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus; the people around her belong to the same event and react to it — a passer-by darts in to catch the falling parcel — same ground, light and style, sized for their distance, never posing beside her or facing the camera. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: lean and toned — a slim, firm waist with softly defined vertical abs and lightly sculpted arms and shoulders, a full bust — keep this exact build from the attached image, neither slimmer nor fuller.\n\nMIDRIFF: wherever her stomach is bare, it shows a soft, subtle six-pack — lightly defined abdominal segments in two neat columns of three on a flat, firm, toned midriff; feminine and gently shaded, an athletic woman's abs, never a hard, deeply carved bodybuilder six-pack. If her outfit covers her stomach, keep it covered.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-15",
+ "record": "records/여령기/samguk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "여령기",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "여령기": {
+    "era": "heritage",
+    "place": "heritage_filmset",
+    "ofam": "roleplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "stand_use",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "rp_vinyl_stage_leotard",
+    "expr": "flustered",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "event": "tr_filial_parcels",
+    "time": "dusk",
+    "light": "back",
+    "depth": "flat",
+    "view": "foreground",
+    "turn": "",
+    "wcol": true,
+    "poseBy": "event",
+    "temper": {
+     "base": "haughty",
+     "second": "fiery"
+    },
+    "reaction": {
+     "id": "haughty.ev.challenge",
+     "sit": "ev.challenge",
+     "lead": "base",
+     "gap": false,
+     "ko": "고개 휙 · 턱 높이",
+     "en": "she tosses her head back, chin high and shoulders back, as if the result were obvious",
+     "expr": "proud"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "ref_sha256": "9b6e8bb751e4d02642046ae145f8347ec96f6fddd5adbc36d4b6a7070b95b9ca",
+  "png_sha256": "da8d0868e828c77899fc7816ee81c8b75d5834cbb74a13be6ea27aef5a595c4b",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "2c4425af90216988b19d746d522ce3478c654d4f8e65f5fd10c0dcb0d157098d",
+  "submitted_prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Lü Lingqi of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — fierce pride and martial skill, two pheasant-tail plumes like her father, red-and-black armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (cardinal red, black lacquer, white plume accents, silver trim and a touch of sky blue). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a crescent-bladed halberd) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: a present-day place where the Three Kingdoms is remembered — a museum of Han relics, a restored plank road, the Red Cliffs park, an old city wall, a Chengdu teahouse, the Wuhou Shrine, a Guan Yu temple, Baidicheng, the Changban Bridge, a film set, an opera dressing room, a calligraphy class or a festival street.\n\nSCENE (chosen):\nPlace: a Three Kingdoms film-set street — painted Han-style gates, banners on poles, prop carts and set lights between takes\nEVENT — the picture is about this instant, caught mid-way: she is setting off home with so many wrapped gifts for her family piled in her arms that she can barely see over them — one parcel is sliding off the top as she staggers.\nTime of day: dusk — blue hour, lights coming on; a deep blue sky, the first lights coming on around her.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a vinyl stage costume cut as a stage leotard with sheer tights — glossy vinyl and high boots\nWorld colours: this everyday outfit takes the colour combination of her outfit in the attached image — cardinal red, black lacquer, white plume accents, silver trim and a touch of sky blue: its first, base colour as the outfit's main colour, the other colours on the secondary pieces and any metal or accent only as small accents. It stays an everyday outfit in those colours, not the costume.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she tosses her head back, chin high and shoulders back, as if the result were obvious, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nWORLD CUT: SCENE's World colours line is the one exception to the rules above that keep the attached image's palette out of the clothes — follow it exactly, on the everyday outfit SCENE names; the attached image's garment, armor, regalia, ornaments and mecha plates still stay behind, and the outfit is never restyled into armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus; the people around her belong to the same event and react to it — a passer-by darts in to catch the falling parcel — same ground, light and style, sized for their distance, never posing beside her or facing the camera. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: lean and toned — a slim, firm waist with softly defined vertical abs and lightly sculpted arms and shoulders, a full bust — keep this exact build from the attached image, neither slimmer nor fuller.\n\nMIDRIFF: wherever her stomach is bare, it shows a soft, subtle six-pack — lightly defined abdominal segments in two neat columns of three on a flat, firm, toned midriff; feminine and gently shaded, an athletic woman's abs, never a hard, deeply carved bodybuilder six-pack. If her outfit covers her stomach, keep it covered.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin."
+ },
+ "execution": "sam-lvlingqi-08104",
+ "imported": "2026-12-15",
+ "qa": {
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "선택 세계컷을 첨부하여 생성. 일부 장면은 참고 의상의 장식이 남거나 계획 의상·행동과 차이가 있을 수 있어 검수 기록과 함께 원본 보존."
+  ]
+ }
+}

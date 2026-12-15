@@ -1,0 +1,425 @@
+{
+ "card": "여령기",
+ "world": "samguk",
+ "seed": 1515222,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:genshin_impact/street · situ:strap · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/08104c43be91/usage-index-records",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_filmset",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_vinyl_stage_leotard",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "tr_filial_parcels",
+   "time": "dusk",
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "turn": "",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "haughty.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 휙 · 턱 높이",
+    "en": "she tosses her head back, chin high and shoulders back, as if the result were obvious",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_cliff_pavilion",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wx_flute",
+   "use": "xiao_play",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "down",
+   "item": "rs_short_kaftan",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "overcast",
+   "weather": "fog",
+   "light": "dappled",
+   "spot": "left_third",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "material": "satin",
+    "acc": "hair_ribbon"
+   },
+   "moment": "bamboo_leaves",
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "pc_bang",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_side_low",
+   "use": "phones_neck",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "gc_street__crop_wrap_skirt",
+   "cosplay": {
+    "game": "genshin_impact",
+    "character": "Tighnari",
+    "cut": "street",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_street__crop_wrap_skirt",
+     "design": "everyday.crop_wrap_skirt",
+     "ko": "크롭탑 + 슬릿 랩스커트",
+     "en": "a cropped top and a wrap skirt with a high slit",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "crop_wrap_skirt"
+     }
+    }
+   },
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "lamplight",
+   "spot": "right_third",
+   "turn": "right",
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_castle",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "salute_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "high_slit_gown",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_blue",
+   "event": "stopped_working.lantern",
+   "time": "day_indoor",
+   "hair": "pinned_up",
+   "light": "top",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "material": "w_damask",
+    "wear": "belted",
+    "acc": "brooch",
+    "pattern": "gradient"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "haughty.gap.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 경계 풀린 환한 웃음",
+    "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "cup_knee",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_cutout_mini",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "forenoon",
+   "light": "side",
+   "spot": "left_third",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "material": "velvet",
+    "wear": "off_shoulder",
+    "acc": "sunglasses"
+   },
+   "moment": "bubbles_float",
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "fiery.any.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 내밀고 턱 내지름",
+    "en": "her shoulders are hunched forward and her chin thrust out, her whole upper body tense as if about to go off",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtain_open_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "curtain_open",
+   "left": "curtain_open",
+   "legs": "",
+   "gaze": "camera",
+   "item": "bridal_prep_robe",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "noon",
+   "weather": "summer",
+   "light": "two_tone",
+   "depth": "layered",
+   "ostyle": {
+    "acc": "hair_clip",
+    "placement": "tonal_layers"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_jungle_ruins",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw2_vampire_jumpsuit",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "work_moment",
+   "time": "morning",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; a moonlit forest glade carpeted with softly glowing mushrooms and flowers; a neon-lit game arcade; a resort cabana with a shaded daybed by the water; Her private home audio-recording nook beside a dawn-lit window — While recording a fierce spoken-word take she has just struck the desk to accent her final line; a Roman marble bath hall; An empty indoor squash court under cool white ceiling lights — Between games she casually bounces a squash ball on the strings of her racket while holding a tall drink in the other hand; an underwater palace hall behind great glass arches; a Three Kingdoms film-set street — plays a violin and its bow; a small open pavilion with upturned eaves perched on a sheer mountain cliff above a sea of clouds — plays a long bamboo xiao flute with a red tassel; a PC-bang gaming booth — touches one ear cup of a pair of over-ear headphones hung around her neck; the grand staircase of an old castle — standing; a riverside cycle path with a parked bicycle — rests a cup on her knee; an old stone chapel lit by candles — standing",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "side_saddle",
+   "use": "camera_carry",
+   "posture": "ride_side",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "ankles_crossed",
+   "gaze": "camera",
+   "item": "of_pinafore",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "neon",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; a moonlit forest glade carpeted with softly glowing mushrooms and flowers; a neon-lit game arcade; a resort cabana with a shaded daybed by the water; Her private home audio-recording nook beside a dawn-lit window — While recording a fierce spoken-word take she has just struck the desk to accent her final line; a Roman marble bath hall; An empty indoor squash court under cool white ceiling lights — Between games she casually bounces a squash ball on the strings of her racket while holding a tall drink in the other hand; an underwater palace hall behind great glass arches; a Three Kingdoms film-set street — plays a violin and its bow; a small open pavilion with upturned eaves perched on a sheer mountain cliff above a sea of clouds — plays a long bamboo xiao flute with a red tassel; a PC-bang gaming booth — touches one ear cup of a pair of over-ear headphones hung around her neck; the grand staircase of an old castle — standing; a riverside cycle path with a parked bicycle — rests a cup on her knee; an old stone chapel lit by candles — standing",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   }
+  }
+ ]
+}

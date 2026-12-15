@@ -1,0 +1,415 @@
+{
+ "card": "여령기",
+ "world": "fantasy",
+ "seed": 1515223,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:attack_on_titan/latex · situ:undone · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/08104c43be91/usage-index-records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_museum",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_santa_party_leotard",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d80",
+   "event": "gift_wrap.magnifier",
+   "time": "fluorescent",
+   "light": "low_warm",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "haughty.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆에서 턱 들고 어깨 돌림",
+    "en": "she watches from the side with her chin raised and her shoulders turned away from it",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_potion_lab",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "potion_hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_left",
+   "item": "dongtan_turtleneck_pencil",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "denier": "d60",
+   "time": "day_indoor",
+   "hair": "down",
+   "turn": "left",
+   "ostyle": {
+    "wear": "half_tuck",
+    "fit": "cropped"
+   },
+   "moment": "magic_circle",
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "note_tear",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_latex__zip_catsuit",
+   "cosplay": {
+    "game": "attack_on_titan",
+    "character": "Historia Reiss",
+    "cut": "latex",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_latex__zip_catsuit",
+     "design": "cosplay.latex.zip_catsuit",
+     "ko": "지퍼 라텍스 캣수트",
+     "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "undone",
+   "time": "lamplight",
+   "light": "top",
+   "turn": "right",
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "pop_unwrap",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "od_flannel_vest",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "prank",
+   "time": "neon",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; a moonlit forest glade carpeted with softly glowing mushrooms and flowers; a neon-lit game arcade; a resort cabana with a shaded daybed by the water; Her private home audio-recording nook beside a dawn-lit window — While recording a fierce spoken-word take she has just struck the desk to accent her final line; a Roman marble bath hall; An empty indoor squash court under cool white ceiling lights — Between games she casually bounces a squash ball on the strings of her racket while holding a tall drink in the other hand; an underwater palace hall behind great glass arches; a present-day museum gallery of Three Kingdoms relics — holds a slim tube of deep-red lipstick; an alchemist's potion workshop — holds a small potion bottle of glowing liquid loosely; an escape room dressed as an old study — tears a finished page out of a notebook; a fashion runway under white spotlights — standing; a wrestling room — in a taekwondo front stance on the mat; a night river covered with floating paper lanterns — holds a small hand lantern low at her side",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_changban",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_prop",
+   "use": "bottle_hold",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "edge_brace",
+   "legs": "knees_together",
+   "gaze": "at_prop",
+   "item": "of_shirt_trousers",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; a moonlit forest glade carpeted with softly glowing mushrooms and flowers; a neon-lit game arcade; a resort cabana with a shaded daybed by the water; Her private home audio-recording nook beside a dawn-lit window — While recording a fierce spoken-word take she has just struck the desk to accent her final line; a Roman marble bath hall; An empty indoor squash court under cool white ceiling lights — Between games she casually bounces a squash ball on the strings of her racket while holding a tall drink in the other hand; an underwater palace hall behind great glass arches; a present-day museum gallery of Three Kingdoms relics — holds a slim tube of deep-red lipstick; an alchemist's potion workshop — holds a small potion bottle of glowing liquid loosely; an escape room dressed as an old study — tears a finished page out of a notebook; a fashion runway under white spotlights — standing; a wrestling room — in a taekwondo front stance on the mat; a night river covered with floating paper lanterns — holds a small hand lantern low at her side",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_runway",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "sc_mod",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "day_indoor",
+   "light": "side",
+   "turn": "left",
+   "ostyle": {
+    "material": "lace_trim",
+    "fit": "oversized",
+    "layer": "cropped_jacket",
+    "acc": "hair_ribbon"
+   },
+   "moment": "confetti",
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "wrestling_room",
+   "ofam": "active",
+   "item": "tkd_dobok_crop",
+   "treeV": 2,
+   "prop": "",
+   "preset": "tkd_punch_full",
+   "use": "",
+   "posture": "tkd_punch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "event": "f_qun_dare",
+   "time": "fluorescent",
+   "light": "top",
+   "turn": "",
+   "ostyle": {
+    "material": "matte_tech",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "haughty.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 휙 · 턱 높이",
+    "en": "she tosses her head back, chin high and shoulders back, as if the result were obvious",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_lanternriver",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_lookback",
+   "use": "lantern_low",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "contrapposto",
+   "gaze": "camera",
+   "item": "gt_velvet_gown",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night",
+   "hair": "half_up",
+   "depth": "deep",
+   "ostyle": {
+    "fit": "tailored",
+    "acc": "bangles"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  }
+ ]
+}

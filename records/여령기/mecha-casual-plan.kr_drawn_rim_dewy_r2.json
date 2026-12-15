@@ -1,0 +1,412 @@
+{
+ "card": "여령기",
+ "world": "mecha",
+ "seed": 1515224,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:fate_grand_order/knit · situ:sweat · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/08104c43be91/usage-index-records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_guandi",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_high_prop",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_secretary_leotard",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "tr_proud_upright",
+   "time": "noon",
+   "weather": "autumn",
+   "hair": "hairband",
+   "spot": "left_third",
+   "depth": "flat",
+   "view": "door_frame",
+   "turn": "",
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "haughty.gap.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 경계 풀린 환한 웃음",
+    "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_spaceport_lounge",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_crochet_cover",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "book_doze",
+   "time": "golden",
+   "hair": "braid",
+   "depth": "flat",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "photo_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_wall_use",
+   "use": "camera_check",
+   "posture": "sit_floor",
+   "support": "back_wall",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "gc_knit__knit_dress_longboots",
+   "cosplay": {
+    "game": "fate_grand_order",
+    "character": "Lady Avalon",
+    "cut": "knit",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_knit__knit_dress_longboots",
+     "design": "cosplay.knit.knit_dress_longboots",
+     "ko": "등 파인 니트 미니 + 롱부츠",
+     "en": "a backless halter knit mini dress with knee-high suede boots",
+     "features": [
+      "allure",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "everyday",
+      "item": "knit_dress_longboots"
+     }
+    }
+   },
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "day_indoor",
+   "spot": "right_third",
+   "turn": "right",
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "haughty.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 몸 비낌",
+    "en": "she keeps her chin raised and her body angled away from the crowd, her shoulders turned aside",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "active",
+   "item": "kendo_gi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kendo_strike_full",
+   "use": "",
+   "posture": "kendo_strike",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "move_arms",
+   "left": "move_arms",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "situ": "sweat",
+   "time": "fluorescent",
+   "hair": "down",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "right",
+   "ostyle": {
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "fiery.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+    "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_changban",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stride_prop",
+   "use": "lantern_carry",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "item": "of_shirt_trousers",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "romance",
+   "time": "morning",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; a moonlit forest glade carpeted with softly glowing mushrooms and flowers; a neon-lit game arcade; a resort cabana with a shaded daybed by the water; Her private home audio-recording nook beside a dawn-lit window — While recording a fierce spoken-word take she has just struck the desk to accent her final line; a Roman marble bath hall; An empty indoor squash court under cool white ceiling lights — Between games she casually bounces a squash ball on the strings of her racket while holding a tall drink in the other hand; an underwater palace hall behind great glass arches; a Guan Yu temple — lights the tip of a few lit incense sticks; a spaceport departure lounge — brings a cup to her lips; a photo studio with a seamless paper backdrop sweeping onto the floor — checks the photo on the back screen of a camera at chest height; a kendo hall — stepping in for a kendo head strike; an underwater palace hall behind great glass arches — holds a small hand lantern low at her side; a misty enchanted garden of moss — holds a wide-brimmed straw sun hat against her chest",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   }
+  },
+  {
+   "n": 6,
+   "era": "nation",
+   "place": "nation_workshop",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pocket_look",
+   "use": "tool_hold",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "pocket",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "hoodie_leggings",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; a moonlit forest glade carpeted with softly glowing mushrooms and flowers; a neon-lit game arcade; a resort cabana with a shaded daybed by the water; Her private home audio-recording nook beside a dawn-lit window — While recording a fierce spoken-word take she has just struck the desk to accent her final line; a Roman marble bath hall; An empty indoor squash court under cool white ceiling lights — Between games she casually bounces a squash ball on the strings of her racket while holding a tall drink in the other hand; an underwater palace hall behind great glass arches; a Guan Yu temple — lights the tip of a few lit incense sticks; a spaceport departure lounge — brings a cup to her lips; a photo studio with a seamless paper backdrop sweeping onto the floor — checks the photo on the back screen of a camera at chest height; a kendo hall — stepping in for a kendo head strike; an underwater palace hall behind great glass arches — holds a small hand lantern low at her side; a misty enchanted garden of moss — holds a wide-brimmed straw sun hat against her chest",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_underwater",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_tulle_corset",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "lost_found.sun_hat",
+   "time": "dusk",
+   "spot": "low_small",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_forest",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "sunhat_chest",
+   "kind": "both",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "ceramic_plate",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "forenoon",
+   "spot": "right_third",
+   "view": "foreground",
+   "turn": "front",
+   "ostyle": {
+    "material": "w_bonded",
+    "acc": "bangles"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "fiery"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}
