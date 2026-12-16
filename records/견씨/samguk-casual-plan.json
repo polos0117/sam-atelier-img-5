@@ -1,0 +1,412 @@
+{
+ "card": "견씨",
+ "world": "samguk",
+ "seed": 161234,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:detective_conan/backless · roleplay · situ:strap · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/b0eb60ad9e34/fengji/cosplay-usage/records",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "lavender_field",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_kaftan_short",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "cherry",
+   "event": "qt_breath_cloud",
+   "light": "back",
+   "turn": "",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "placement": "contrast_trim"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_moon_roof",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wx_roof_wine",
+   "use": "gourd_hold",
+   "kind": "hold",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "natural",
+   "legs": "knee_up",
+   "gaze": "up",
+   "item": "gardener_set",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night",
+   "hair": "hat",
+   "light": "side",
+   "turn": "right",
+   "ostyle": {
+    "fit": "cropped",
+    "layer": "waist_tied"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_backless__satin_bodycon",
+   "cosplay": {
+    "game": "detective_conan",
+    "character": "Miwako Sato",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_backless__satin_bodycon",
+     "design": "cosplay.backless.satin_bodycon",
+     "ko": "등 파인 새틴 홀터 미니",
+     "en": "a fitted satin halter mini dress open at the back down to the waist",
+     "features": [
+      "allure",
+      "heels",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "tr_sleeve_tangle",
+   "time": "lamplight",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "sports_gym",
+   "ofam": "active",
+   "item": "boxing_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "box_jab_3q",
+   "use": "",
+   "posture": "box_jab",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "move_arms",
+   "left": "move_arms",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "sport": true,
+   "color": "pop",
+   "shade": "grey_pink",
+   "situ": "strap",
+   "time": "day_indoor",
+   "hair": "tucked",
+   "light": "low_warm",
+   "turn": "left",
+   "ostyle": {
+    "material": "matte_tech",
+    "acc": "sunglasses_hooked",
+    "pattern": "plain",
+    "placement": "tonal_layers"
+   },
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "곧은 몸 · 우아한 턱",
+    "en": "she holds herself beautifully straight with her chin poised at a graceful angle, her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_side_low",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "power_glam",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "encounter",
+   "time": "fluorescent",
+   "ofreeRecent": "a rolling field of fragrant purple herbs edged with tall golden millet in Han-era countryside — lying on her front; the curved black-tiled roof ridge of a great hall under a huge full moon — holds a gourd-shaped wine flask on a red cord by its cord at chest height; an editorial photo studio with a seamless backdrop and dramatic lights — spinning on the spot mid-turn; a training gym with a heavy bag — throwing a jab at the heavy bag; the open deck of a wooden sightseeing boat on the Yangtze — holds her keepsake in both hands in front of her; a mirrored labyrinth of endless reflections and soft coloured light — sitting astride a chair turned backwards",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_boat",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "stand_use",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "stand_relaxed",
+   "gaze": "",
+   "item": "rp_librarian_bodysuit",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "denier": "d40",
+   "time": "morning",
+   "weather": "spring",
+   "hair": "one_side",
+   "light": "dappled",
+   "turn": "right",
+   "wcol": true,
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "drowsy.face.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+    "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "home_veranda",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "close_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ww_coverall",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "forenoon",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a rolling field of fragrant purple herbs edged with tall golden millet in Han-era countryside — lying on her front; the curved black-tiled roof ridge of a great hall under a huge full moon — holds a gourd-shaped wine flask on a red cord by its cord at chest height; an editorial photo studio with a seamless backdrop and dramatic lights — spinning on the spot mid-turn; a training gym with a heavy bag — throwing a jab at the heavy bag; the open deck of a wooden sightseeing boat on the Yangtze — holds her keepsake in both hands in front of her; a mirrored labyrinth of endless reflections and soft coloured light — sitting astride a chair turned backwards",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_disco_jumpsuit",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "first_try.tambourine",
+   "time": "day_indoor",
+   "light": "top",
+   "turn": "",
+   "ostyle": {
+    "material": "leather"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "drowsy.face.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "하품 참기 · 눈 질끈",
+    "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+    "expr": "sleepy"
+   }
+  }
+ ]
+}

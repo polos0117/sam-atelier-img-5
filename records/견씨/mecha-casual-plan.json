@@ -1,0 +1,412 @@
+{
+ "card": "견씨",
+ "world": "mecha",
+ "seed": 161236,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:demon_slayer/backless · situ:sleeves_up · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/b0eb60ad9e34/fengji/cosplay-usage/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_top",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_couture_crystal",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_red",
+   "event": "pl_hammam_foam",
+   "time": "lamplight",
+   "hair": "half_up",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "layer": "boyfriend_shirt",
+    "acc": "bangles"
+   },
+   "poseBy": "event",
+   "eventPose": "lie",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bridge_holo",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtain_open_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "curtain_open",
+   "left": "curtain_open",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rs_tiered_maxi",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "dusk",
+   "spot": "left_third",
+   "moment": "flour_cheek",
+   "wcol": true,
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "pc_bang",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_backless__sundress_backless",
+   "cosplay": {
+    "game": "demon_slayer",
+    "character": "Muzan Kibutsuji",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_backless__sundress_backless",
+     "design": "resort.sundress_backless",
+     "ko": "등 파인 선드레스",
+     "en": "a backless halter sundress with a short flared hem and espadrilles",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "resort",
+      "item": "sundress_backless"
+     }
+    }
+   },
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "r_official_queue",
+   "time": "lamplight",
+   "light": "top",
+   "depth": "flat",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "drowsy.face.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+    "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vside_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "v_side",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw_devil",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "dawn",
+   "weather": "spring",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain",
+    "placement": "contrast_trim"
+   },
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "drowsy.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "반쯤 감긴 눈으로 렌즈",
+    "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "heritage_teahouse",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "side_chair_read",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "at_prop",
+   "item": "apron_knit_dress",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night",
+   "spot": "right_third",
+   "turn": "left",
+   "wcol": true,
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "곧은 몸 · 우아한 턱",
+    "en": "she holds herself beautifully straight with her chin poised at a graceful angle, her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_tea_terrace",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_high_prop",
+   "use": "book_hold",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "robe_morning",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "sleeves_up",
+   "time": "noon",
+   "hair": "twin_tails",
+   "light": "back",
+   "turn": "right",
+   "ostyle": {
+    "material": "crinkle_silk",
+    "wear": "off_shoulder",
+    "acc": "round_glasses"
+   },
+   "moment": "bubbles_float",
+   "wcol": true,
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_observatory",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "book_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_left",
+   "item": "luminous_circuit",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "night",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Roman marble bath hall — reclining on her back; the bridge of a warship of her world — standing; a PC-bang gaming booth — plays a game at a gaming PC; the deck of a tall wooden sailing ship at sea — standing; an old Chengdu teahouse with bamboo chairs — holds her keepsake in both hands in front of her; terraced tea fields on a misty Sichuan hillside — holds a book closed against her chest",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "ginkgo_avenue",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wall_low",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "hip",
+   "left": "down",
+   "legs": "contrapposto",
+   "gaze": "camera",
+   "item": "cocktail_mini",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "work_moment",
+   "time": "morning",
+   "ofreeRecent": "a Roman marble bath hall — reclining on her back; the bridge of a warship of her world — standing; a PC-bang gaming booth — plays a game at a gaming PC; the deck of a tall wooden sailing ship at sea — standing; an old Chengdu teahouse with bamboo chairs — holds her keepsake in both hands in front of her; terraced tea fields on a misty Sichuan hillside — holds a book closed against her chest",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   }
+  }
+ ]
+}

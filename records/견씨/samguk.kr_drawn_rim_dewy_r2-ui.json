@@ -1,0 +1,121 @@
+{
+ "atelier": "samguk",
+ "card": "견씨",
+ "faction": "wei",
+ "role": "official",
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "jade",
+   "impression": "cute",
+   "expr": "soft_smile",
+   "skin_tone": "olive",
+   "age": "baby_faced",
+   "eye_size": "large",
+   "eye_tilt": "level",
+   "mark": "gloss",
+   "brows": "feathered",
+   "nose": "pointed_tip",
+   "lips": "downturned",
+   "face_shape": "oval",
+   "eyes": "round_large",
+   "eye_detail": "aegyo_sal"
+  },
+  "silhouette": {
+   "body": "athletic_hourglass",
+   "hair_color": "ink_blue",
+   "hair": "side_braid",
+   "bangs": "asymmetric",
+   "parting": "off_center"
+  },
+  "sil": "veil_dancer",
+  "outfit_detail": [
+   "shoulder_streamers",
+   "jade_necklace"
+  ]
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "견씨_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Lady Zhen of the Romance of the Three Kingdoms, reimagined as an adult woman — the beauty compared to the goddess of the Luo River.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a cute sweetness; olive skin; smooth oval face with a gently tapered chin; large eyes — round, open eyes, level outer eye corners, a soft, plump aegyo-sal fold under the eyes; soft feathered brows; a slim nose with a delicately pointed tip; lips with softly downturned corners; jade-green eyes; glossy nude lips.\nBody and hair: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips build; a single thick braid over one shoulder with asymmetric bangs and a slightly off-centre parting; deep ink-blue hair.\nLegend, carried in her design and bearing: otherworldly grace, flowing gauze, water-ripple motifs.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: a Han court official's dress — layered robes with a broad belt and a hanging seal cord, a black jinxian guan cap, an ink brush and bound bamboo slips. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: many layers of sheer silk veils drifting from her shoulders, arms and waist over a fitted dancer's dress, with small bell ornaments at the wrists, ankles and waist — a floating, many-layered silhouette. It sets the shape and any material it names; keep ornaments and rank.\nCostume details: silk streamers tied at both shoulders; a jade-plaque necklace.\nColours: steel blue, black lacquer, ivory white, brass trim and a touch of jade green, with small accents of imperial gold and deep navy (Yuan Shao).\nSignature item: a jade comb. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Cao Wei in northern China, around 200–235 AD: the walled capitals of Xuchang, Ye and Luoyang, rammed-earth ramparts and tiled watchtowers, black-and-navy banners over vast northern plains, armoured cavalry, bronze ritual vessels and lacquered halls.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her comb held loosely at her side, softly drowsy eyes.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 魏 or 甄, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-16",
+ "variant": 2,
+ "record": "records/견씨/samguk.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "견씨",
+  "out": "world",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "견씨|samguk": {}
+  },
+  "looks": {
+   "견씨|samguk": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "견씨|samguk": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "execution": "sam-zhenji-20261216-1d40fd",
+ "imported": "2026-12-16",
+ "acceptance": "user_selection_3_4_2",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ },
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "variant": "ours2",
+  "design": "ours",
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "068525f4a050559ac6e33d53fa7fd62ea2d5a090cdcbd010bf914ce29454b79b",
+  "webp": {
+   "quality": 90
+  },
+  "retries": [],
+  "png_sha256": "90d1cdde2afbee01f9fed3db9f6c65e293f11bf2dbbf235af170ef3dcc786648"
+ },
+ "qa": {
+  "reviewer": "codex",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "사용자가 고른 세계컷. 전신, 두 팔과 두 다리 및 한 명의 성인 여성 확인."
+  ]
+ }
+}
