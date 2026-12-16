@@ -1,0 +1,218 @@
+{
+ "atelier": "samguk",
+ "card": "양의",
+ "faction": "shu",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "양의_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "stage_event",
+  "ofam": "game_cosplay",
+  "item": "gc_mini_dress__pt_ruched_mini",
+  "posture": "lean_wall",
+  "support": "back_wall",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "hip",
+  "left": "down",
+  "use": "",
+  "legs": "contrapposto",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "fluorescent",
+  "light": "top",
+  "view": "foreground",
+  "situ": "strap",
+  "cosplay": {
+   "game": "lost_ark",
+   "character": "Azena",
+   "cut": "mini_dress",
+   "round": 1,
+   "source": "game",
+   "outfit": {
+    "key": "gc_mini_dress__pt_ruched_mini",
+    "design": "party.pt_ruched_mini",
+    "ko": "셔링 원숄더 미니",
+    "en": "a ruched one-shoulder mini dress that hugs the figure, with strappy heels",
+    "features": [
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "party",
+     "item": "pt_ruched_mini"
+    }
+   }
+  },
+  "expr": "wink",
+  "preset": "wall_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "fiery",
+   "second": "sulky"
+  },
+  "reaction": {
+   "id": "fiery.camera.3",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "턱 내밀고 렌즈를 노려봄",
+   "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+   "expr": "determined"
+  }
+ },
+ "file": "양의_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Yang Yi of the Three Kingdoms, off duty in a game cosplay. Keep her face, eye and hair colours, skin tone and body proportions; expression and hair motion may change. In this cut she wears another character's costume: she is herself in that character's cosplay, not that character — her own face, hair colour and body stay exactly as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her wearing the game cosplay chosen in SCENE — a daring adult cosplay of the video game character named there, as worn to a cosplay event, an arcade night or a photo shoot. In this cut the outfit itself shows that game character: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a themed costume event venue with props and a photo wall\nTime of day: cool white overhead light, flat and bright; flat white light with crisp edges, no warm glow.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Azena from Lost Ark, reinterpreted as a ruched one-shoulder mini dress that hugs the figure, with strappy heels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is\nCOSPLAY SIGNATURE: whatever the cut, keep Azena's most recognisable signature item or detail clearly visible — the prop, accessory, emblem or colour block fans know the character by — so the cosplay reads as that character at first glance; a signature weapon appears only as a small charm or emblem, never held.\nPOSTURE: standing, leaning back against a wall.\nSUPPORT: her back rests against the wall.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera slightly below, looking up at her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests at her waist, elbow out — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left arm hangs relaxed at her side.\nLEGS: weight on one leg, the other knee softly bent.\nREACTION: she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face, hair colour and body — not its garment, armor, regalia, ornaments, mecha plates or background, and none of her Three Kingdoms colours or emblems. The costume must read at first glance as that game character's look, rebuilt as a glamorous adult outfit in the cut SCENE names; she is a real woman in a cosplay, not the character — never the character's face, body or creature shape, no logo or readable text, and no weapon or prop weapon in her hands.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-16",
+ "record": "records/양의/mecha-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "양의",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "양의": {
+    "era": "now",
+    "place": "stage_event",
+    "ofam": "game_cosplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "wall_low",
+    "use": "",
+    "posture": "lean_wall",
+    "support": "back_wall",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "low",
+    "right": "hip",
+    "left": "down",
+    "legs": "contrapposto",
+    "gaze": "camera",
+    "item": "gc_mini_dress__pt_ruched_mini",
+    "cosplay": {
+     "game": "lost_ark",
+     "character": "Azena",
+     "cut": "mini_dress",
+     "round": 1,
+     "source": "game",
+     "outfit": {
+      "key": "gc_mini_dress__pt_ruched_mini",
+      "design": "party.pt_ruched_mini",
+      "ko": "셔링 원숄더 미니",
+      "en": "a ruched one-shoulder mini dress that hugs the figure, with strappy heels",
+      "features": [
+       "allure",
+       "heels"
+      ],
+      "kind": "linked",
+      "ref": {
+       "family": "party",
+       "item": "pt_ruched_mini"
+      }
+     }
+    },
+    "expr": "wink",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "situ": "strap",
+    "time": "fluorescent",
+    "light": "top",
+    "view": "foreground",
+    "turn": "right",
+    "temper": {
+     "base": "fiery",
+     "second": "sulky"
+    },
+    "reaction": {
+     "id": "fiery.camera.3",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "턱 내밀고 렌즈를 노려봄",
+     "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+     "expr": "determined"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "bc87f02c3b43c40acbf80b122d1c42979997d67ba53727887473c2e75f6bcada",
+  "prompt_sha256": "4649f94fb1b61491a8e3cf8de8c72f37326c60f040feeecfe379386d5d61f02e",
+  "submitted_prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Yang Yi of the Three Kingdoms, off duty in a game cosplay. Keep her face, eye and hair colours, skin tone and body proportions; expression and hair motion may change. In this cut she wears another character's costume: she is herself in that character's cosplay, not that character — her own face, hair colour and body stay exactly as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her wearing the game cosplay chosen in SCENE — a daring adult cosplay of the video game character named there, as worn to a cosplay event, an arcade night or a photo shoot. In this cut the outfit itself shows that game character: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a themed costume event venue with props and a photo wall\nTime of day: cool white overhead light, flat and bright; flat white light with crisp edges, no warm glow.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Azena from Lost Ark, reinterpreted as a ruched one-shoulder mini dress that hugs the figure, with strappy heels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is\nCOSPLAY SIGNATURE: whatever the cut, keep Azena's most recognisable signature item or detail clearly visible — the prop, accessory, emblem or colour block fans know the character by — so the cosplay reads as that character at first glance; a signature weapon appears only as a small charm or emblem, never held.\nPOSTURE: standing, leaning back against a wall.\nSUPPORT: her back rests against the wall.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera slightly below, looking up at her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests at her waist, elbow out — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left arm hangs relaxed at her side.\nLEGS: weight on one leg, the other knee softly bent.\nREACTION: she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face, hair colour and body — not its garment, armor, regalia, ornaments, mecha plates or background, and none of her Three Kingdoms colours or emblems. The costume must read at first glance as that game character's look, rebuilt as a glamorous adult outfit in the cut SCENE names; she is a real woman in a cosplay, not the character — never the character's face, body or creature shape, no logo or readable text, and no weapon or prop weapon in her hands.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "webp": {
+   "quality": 90
+  },
+  "ref_sha256": "841360bf6050e81bbfff20b59a98ec998ddca6ef12b0722dc3e76ab70b1709f0",
+  "variant": "ours1",
+  "prompt_form": "gpt-structured",
+  "cosplay": {
+   "game": "lost_ark",
+   "character": "Azena",
+   "cut": "mini_dress",
+   "round": 1,
+   "source": "game",
+   "outfit": {
+    "key": "gc_mini_dress__pt_ruched_mini",
+    "design": "party.pt_ruched_mini",
+    "ko": "셔링 원숄더 미니",
+    "en": "a ruched one-shoulder mini dress that hugs the figure, with strappy heels",
+    "features": [
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "party",
+     "item": "pt_ruched_mini"
+    }
+   }
+  }
+ },
+ "execution": "sam-yangyi-5e6292",
+ "imported": "2026-12-16",
+ "acceptance": "user_approved_1_1_2_and_publish",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "bc87f02c3b43c40acbf80b122d1c42979997d67ba53727887473c2e75f6bcada",
+  "passed": true,
+  "observations": [
+   "원본 보존, 도구 출력 확인; 사용자 시각 검토 대기"
+  ],
+  "anatomy": "reviewed"
+ }
+}

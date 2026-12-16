@@ -1,0 +1,416 @@
+{
+ "card": "양의",
+ "world": "fantasy",
+ "seed": 404076623,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:mobile_suit_gundam/crop_set · situ:wet · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/afa3bae34394/sam-atelier-img/records,/workspace/scratch/afa3bae34394/sam-atelier-img-2/records,/workspace/scratch/afa3bae34394/sam-atelier-img-3/records,/workspace/scratch/1d40fdf704e7/sam-atelier-img-5/records,/workspace/scratch/b0eb60ad9e34/sam-atelier-img-5/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "water_waterfall",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "plunge_onepiece",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "neon",
+   "light": "side",
+   "spot": "left_third",
+   "view": "foreground",
+   "turn": "front",
+   "ostyle": {
+    "layer": "boyfriend_shirt"
+   },
+   "moment": "sand_legs",
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_potion_lab",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_tilt_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dongtan_crop_skirt",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "black_cobalt",
+   "event": "g_yangyi_tears",
+   "time": "lamplight",
+   "light": "low_warm",
+   "turn": "",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "tailored",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "sulky.ev.2",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 입 삐죽",
+    "en": "her cheeks are puffed and her lower lip pushed out in a pout, even in the middle of it",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "light_check",
+   "use": "mic_sing",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "gc_crop_set__halter_shorts",
+   "cosplay": {
+    "game": "mobile_suit_gundam",
+    "character": "Sayla Mass",
+    "cut": "crop_set",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_crop_set__halter_shorts",
+     "design": "everyday.halter_shorts",
+     "ko": "홀터 탑 + 짧은 반바지",
+     "en": "a halter top and short shorts",
+     "features": [
+      "allure",
+      "pocket",
+      "strap"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "halter_shorts"
+     }
+    }
+   },
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night",
+   "weather": "night_snow",
+   "light": "side",
+   "turn": "right",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+    "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "active",
+   "item": "kendo_gi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kendo_kamae_3q",
+   "use": "",
+   "posture": "kendo_kamae",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "sport": true,
+   "event": "sp_kendo_tenugui",
+   "time": "fluorescent",
+   "light": "top",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "material": "matte_tech",
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.face.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈 이글 · 이 드러냄",
+    "en": "her eyes blaze and her teeth are bared, her shoulders bunched tight with impatience",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_gate_stairs",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lace_stool",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "lace_tie",
+   "left": "lace_tie",
+   "legs": "",
+   "gaze": "down",
+   "item": "of_trouser_suit",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "denier": "d60",
+   "situ": "wet",
+   "time": "golden",
+   "weather": "summer",
+   "light": "dappled",
+   "turn": "right",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "square_glasses"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "sulky.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 돌리고 입 삐죽",
+    "en": "she has turned one shoulder to the bustle with her lower lip pushed out, sulking",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_retro_home",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_eye",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "floor_front",
+   "left": "head_rest",
+   "legs": "legs_bent_side",
+   "gaze": "camera",
+   "item": "lg_feather_robe",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "breakdown",
+   "time": "dawn",
+   "ofreeRecent": "A bright airport arrival hall beneath flat cool-white ceiling lights — The carousel delivers a long-lost case with her familiar jade comb tied to its handle; a Roman marble bath hall — reclining on her back; a smooth riverside promenade — standing and leaning her upper body forward toward the camera from the hips; A quiet lakeside paddle-boat dock at early dawn — Before boarding she sits on the dock edge and stretches her legs languidly; the open deck of a wooden sightseeing boat on the Yangtze — holds her keepsake in both hands in front of her; A private sunlit breakfast alcove with a swinging wicker chair and a low bowl of peeled oranges in late morning — She reclines lazily after breakfast as the swinging chair catches the loose outer petal of her lingerie skirt on its curved arm; A candlelit private confectionery kitchen with a round marble table and a little bowl of spun sugar — Trying to make a delicate sugar ripple; a rolling field of fragrant purple herbs edged with tall golden millet in Han-era countryside — lying on her front; a rocky waterfall pool under green trees — caught at the top of a joyful jump; an alchemist's potion workshop — standing; a stage under a painted night sky of crystal stars — holds a microphone close to her lips; a kendo hall — in a kendo middle stance; the stone stairway up to an old city gate tower — seated sideways on a stool or bench; a moonlit lotus pond with stepping stones and glowing fireflies — holds her keepsake in both hands in front of her",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 7,
+   "era": "nation",
+   "place": "nation_moon_glade",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_full",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "floor_front",
+   "left": "head_rest",
+   "legs": "legs_bent_side",
+   "gaze": "camera",
+   "item": "crochet_set",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "night",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "A bright airport arrival hall beneath flat cool-white ceiling lights — The carousel delivers a long-lost case with her familiar jade comb tied to its handle; a Roman marble bath hall — reclining on her back; a smooth riverside promenade — standing and leaning her upper body forward toward the camera from the hips; A quiet lakeside paddle-boat dock at early dawn — Before boarding she sits on the dock edge and stretches her legs languidly; the open deck of a wooden sightseeing boat on the Yangtze — holds her keepsake in both hands in front of her; A private sunlit breakfast alcove with a swinging wicker chair and a low bowl of peeled oranges in late morning — She reclines lazily after breakfast as the swinging chair catches the loose outer petal of her lingerie skirt on its curved arm; A candlelit private confectionery kitchen with a round marble table and a little bowl of spun sugar — Trying to make a delicate sugar ripple; a rolling field of fragrant purple herbs edged with tall golden millet in Han-era countryside — lying on her front; a rocky waterfall pool under green trees — caught at the top of a joyful jump; an alchemist's potion workshop — standing; a stage under a painted night sky of crystal stars — holds a microphone close to her lips; a kendo hall — in a kendo middle stance; the stone stairway up to an old city gate tower — seated sideways on a stool or bench; a moonlit lotus pond with stepping stones and glowing fireflies — holds her keepsake in both hands in front of her",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "recline_both",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "roman_stola",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "night",
+   "light": "side",
+   "turn": "front",
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}

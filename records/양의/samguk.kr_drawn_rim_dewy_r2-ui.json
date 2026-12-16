@@ -1,0 +1,119 @@
+{
+ "atelier": "samguk",
+ "card": "양의",
+ "faction": "shu",
+ "role": "official",
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "sapphire",
+   "impression": "sassy",
+   "expr": "mildly_annoyed",
+   "skin_tone": "fair",
+   "age": "nineteen",
+   "eye_size": "medium",
+   "eye_tilt": "up",
+   "mark": "winged_liner",
+   "brows": "arched_thin",
+   "nose": "small_button",
+   "lips": "cat_mouth",
+   "eye_detail": "long_lashes",
+   "face_shape": "heart",
+   "eyes": "double_lid"
+  },
+  "silhouette": {
+   "body": "athletic_hourglass",
+   "hair_color": "ombre_violet",
+   "hair": "twin_loops",
+   "bangs": "choppy"
+  },
+  "outfit_detail": [
+   "cord_cinch",
+   "pleated_apron"
+  ],
+  "chest": "underboob"
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "양의_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Yang Yi of the Romance of the Three Kingdoms, reimagined as an adult woman — the brilliant but bitter chief clerk who ran the army's logistics.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a sassy, spirited attitude — a raised brow and a sharp little smile; fair skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; bright eyes with a pronounced double-eyelid crease, outer eye corners lifted, long, thick lashes; thin, high-arched brows; a small button nose with a rounded tip; a cat-like mouth with upturned corners; sapphire-blue eyes; sharp winged eyeliner.\nBody and hair: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips build; two hair loops pinned high on the crown with choppy uneven bangs; deep violet hair fading to lilac at the tips.\nLegend, carried in her design and bearing: a sharp tongue, ink-stained sleeves, a long feud with Wei Yan.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: a Han court official's dress — layered robes with a broad belt and a hanging seal cord, a black jinxian guan cap, an ink brush and bound bamboo slips. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: a short fitted jacket over a long skirt tied high under the bust and flaring wide to the ankles, with a long ribbon belt trailing from the high waist to the floor — a high-waisted, wide-skirted silhouette. It sets the shape and any material it names; keep ornaments and rank.\nCostume details: a cord-cinched waist; a pleated silk front panel.\nColours: moss green, earthen brown, white jade, antique gold trim and a touch of peacock teal, with small accents of deep navy blue and black lacquer (Cao Wei).\nSignature item: a ledger of bamboo slips. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the top cut short at the underbust, the soft lower curve of her bust showing beneath its edge, no cleavage line, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Shu Han in the Sichuan basin, around 208–263 AD: the city of Chengdu, cliffside plank roads over gorges, mist-wrapped mountains and bamboo forests, peach orchards, green-and-gold banners.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her signature item gripped firmly in one fist at waist height, a determined look.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 蜀, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-16",
+ "record": "records/양의/samguk.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "양의",
+  "out": "world",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "양의|samguk": {}
+  },
+  "looks": {
+   "양의|samguk": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "양의|samguk": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "10be0c25513344988bf254f67af4f79a5a23a4860bb6043ac6c1c8484bd09308",
+  "prompt_sha256": "f837c26fa7e86fa920e5633fabcb73751d2decdc60d74ddaf9c41ef0fa3defe0",
+  "submitted_prompt": "A full-body character image, vertical 2:3 (1024×1536): Yang Yi of the Romance of the Three Kingdoms, reimagined as an adult woman — the brilliant but bitter chief clerk who ran the army's logistics.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a sassy, spirited attitude — a raised brow and a sharp little smile; fair skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; bright eyes with a pronounced double-eyelid crease, outer eye corners lifted, long, thick lashes; thin, high-arched brows; a small button nose with a rounded tip; a cat-like mouth with upturned corners; sapphire-blue eyes; sharp winged eyeliner.\nBody and hair: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips build; two hair loops pinned high on the crown with choppy uneven bangs; deep violet hair fading to lilac at the tips.\nLegend, carried in her design and bearing: a sharp tongue, ink-stained sleeves, a long feud with Wei Yan.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: a Han court official's dress — layered robes with a broad belt and a hanging seal cord, a black jinxian guan cap, an ink brush and bound bamboo slips. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: a short fitted jacket over a long skirt tied high under the bust and flaring wide to the ankles, with a long ribbon belt trailing from the high waist to the floor — a high-waisted, wide-skirted silhouette. It sets the shape and any material it names; keep ornaments and rank.\nCostume details: a cord-cinched waist; a pleated silk front panel.\nColours: moss green, earthen brown, white jade, antique gold trim and a touch of peacock teal, with small accents of deep navy blue and black lacquer (Cao Wei).\nSignature item: a ledger of bamboo slips. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the top cut short at the underbust, the soft lower curve of her bust showing beneath its edge, no cleavage line, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Shu Han in the Sichuan basin, around 208–263 AD: the city of Chengdu, cliffside plank roads over gorges, mist-wrapped mountains and bamboo forests, peach orchards, green-and-gold banners.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her signature item gripped firmly in one fist at waist height, a determined look.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 蜀, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "webp": {
+   "quality": 90
+  },
+  "ref_sha256": null,
+  "variant": "ours1",
+  "prompt_form": "en-prompt"
+ },
+ "execution": "sam-yangyi-5e6292",
+ "imported": "2026-12-16",
+ "acceptance": "user_approved_1_1_2_and_publish",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "10be0c25513344988bf254f67af4f79a5a23a4860bb6043ac6c1c8484bd09308",
+  "passed": true,
+  "observations": [
+   "원본 보존, 도구 출력 확인; 사용자 시각 검토 대기"
+  ],
+  "anatomy": "reviewed"
+ }
+}

@@ -1,0 +1,417 @@
+{
+ "card": "양의",
+ "world": "samguk",
+ "seed": 404076622,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:goddess_of_victory_nikke/corset · situ:sheer_light · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/afa3bae34394/sam-atelier-img/records,/workspace/scratch/afa3bae34394/sam-atelier-img-2/records,/workspace/scratch/afa3bae34394/sam-atelier-img-3/records,/workspace/scratch/1d40fdf704e7/sam-atelier-img-5/records,/workspace/scratch/b0eb60ad9e34/sam-atelier-img-5/records",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "monokini",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "day_indoor",
+   "light": "low_warm",
+   "spot": "right_third",
+   "depth": "flat",
+   "view": "foreground",
+   "turn": "right",
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 내밀고 렌즈를 노려봄",
+    "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_fix",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "backless_lounge",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "lost_found.sun_hat",
+   "time": "golden",
+   "spot": "left_third",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "material": "w_ramie",
+    "fit": "oversized",
+    "acc": "pearls"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "sulky.ev.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 입 삐죽",
+    "en": "her cheeks are puffed and her lower lip pushed out in a pout, even in the middle of it",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "home_living",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "gc_corset__gt_tulle_corset",
+   "cosplay": {
+    "game": "goddess_of_victory_nikke",
+    "character": "Clay",
+    "cut": "corset",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_corset__gt_tulle_corset",
+     "design": "gothic.gt_tulle_corset",
+     "ko": "튤 미니 + 코르셋 톱",
+     "en": "a layered tulle mini skirt with a corset top, striped tights and platform shoes",
+     "features": [
+      "allure",
+      "legwear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "gothic",
+      "item": "gt_tulle_corset"
+     }
+    }
+   },
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "sheer_light",
+   "time": "forenoon",
+   "hair": "braid",
+   "light": "back",
+   "depth": "layered",
+   "view": "glass",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_inkshop",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "window_chin",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_velvet_wrap",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "tr_temper_lid",
+   "time": "fluorescent",
+   "depth": "layered",
+   "view": "glass",
+   "turn": "",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_oasis",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "kneel_work",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "sarong_set",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "burgundy_blush",
+   "turn": "right",
+   "ostyle": {
+    "material": "sheer_layer",
+    "wear": "wrap_side",
+    "fit": "high_waist",
+    "acc": "shell_necklace",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+    "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_baidi",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "light_check",
+   "use": "camera_strap",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "club_cutout",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "night",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "A bright airport arrival hall beneath flat cool-white ceiling lights — The carousel delivers a long-lost case with her familiar jade comb tied to its handle; a Roman marble bath hall — reclining on her back; a smooth riverside promenade — standing and leaning her upper body forward toward the camera from the hips; A quiet lakeside paddle-boat dock at early dawn — Before boarding she sits on the dock edge and stretches her legs languidly; the open deck of a wooden sightseeing boat on the Yangtze — holds her keepsake in both hands in front of her; A private sunlit breakfast alcove with a swinging wicker chair and a low bowl of peeled oranges in late morning — She reclines lazily after breakfast as the swinging chair catches the loose outer petal of her lingerie skirt on its curved arm; A candlelit private confectionery kitchen with a round marble table and a little bowl of spun sugar — Trying to make a delicate sugar ripple; a rolling field of fragrant purple herbs edged with tall golden millet in Han-era countryside — lying on her front; a circus tent ring under a striped canopy — standing and leaning her upper body forward toward the camera from the hips; a steaming outdoor hot spring among rocks and bamboo — holds a wide-brimmed straw sun hat against her chest; her living room with a deep sofa — sitting on the ground; an old brush-and-ink shop in a heritage quarter — standing at a waist-high railing or sill; a desert oasis at golden hour — holds her keepsake in both hands in front of her; the entryway of her home with a shoe bench — lying on her left side",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "home_entry",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_lookback",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "knee_up",
+   "gaze": "camera",
+   "item": "of_knit_suit",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "midnight_navy",
+   "denier": "d40",
+   "time": "fluorescent",
+   "light": "top",
+   "depth": "flat",
+   "ostyle": {
+    "wear": "half_tuck",
+    "pattern": "houndstooth"
+   },
+   "moment": "heels_kicked",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 8,
+   "era": "nation",
+   "place": "nation_tackroom",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lace_stool",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "lace_tie",
+   "left": "lace_tie",
+   "legs": "",
+   "gaze": "down",
+   "item": "work_shirt_jeans",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "prank",
+   "time": "morning",
+   "ofreeRecent": "A bright airport arrival hall beneath flat cool-white ceiling lights — The carousel delivers a long-lost case with her familiar jade comb tied to its handle; a Roman marble bath hall — reclining on her back; a smooth riverside promenade — standing and leaning her upper body forward toward the camera from the hips; A quiet lakeside paddle-boat dock at early dawn — Before boarding she sits on the dock edge and stretches her legs languidly; the open deck of a wooden sightseeing boat on the Yangtze — holds her keepsake in both hands in front of her; A private sunlit breakfast alcove with a swinging wicker chair and a low bowl of peeled oranges in late morning — She reclines lazily after breakfast as the swinging chair catches the loose outer petal of her lingerie skirt on its curved arm; A candlelit private confectionery kitchen with a round marble table and a little bowl of spun sugar — Trying to make a delicate sugar ripple; a rolling field of fragrant purple herbs edged with tall golden millet in Han-era countryside — lying on her front; a circus tent ring under a striped canopy — standing and leaning her upper body forward toward the camera from the hips; a steaming outdoor hot spring among rocks and bamboo — holds a wide-brimmed straw sun hat against her chest; her living room with a deep sofa — sitting on the ground; an old brush-and-ink shop in a heritage quarter — standing at a waist-high railing or sill; a desert oasis at golden hour — holds her keepsake in both hands in front of her; the entryway of her home with a shoe bench — lying on her left side",
+   "temper": {
+    "base": "fiery",
+    "second": "sulky"
+   }
+  }
+ ]
+}
