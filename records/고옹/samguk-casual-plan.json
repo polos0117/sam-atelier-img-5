@@ -1,0 +1,412 @@
+{
+ "card": "고옹",
+ "world": "samguk",
+ "seed": 430997807,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:guilty_gear_strive/festival · situ:slit · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/afa3bae34394/sam-atelier-img/records,/workspace/scratch/afa3bae34394/followup/sam-atelier-img-3/records",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "spa_sauna",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_knee",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "silk_pajama",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "lilac_stripe",
+   "event": "g_guyong_enter",
+   "time": "day_indoor",
+   "light": "top",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "shy",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_moon_roof",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_lookback",
+   "use": "",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "slip_dress",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "qt_snowflake_lashes",
+   "time": "night",
+   "light": "side",
+   "depth": "deep",
+   "ostyle": {
+    "fit": "tailored",
+    "acc": "belt"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "frugal.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "작게 끄덕 · 담담",
+    "en": "she takes it in her stride with a small contented nod, her shoulders settled",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_clasp",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "lap",
+   "left": "natural",
+   "legs": "knees_together",
+   "gaze": "camera",
+   "item": "gc_festival__yukata_slit",
+   "cosplay": {
+    "game": "guilty_gear_strive",
+    "character": "Baiken",
+    "cut": "festival",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_festival__yukata_slit",
+     "design": "cosplay.festival.yukata_slit",
+     "ko": "트임 유카타",
+     "en": "a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "slit",
+   "time": "night",
+   "hair": "hat",
+   "turn": "front",
+   "temper": {
+    "base": "shy",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "water_river",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "dongtan_offshoulder",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "dusk",
+   "weather": "snow",
+   "hair": "pinned_up",
+   "light": "back",
+   "spot": "right_third",
+   "depth": "deep",
+   "view": "foreground",
+   "ostyle": {
+    "acc": "baseball_cap"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "shy",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "frugal.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "맹물 한 잔 · 둘레 유혹 외면",
+    "en": "she holds a plain glass of water in her right hand, ignoring the stalls and offers all around her",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_moat",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "od_fisherman_knit",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "rush",
+   "ofreeRecent": "a hangar maintenance bay — standing; A sheltered roof above a far-future monorail corridor at night — She tests a paper glider on a narrow bench; a backstage dressing room with a bulb-lit mirror — holds a towel folded against her chest; overgrown jungle temple ruins — holds her keepsake at chest height; A civilian orbital reading room lit by the first pale dawn light — She uses an optical viewer to decipher the folds of a paper puzzle; her bedroom — seated sideways on a stool or bench; a hydroponic garden dome aboard a starship — rests a red oil-paper umbrella open on her shoulder; the long stone stairway of Baidicheng above the Yangtze gorge — reads a book held open in both hands; a wooden sauna and cold plunge with a cooling lounge — sitting on the ground; the curved black-tiled roof ridge of a great hall under a huge full moon — kneeling on one knee; a stage under a painted night sky of crystal stars — kneeling on the ground; a wooden river dock above calm water — standing; a restored wooden plank road bolted to a sheer cliff in Sichuan — holds her keepsake at chest height; a night observatory under an open dome — standing and leaning her upper body forward toward the camera from the hips",
+   "temper": {
+    "base": "shy",
+    "second": "frugal"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_plank",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "counter_cup",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "trad_goth",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "forenoon",
+   "light": "dappled",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "beret"
+   },
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "shy",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_observatory",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "transformation_drape",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "fam_ed_reflector",
+   "time": "lamplight",
+   "view": "glass",
+   "turn": "",
+   "ostyle": {
+    "material": "sequin",
+    "acc": "hair_ribbon"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "frugal.face.1",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "수수한 만족 · 작은 웃음",
+    "en": "her face is plain and content, with only a small modest smile",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "arcade_hall",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "step_pause",
+   "use": "",
+   "posture": "step_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "hip",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "br_tea_length",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "lamplight",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a hangar maintenance bay — standing; A sheltered roof above a far-future monorail corridor at night — She tests a paper glider on a narrow bench; a backstage dressing room with a bulb-lit mirror — holds a towel folded against her chest; overgrown jungle temple ruins — holds her keepsake at chest height; A civilian orbital reading room lit by the first pale dawn light — She uses an optical viewer to decipher the folds of a paper puzzle; her bedroom — seated sideways on a stool or bench; a hydroponic garden dome aboard a starship — rests a red oil-paper umbrella open on her shoulder; the long stone stairway of Baidicheng above the Yangtze gorge — reads a book held open in both hands; a wooden sauna and cold plunge with a cooling lounge — sitting on the ground; the curved black-tiled roof ridge of a great hall under a huge full moon — kneeling on one knee; a stage under a painted night sky of crystal stars — kneeling on the ground; a wooden river dock above calm water — standing; a restored wooden plank road bolted to a sheer cliff in Sichuan — holds her keepsake at chest height; a night observatory under an open dome — standing and leaning her upper body forward toward the camera from the hips",
+   "temper": {
+    "base": "shy",
+    "second": "frugal"
+   }
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "atelier": "samguk",
+ "card": "고옹",
+ "faction": "wu",
+ "role": "official",
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "black_brown",
+   "impression": "coquettish",
+   "expr": "calm",
+   "skin_tone": "golden_tan",
+   "age": "early_30s",
+   "eye_size": "medium",
+   "eye_tilt": "down",
+   "mark": "mole_cheek",
+   "brows": "low_heavy",
+   "nose": "petite_straight",
+   "lips": "downturned",
+   "face_shape": "oval",
+   "eyes": "double_lid",
+   "eye_detail": "aegyo_sal",
+   "cheeks": "high"
+  },
+  "silhouette": {
+   "body": "voluptuous",
+   "hair_color": "burgundy",
+   "hair": "ponytail",
+   "bangs": "straight"
+  },
+  "sil": "straw_cape",
+  "outfit_detail": [
+   "scalloped_hem",
+   "trailing_sleeves"
+  ]
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "고옹_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Gu Yong of the Romance of the Three Kingdoms, reimagined as an adult woman — the quiet chancellor who ran Wu's government for twenty years.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early thirties — a poised, graceful face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a coquettish, flirtatious charm — a sidelong glance and a playful pout; light warm-beige skin with a golden undertone; smooth oval face with a gently tapered chin, high, prominent cheekbones; eyes with a pronounced double-eyelid crease, outer eye corners turned down, a soft, plump aegyo-sal fold under the eyes; full, heavy brows set low over the eyes; petite straight nose; lips with softly downturned corners; deep black-brown eyes; two tiny moles on one cheekbone.\nBody and hair: voluptuous, generously curved at bust, hips and thighs build; a long ponytail with blunt straight bangs; deep burgundy hair.\nLegend, carried in her design and bearing: reserved composure, never drinking to excess, plain rich robes.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: a Han court official's dress — layered robes with a broad belt and a hanging seal cord, a black jinxian guan cap, an ink brush and bound bamboo slips. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: a layered straw rain cape spreading from her shoulders to her knees over a plain robe — a bristling, triangular hermit's silhouette. It sets the shape and any material it names; keep ornaments and rank.\nCostume details: a petal-scalloped hem; wide sleeves trailing past the hands.\nColours: scarlet, river teal, black lacquer, brass trim and a touch of amber.\nSignature item: a chancellery seal. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Eastern Wu along the Yangtze, around 200–280 AD: the river capital Jianye, great war junks with crimson sails, river fortresses, southern rain and lotus marshes, the fire ships of the Red Cliffs.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her seal held at chest height in both hands, close against her, a small shy smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 吳 or 顧, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-16",
+ "variant": 2,
+ "record": "records/고옹/samguk.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "고옹",
+  "out": "world",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "고옹|samguk": {}
+  },
+  "looks": {
+   "고옹|samguk": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "고옹|samguk": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "variant": "ours2",
+  "design": "ours",
+  "selection": 4,
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "6aa13d4464f54a4a5321d415bd2d8e02b60638ad107f788d5e2da21a52214a83",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "e760c36a7ff42dd95ccf2ad71512eaf3533e9c2ef0879d392edb6d7c83b0bba7"
+  },
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "5bff02e28497c1b15232139e401cd207bec5387674af31e87736cc964d9d46d5",
+  "submitted_prompt": "A full-body character image, vertical 2:3 (1024×1536): Gu Yong of the Romance of the Three Kingdoms, reimagined as an adult woman — the quiet chancellor who ran Wu's government for twenty years.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early thirties — a poised, graceful face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a coquettish, flirtatious charm — a sidelong glance and a playful pout; light warm-beige skin with a golden undertone; smooth oval face with a gently tapered chin, high, prominent cheekbones; eyes with a pronounced double-eyelid crease, outer eye corners turned down, a soft, plump aegyo-sal fold under the eyes; full, heavy brows set low over the eyes; petite straight nose; lips with softly downturned corners; deep black-brown eyes; two tiny moles on one cheekbone.\nBody and hair: voluptuous, generously curved at bust, hips and thighs build; a long ponytail with blunt straight bangs; deep burgundy hair.\nLegend, carried in her design and bearing: reserved composure, never drinking to excess, plain rich robes.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: a Han court official's dress — layered robes with a broad belt and a hanging seal cord, a black jinxian guan cap, an ink brush and bound bamboo slips. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: a layered straw rain cape spreading from her shoulders to her knees over a plain robe — a bristling, triangular hermit's silhouette. It sets the shape and any material it names; keep ornaments and rank.\nCostume details: a petal-scalloped hem; wide sleeves trailing past the hands.\nColours: scarlet, river teal, black lacquer, brass trim and a touch of amber.\nSignature item: a chancellery seal. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Eastern Wu along the Yangtze, around 200–280 AD: the river capital Jianye, great war junks with crimson sails, river fortresses, southern rain and lotus marshes, the fire ships of the Red Cliffs.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her seal held at chest height in both hands, close against her, a small shy smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 吳 or 顧, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "retries": []
+ },
+ "execution": "sam-guyong-20261216-ff78be",
+ "imported": "2026-12-16",
+ "acceptance": "user_approval_2026-12-16 — selected 4/6/4; publish after QA; preserve generated exposure",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "Codex visual review",
+  "image_sha256": "6aa13d4464f54a4a5321d415bd2d8e02b60638ad107f788d5e2da21a52214a83",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Selected full-body world image; head, two arms and two legs visible; costume follows the selected world.",
+   "No obvious extra or disconnected limbs in visual review; visual inspection does not replace a dedicated anatomy detector."
+  ],
+  "cause": ""
+ }
+}

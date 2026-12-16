@@ -1,0 +1,123 @@
+{
+ "atelier": "samguk",
+ "card": "고옹",
+ "faction": "wu",
+ "role": "official",
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "aqua",
+   "impression": "shy",
+   "expr": "calm",
+   "skin_tone": "fair",
+   "age": "early_30s",
+   "eye_size": "large",
+   "eye_tilt": "level",
+   "mark": "freckles",
+   "brows": "angled_sharp",
+   "nose": "aquiline",
+   "lips": "thin_long",
+   "face_shape": "oval",
+   "eyes": "almond_wide"
+  },
+  "silhouette": {
+   "body": "curvy",
+   "hair_color": "navy",
+   "hair": "hime_cut",
+   "bangs": "swept_back"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "고옹_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "SUMMARY: hairstyle a compact sculptural cloud updo with a clean center part and two jaw-length tendrils; costume silhouette a long floor-length robe with a high collar, wide sleeves and a shoulder mantle — a tall, mysterious mage's silhouette; design idea a square-cut layered mantle closes in stepped folds, its restrained geometry suggesting a patient keeper of state; face heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; expression reserved composure.\n\nA full-body character image, vertical 2:3 (1024×1536): Gu Yong of the Romance of the Three Kingdoms, reimagined as an adult woman — the quiet chancellor who ran Wu's government for twenty years.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early thirties — a poised, graceful face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a striking androgynous handsomeness; warm beige skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; round, open eyes; deep black-brown eyes; soft feathered brows; a short snub nose; thin lips with a defined cupid's bow; high, prominent cheekbones; close-set eyes; heavy upper lids.\nBody and hair: petite and short in stature yet voluptuous — a very full, heavy bust, a narrow waist and generously rounded hips on a small, compact frame, with realistic thighs and legs build; a compact sculptural cloud updo with a clean center part and two jaw-length tendrils; vivid magenta hair.\nLegend, carried in her design and bearing: reserved composure, never drinking to excess, plain rich robes.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a royal chancellor's or court scholar's dress — a long embroidered coat with a stole, a seal ring, ledgers and a quill. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a long floor-length robe with a high collar, wide sleeves and a shoulder mantle — a tall, mysterious mage's silhouette. This silhouette sets the costume's shape and any material it names; keep its ornaments and rank; the details are free.\nCostume details: gem-set knee guards; slashed forearm sleeves with bright lining.\nDesign idea: a square-cut layered mantle closes in stepped folds, its restrained geometry suggesting a patient keeper of state\nColours: crimson red, river teal, black lacquer, dark iron trim and a touch of plum wine.\nSignature item: a chancellery seal, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a river-and-sea kingdom of medieval high fantasy: a vast river delta, crimson-sailed galleons and war galleys, harbor fortresses of red stone, fire magic dancing over dark water.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her seal held at chest height in both hands, close against her, a small shy smile.\nStance and hands: head level and face toward the viewer, both hands naturally supporting the chancellery seal at chest height.\nSetting detail: a quiet administrative terrace overlooking the river capital, with no other figures.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-16",
+ "record": "records/고옹/fantasy.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "고옹",
+  "out": "world",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "고옹|fantasy": {}
+  },
+  "looks": {
+   "고옹|fantasy": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "고옹|fantasy": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "variant": "gpt2",
+  "design": "gpt_free",
+  "selection": 6,
+  "free_prompt": "SUMMARY: hairstyle a compact sculptural cloud updo with a clean center part and two jaw-length tendrils; costume silhouette a long floor-length robe with a high collar, wide sleeves and a shoulder mantle — a tall, mysterious mage's silhouette; design idea a square-cut layered mantle closes in stepped folds, its restrained geometry suggesting a patient keeper of state; face heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; expression reserved composure.\n\nA full-body character image, vertical 2:3 (1024×1536): Gu Yong of the Romance of the Three Kingdoms, reimagined as an adult woman — the quiet chancellor who ran Wu's government for twenty years.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early thirties — a poised, graceful face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a striking androgynous handsomeness; warm beige skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; round, open eyes; deep black-brown eyes; soft feathered brows; a short snub nose; thin lips with a defined cupid's bow; high, prominent cheekbones; close-set eyes; heavy upper lids.\nBody and hair: petite and short in stature yet voluptuous — a very full, heavy bust, a narrow waist and generously rounded hips on a small, compact frame, with realistic thighs and legs build; a compact sculptural cloud updo with a clean center part and two jaw-length tendrils; vivid magenta hair.\nLegend, carried in her design and bearing: reserved composure, never drinking to excess, plain rich robes.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a royal chancellor's or court scholar's dress — a long embroidered coat with a stole, a seal ring, ledgers and a quill. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a long floor-length robe with a high collar, wide sleeves and a shoulder mantle — a tall, mysterious mage's silhouette. This silhouette sets the costume's shape and any material it names; keep its ornaments and rank; the details are free.\nCostume details: gem-set knee guards; slashed forearm sleeves with bright lining.\nDesign idea: a square-cut layered mantle closes in stepped folds, its restrained geometry suggesting a patient keeper of state\nColours: crimson red, river teal, black lacquer, dark iron trim and a touch of plum wine.\nSignature item: a chancellery seal, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a river-and-sea kingdom of medieval high fantasy: a vast river delta, crimson-sailed galleons and war galleys, harbor fortresses of red stone, fire magic dancing over dark water.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her seal held at chest height in both hands, close against her, a small shy smile.\nStance and hands: head level and face toward the viewer, both hands naturally supporting the chancellery seal at chest height.\nSetting detail: a quiet administrative terrace overlooking the river capital, with no other figures.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "8ac269aafd2b6cc50d7c834e399805ddf8463238468c673bc1d1ab7fff047002",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "16be503687c7e39789894ab50ee49d446b0fb0cff616a7b8189bf72191d64f00"
+  },
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "d97feb865d49e1acbb3977b361b663433d78136c9a18f2c92426803801413c8c",
+  "submitted_prompt": "SUMMARY: hairstyle a compact sculptural cloud updo with a clean center part and two jaw-length tendrils; costume silhouette a long floor-length robe with a high collar, wide sleeves and a shoulder mantle — a tall, mysterious mage's silhouette; design idea a square-cut layered mantle closes in stepped folds, its restrained geometry suggesting a patient keeper of state; face heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; expression reserved composure.\n\nA full-body character image, vertical 2:3 (1024×1536): Gu Yong of the Romance of the Three Kingdoms, reimagined as an adult woman — the quiet chancellor who ran Wu's government for twenty years.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early thirties — a poised, graceful face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a striking androgynous handsomeness; warm beige skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; round, open eyes; deep black-brown eyes; soft feathered brows; a short snub nose; thin lips with a defined cupid's bow; high, prominent cheekbones; close-set eyes; heavy upper lids.\nBody and hair: petite and short in stature yet voluptuous — a very full, heavy bust, a narrow waist and generously rounded hips on a small, compact frame, with realistic thighs and legs build; a compact sculptural cloud updo with a clean center part and two jaw-length tendrils; vivid magenta hair.\nLegend, carried in her design and bearing: reserved composure, never drinking to excess, plain rich robes.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a royal chancellor's or court scholar's dress — a long embroidered coat with a stole, a seal ring, ledgers and a quill. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a long floor-length robe with a high collar, wide sleeves and a shoulder mantle — a tall, mysterious mage's silhouette. This silhouette sets the costume's shape and any material it names; keep its ornaments and rank; the details are free.\nCostume details: gem-set knee guards; slashed forearm sleeves with bright lining.\nDesign idea: a square-cut layered mantle closes in stepped folds, its restrained geometry suggesting a patient keeper of state\nColours: crimson red, river teal, black lacquer, dark iron trim and a touch of plum wine.\nSignature item: a chancellery seal, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a river-and-sea kingdom of medieval high fantasy: a vast river delta, crimson-sailed galleons and war galleys, harbor fortresses of red stone, fire magic dancing over dark water.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her seal held at chest height in both hands, close against her, a small shy smile.\nStance and hands: head level and face toward the viewer, both hands naturally supporting the chancellery seal at chest height.\nSetting detail: a quiet administrative terrace overlooking the river capital, with no other figures.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "retries": [],
+  "plan": "B",
+  "summary": "SUMMARY: hairstyle a compact sculptural cloud updo with a clean center part and two jaw-length tendrils; costume silhouette a long floor-length robe with a high collar, wide sleeves and a shoulder mantle — a tall, mysterious mage's silhouette; design idea a square-cut layered mantle closes in stepped folds, its restrained geometry suggesting a patient keeper of state; face heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; expression reserved composure."
+ },
+ "execution": "sam-guyong-20261216-ff78be",
+ "imported": "2026-12-16",
+ "acceptance": "user_approval_2026-12-16 — selected 4/6/4; publish after QA; preserve generated exposure",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "Codex visual review",
+  "image_sha256": "8ac269aafd2b6cc50d7c834e399805ddf8463238468c673bc1d1ab7fff047002",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Selected full-body world image; head, two arms and two legs visible; costume follows the selected world.",
+   "No obvious extra or disconnected limbs in visual review; visual inspection does not replace a dedicated anatomy detector."
+  ],
+  "cause": ""
+ }
+}
