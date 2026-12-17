@@ -1,0 +1,410 @@
+{
+ "card": "가비능",
+ "world": "samguk",
+ "seed": 464953810,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:spice_and_wolf/bunny · situ:strap · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "boardgame_cafe",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "close_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_cat_cafe_crop_set",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "fluorescent",
+   "ostyle": {
+    "acc": "hair_clip"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_cliff_pavilion",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_side_low",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "apres_ski_set",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "mushroom",
+   "event": "tr_north_ice",
+   "time": "noon",
+   "spot": "left_third",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "high_waist",
+    "acc": "pearls",
+    "pattern": "dot"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼿꼿 · 군더더기 없음",
+    "en": "she holds herself level and steady, her back straight and her shoulders loose, not a wasted movement",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_waist",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_bunny__sweetheart_bunny",
+   "cosplay": {
+    "game": "spice_and_wolf",
+    "character": "Holo",
+    "cut": "bunny",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bunny__sweetheart_bunny",
+     "design": "cosplay.bunny.sweetheart_bunny",
+     "ko": "스위트하트 바니",
+     "en": "a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband",
+     "features": [
+      "act_stage",
+      "allure",
+      "cleavage",
+      "legwear"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "qt_whisper",
+   "time": "lamplight",
+   "light": "low_warm",
+   "depth": "flat",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "작게 끄덕 · 어깨 수평",
+    "en": "she inclines her head in one small unhurried nod, her shoulders level and her back straight",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_market",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "camera_strap",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "swing_dress",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "breakdown",
+   "time": "dawn",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the deck of a tall wooden sailing ship at sea — holds a small hand lantern low at her side; a mossy path under ancient oaks with shafts of light — rests a red oil-paper umbrella open on her shoulder; a water park wave pool — standing balanced on her board; a neon-lit modern resort lazy-river pool beside an illuminated floating lounger at night — she rests after swimming and leans onto a floating cushion; an esports arena — holds a smartphone up at arm's length to take a selfie; a riverside pavilion tower over the Yangtze — holds her keepsake up beside her face; an outdoor roller rink beside low hills — she glides slowly to the beat of distant music; a castle training yard with straw targets — holds her keepsake in both hands in front of her; a board-game café — standing; a small open pavilion with upturned eaves perched on a sheer mountain cliff above a sea of clouds — kneeling on the ground; an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy; a fashion runway under white spotlights — holds her keepsake in both hands in front of her; a hanfu photo studio with costume racks — crouching down low; an open driving range — standing at a waist-high railing or sill",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_runway",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "stand_use",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "stand_relaxed",
+   "gaze": "",
+   "item": "vampire_gala",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "day_indoor",
+   "light": "side",
+   "spot": "low_small",
+   "depth": "deep",
+   "turn": "left",
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 흔들림 없음",
+    "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 6,
+   "era": "nation",
+   "place": "nation_carriage",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "down",
+   "item": "rs_short_kaftan",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "night",
+   "ofreeRecent": "the deck of a tall wooden sailing ship at sea — holds a small hand lantern low at her side; a mossy path under ancient oaks with shafts of light — rests a red oil-paper umbrella open on her shoulder; a water park wave pool — standing balanced on her board; a neon-lit modern resort lazy-river pool beside an illuminated floating lounger at night — she rests after swimming and leans onto a floating cushion; an esports arena — holds a smartphone up at arm's length to take a selfie; a riverside pavilion tower over the Yangtze — holds her keepsake up beside her face; an outdoor roller rink beside low hills — she glides slowly to the beat of distant music; a castle training yard with straw targets — holds her keepsake in both hands in front of her; a board-game café — standing; a small open pavilion with upturned eaves perched on a sheer mountain cliff above a sea of clouds — kneeling on the ground; an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy; a fashion runway under white spotlights — holds her keepsake in both hands in front of her; a hanfu photo studio with costume racks — crouching down low; an open driving range — standing at a waist-high railing or sill",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 7,
+   "era": "heritage",
+   "place": "heritage_studio",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_low_squat",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "low_shelf",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "camera",
+   "item": "sports_bra_leggings",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "olive",
+   "situ": "strap",
+   "time": "day_indoor",
+   "light": "top",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "material": "matte_tech",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "golf_range",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "sw_hoodie_cargo",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "golden",
+   "hair": "one_side",
+   "light": "dappled",
+   "ostyle": {
+    "wear": "cuffed",
+    "acc": "square_glasses"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 어깨 수평",
+    "en": "she keeps her back straight and her shoulders loose and level, her head held level and unhurried",
+    "expr": "serious"
+   }
+  }
+ ]
+}

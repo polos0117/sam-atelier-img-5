@@ -1,0 +1,211 @@
+{
+ "atelier": "samguk",
+ "card": "가비능",
+ "faction": "qun",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "가비능_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "fantasy",
+  "place": "fx_studio",
+  "ofam": "game_cosplay",
+  "item": "gc_bunny__sweetheart_bunny",
+  "posture": "curtsy",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "lamplight",
+  "event": "qt_whisper",
+  "light": "low_warm",
+  "depth": "flat",
+  "cosplay": {
+   "game": "spice_and_wolf",
+   "character": "Holo",
+   "cut": "bunny",
+   "round": 1,
+   "source": "anime",
+   "outfit": {
+    "key": "gc_bunny__sweetheart_bunny",
+    "design": "cosplay.bunny.sweetheart_bunny",
+    "ko": "스위트하트 바니",
+    "en": "a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband",
+    "features": [
+     "act_stage",
+     "allure",
+     "cleavage",
+     "legwear"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "soft_smile",
+  "preset": "curtsy_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "caring"
+  },
+  "reaction": {
+   "id": "calm.ev.encounter",
+   "sit": "ev.encounter",
+   "lead": "base",
+   "gap": false,
+   "ko": "작게 끄덕 · 어깨 수평",
+   "en": "she inclines her head in one small unhurried nod, her shoulders level and her back straight",
+   "expr": "gentle"
+  },
+  "poseBy": "event"
+ },
+ "file": "가비능_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Kebineng of the Three Kingdoms, off duty in an anime cosplay. Keep her face, eye and hair colours, skin tone and body proportions; expression and hair motion may change. In this cut she wears another character's costume: she is herself in that character's cosplay, not that character — her own face, hair colour and body stay exactly as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her wearing the anime cosplay chosen in SCENE — a daring adult cosplay of the anime or manga character named there, as worn to a cosplay event, an arcade night or a photo shoot. In this cut the outfit itself shows that anime or manga character: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: an editorial photo studio with a seamless backdrop and dramatic lights\nEVENT — the picture is about this instant, caught mid-way: someone just out of frame has leaned in to whisper something — she has gone still.\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult cosplay of Holo from Spice and Wolf, reinterpreted as a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette\nCOSPLAY SIGNATURE: whatever the cut, keep Holo's most recognisable signature item or detail clearly visible — the prop, accessory, emblem or colour block fans know the character by — so the cosplay reads as that character at first glance; a signature weapon appears only as a small charm or emblem, never held.\nACTION: she is caught in the middle of the event, not posing for anyone — her hands, shoulders and gaze do what the event needs; one clear, readable action, with its cause in the frame beside her. She does not look at or play to the camera unless the event makes her.\nREACTION: she inclines her head in one small unhurried nod, her shoulders level and her back straight, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly above, looking down at her; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — inside the crop, the chosen outfit is worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders and collarbones, skin clearly showing; the crop stays exactly where CROP sets it and never moves down to show more; intimate areas covered\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face, hair colour and body — not its garment, armor, regalia, ornaments, mecha plates or background, and none of her Three Kingdoms colours or emblems. The costume must read at first glance as that anime or manga character's look, rebuilt as a glamorous adult outfit in the cut SCENE names; she is a real woman in a cosplay, not the character — never the character's face, body or creature shape, no logo or readable text, and no weapon or prop weapon in her hands.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: hourglass-figured — full bust and hips, distinctly narrow-waisted — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-16",
+ "record": "records/가비능/samguk-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "가비능",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "가비능": {
+    "era": "fantasy",
+    "place": "fx_studio",
+    "ofam": "game_cosplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "curtsy_waist",
+    "use": "",
+    "posture": "curtsy",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "gc_bunny__sweetheart_bunny",
+    "cosplay": {
+     "game": "spice_and_wolf",
+     "character": "Holo",
+     "cut": "bunny",
+     "round": 1,
+     "source": "anime",
+     "outfit": {
+      "key": "gc_bunny__sweetheart_bunny",
+      "design": "cosplay.bunny.sweetheart_bunny",
+      "ko": "스위트하트 바니",
+      "en": "a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband",
+      "features": [
+       "act_stage",
+       "allure",
+       "cleavage",
+       "legwear"
+      ],
+      "kind": "dedicated"
+     }
+    },
+    "expr": "soft_smile",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "event": "qt_whisper",
+    "time": "lamplight",
+    "light": "low_warm",
+    "depth": "flat",
+    "turn": "",
+    "poseBy": "event",
+    "temper": {
+     "base": "calm",
+     "second": "caring"
+    },
+    "reaction": {
+     "id": "calm.ev.encounter",
+     "sit": "ev.encounter",
+     "lead": "base",
+     "gap": false,
+     "ko": "작게 끄덕 · 어깨 수평",
+     "en": "she inclines her head in one small unhurried nod, her shoulders level and her back straight",
+     "expr": "gentle"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "2c515f928ca8f91dda3f7e60c5a1decd0e0d2cd537a68eab1b544334a6c8c46b",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "b3b86ab7c3a1257266ba1b16853d6789a6fad07500c6ec58dc936dbea7570c2f",
+  "retries": [],
+  "regenerated": false,
+  "ref_sha256": "a645feefce47ca3307aeeba60b85e9bfcbdf88f047d8e19325aeedf67675dc8c",
+  "ref_format": "PNG",
+  "refDesign": "ours",
+  "submitted_prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Kebineng of the Three Kingdoms, off duty in an anime cosplay. Keep her face, eye and hair colours, skin tone and body proportions; expression and hair motion may change. In this cut she wears another character's costume: she is herself in that character's cosplay, not that character — her own face, hair colour and body stay exactly as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her wearing the anime cosplay chosen in SCENE — a daring adult cosplay of the anime or manga character named there, as worn to a cosplay event, an arcade night or a photo shoot. In this cut the outfit itself shows that anime or manga character: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: an editorial photo studio with a seamless backdrop and dramatic lights\nEVENT — the picture is about this instant, caught mid-way: someone just out of frame has leaned in to whisper something — she has gone still.\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult cosplay of Holo from Spice and Wolf, reinterpreted as a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette\nCOSPLAY SIGNATURE: whatever the cut, keep Holo's most recognisable signature item or detail clearly visible — the prop, accessory, emblem or colour block fans know the character by — so the cosplay reads as that character at first glance; a signature weapon appears only as a small charm or emblem, never held.\nACTION: she is caught in the middle of the event, not posing for anyone — her hands, shoulders and gaze do what the event needs; one clear, readable action, with its cause in the frame beside her. She does not look at or play to the camera unless the event makes her.\nREACTION: she inclines her head in one small unhurried nod, her shoulders level and her back straight, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly above, looking down at her; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — inside the crop, the chosen outfit is worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders and collarbones, skin clearly showing; the crop stays exactly where CROP sets it and never moves down to show more; intimate areas covered\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face, hair colour and body — not its garment, armor, regalia, ornaments, mecha plates or background, and none of her Three Kingdoms colours or emblems. The costume must read at first glance as that anime or manga character's look, rebuilt as a glamorous adult outfit in the cut SCENE names; she is a real woman in a cosplay, not the character — never the character's face, body or creature shape, no logo or readable text, and no weapon or prop weapon in her hands.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: hourglass-figured — full bust and hips, distinctly narrow-waisted — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "cosplay": {
+   "game": "spice_and_wolf",
+   "character": "Holo",
+   "cut": "bunny",
+   "source": "anime"
+  }
+ },
+ "execution": "sam-kebineng-e4efc050",
+ "imported": "2026-12-17",
+ "qa": {
+  "reviewer": "gpt-session",
+  "image_sha256": "2c515f928ca8f91dda3f7e60c5a1decd0e0d2cd537a68eab1b544334a6c8c46b",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "선택한 세계컷과 얼굴·눈 색·머리 색의 동일성이 대체로 유지됨.",
+   "보이는 주인공의 양팔·손·다리에 뚜렷한 추가·분리 사고 없음. 손가락이 가려진 곳은 수를 확정하지 않음.",
+   "늑대와 향신료 바니 코스프레와 속삭임 사건은 표현됨. 커튼콜·허리 위 대신 근접 구도, 속삭이는 성인이 화면 가까이에 있음."
+  ]
+ },
+ "acceptance": "user_selected_1_2_1_and_authorized_main_push",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ }
+}

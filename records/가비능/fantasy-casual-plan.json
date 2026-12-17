@@ -1,0 +1,415 @@
+{
+ "card": "가비능",
+ "world": "fantasy",
+ "seed": 464953811,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:dragon_ball/cutout_dress · situ:waist_tied · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "water_indoor_pool",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_rear",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "dangle_far",
+   "gaze": "horizon",
+   "item": "masquerade_costume",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "night",
+   "weather": "night_snow",
+   "spot": "left_third",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_forest",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "arm_heart_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "oversized_shirt",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "blossom_branch",
+   "time": "golden",
+   "hair": "side_tail",
+   "light": "side",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "layer": "sheer_shirt",
+    "acc": "earrings"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.any.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "숨 고르고 어깨 내려앉음",
+    "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_fix",
+   "use": "",
+   "kind": "both",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_cutout_dress__club_cutout",
+   "cosplay": {
+    "game": "dragon_ball",
+    "character": "Videl (adult)",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__club_cutout",
+     "design": "cosplay.cutout_dress.club_cutout",
+     "ko": "기하학 컷아웃 미니",
+     "en": "a fitted bodycon mini dress with geometric waist cut-outs and a low back",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "dongtan",
+      "item": "club_cutout"
+     }
+    }
+   },
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "g_kebineng_heaps",
+   "time": "night",
+   "depth": "deep",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.any.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 어깨 수평",
+    "en": "she keeps her back straight and her shoulders loose and level, her head held level and unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_park",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "lounger_drink",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "legs_extended",
+   "gaze": "camera",
+   "item": "toga_mini",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "polka",
+   "denier": "d40",
+   "time": "noon",
+   "light": "dappled",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_jungle_ruins",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rt_seventies",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "dusk",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the deck of a tall wooden sailing ship at sea — holds a small hand lantern low at her side; a mossy path under ancient oaks with shafts of light — rests a red oil-paper umbrella open on her shoulder; a water park wave pool — standing balanced on her board; a neon-lit modern resort lazy-river pool beside an illuminated floating lounger at night — she rests after swimming and leans onto a floating cushion; an esports arena — holds a smartphone up at arm's length to take a selfie; a riverside pavilion tower over the Yangtze — holds her keepsake up beside her face; an outdoor roller rink beside low hills — she glides slowly to the beat of distant music; a castle training yard with straw targets — holds her keepsake in both hands in front of her; an indoor lap pool with lane ropes — perched on a ledge or edge; a mossy path under ancient oaks with shafts of light — standing; a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand; a city park with benches — holds her keepsake at chest height; a vast fantasy library of towering shelves — walking down the stairs one step at a time; the moat path beneath the old Jingzhou city wall at dusk — rests a red oil-paper umbrella open on her shoulder",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_library",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_full",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ad_sky_pirate",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "waist_tied",
+   "time": "lamplight",
+   "light": "top",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "bangles"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 7,
+   "era": "heritage",
+   "place": "heritage_moat",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "huipil_modern",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_tangerine",
+   "event": "fam_tr_eave_drop",
+   "turn": "",
+   "ostyle": {
+    "placement": "accent_repeat"
+   },
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "heritage_wuzhang",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_arch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "hip",
+   "left": "down",
+   "legs": "pinup_knee",
+   "gaze": "camera",
+   "item": "gt_harness_mini",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "work_moment",
+   "time": "neon",
+   "ofreeRecent": "the deck of a tall wooden sailing ship at sea — holds a small hand lantern low at her side; a mossy path under ancient oaks with shafts of light — rests a red oil-paper umbrella open on her shoulder; a water park wave pool — standing balanced on her board; a neon-lit modern resort lazy-river pool beside an illuminated floating lounger at night — she rests after swimming and leans onto a floating cushion; an esports arena — holds a smartphone up at arm's length to take a selfie; a riverside pavilion tower over the Yangtze — holds her keepsake up beside her face; an outdoor roller rink beside low hills — she glides slowly to the beat of distant music; a castle training yard with straw targets — holds her keepsake in both hands in front of her; an indoor lap pool with lane ropes — perched on a ledge or edge; a mossy path under ancient oaks with shafts of light — standing; a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand; a city park with benches — holds her keepsake at chest height; a vast fantasy library of towering shelves — walking down the stairs one step at a time; the moat path beneath the old Jingzhou city wall at dusk — rests a red oil-paper umbrella open on her shoulder",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  }
+ ]
+}

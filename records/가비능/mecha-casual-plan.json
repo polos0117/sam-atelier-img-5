@@ -1,0 +1,415 @@
+{
+ "card": "가비능",
+ "world": "mecha",
+ "seed": 464953812,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:marvel_endgame/corset · situ:wet · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_side_low",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "uniform_inspired",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "tr_blizzard_easy",
+   "time": "night",
+   "weather": "night_snow",
+   "spot": "left_third",
+   "depth": "deep",
+   "turn": "",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_pilot_locker",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "glamping_knit",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "letter_slip",
+   "time": "lamplight",
+   "depth": "flat",
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "anklet"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "pc_bang",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_chin_high",
+   "use": "phones_neck",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "chin_table",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_corset__gt_tulle_corset",
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Storm (Ororo Munroe)",
+    "cut": "corset",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_corset__gt_tulle_corset",
+     "design": "gothic.gt_tulle_corset",
+     "ko": "튤 미니 + 코르셋 톱",
+     "en": "a layered tulle mini skirt with a corset top, striped tights and platform shoes",
+     "features": [
+      "allure",
+      "legwear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "gothic",
+      "item": "gt_tulle_corset"
+     }
+    }
+   },
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "wet",
+   "time": "lamplight",
+   "light": "side",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "left",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "spa_onsen",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_stretch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "stretch_overhead",
+   "left": "stretch_overhead",
+   "legs": "",
+   "gaze": "camera",
+   "item": "vinyl_stage",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "noon",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the deck of a tall wooden sailing ship at sea — holds a small hand lantern low at her side; a mossy path under ancient oaks with shafts of light — rests a red oil-paper umbrella open on her shoulder; a water park wave pool — standing balanced on her board; a neon-lit modern resort lazy-river pool beside an illuminated floating lounger at night — she rests after swimming and leans onto a floating cushion; an esports arena — holds a smartphone up at arm's length to take a selfie; a riverside pavilion tower over the Yangtze — holds her keepsake up beside her face; an outdoor roller rink beside low hills — she glides slowly to the beat of distant music; a castle training yard with straw targets — holds her keepsake in both hands in front of her; a moonlit lotus pond with stepping stones and glowing fireflies — rests a red oil-paper umbrella open on her shoulder; a pilot ready room — standing; a PC-bang gaming booth — touches one ear cup of a pair of over-ear headphones hung around her neck; a wind-rippled desert dune trail — holds her keepsake in both hands in front of her; a futuristic spa of white curves and soft light — kneeling upright on a soft surface; a present-day museum gallery of Three Kingdoms relics — standing",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "travel_dunes",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "recline_both",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "cs_fae_ball_jumpsuit",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "topaz",
+   "time": "dusk",
+   "light": "back",
+   "turn": "front",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "다정하게 살펴봄",
+    "en": "she bends close over her own things with a tender, watchful look, as if checking they are all right",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "stage_event",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "tiptoe_wave",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "wave",
+   "left": "down",
+   "legs": "stand_relaxed",
+   "gaze": "camera",
+   "item": "cheer_crop_jersey",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "craft_fail",
+   "time": "day_indoor",
+   "ofreeRecent": "the deck of a tall wooden sailing ship at sea — holds a small hand lantern low at her side; a mossy path under ancient oaks with shafts of light — rests a red oil-paper umbrella open on her shoulder; a water park wave pool — standing balanced on her board; a neon-lit modern resort lazy-river pool beside an illuminated floating lounger at night — she rests after swimming and leans onto a floating cushion; an esports arena — holds a smartphone up at arm's length to take a selfie; a riverside pavilion tower over the Yangtze — holds her keepsake up beside her face; an outdoor roller rink beside low hills — she glides slowly to the beat of distant music; a castle training yard with straw targets — holds her keepsake in both hands in front of her; a moonlit lotus pond with stepping stones and glowing fireflies — rests a red oil-paper umbrella open on her shoulder; a pilot ready room — standing; a PC-bang gaming booth — touches one ear cup of a pair of over-ear headphones hung around her neck; a wind-rippled desert dune trail — holds her keepsake in both hands in front of her; a futuristic spa of white curves and soft light — kneeling upright on a soft surface; a present-day museum gallery of Three Kingdoms relics — standing",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "hair_lift_both",
+   "left": "hair_lift_both",
+   "legs": "kneel_apart",
+   "gaze": "camera",
+   "item": "gt_slit_maxi",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_green",
+   "time": "day_indoor",
+   "hair": "tucked",
+   "light": "low_warm",
+   "spot": "right_third",
+   "turn": "right",
+   "ostyle": {
+    "layer": "shawl",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_museum",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "reach_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "abaya_modern",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "gift_surprise",
+   "time": "fluorescent",
+   "light": "top",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "bangles"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "작게 끄덕 · 어깨 수평",
+    "en": "she inclines her head in one small unhurried nod, her shoulders level and her back straight",
+    "expr": "gentle"
+   }
+  }
+ ]
+}
