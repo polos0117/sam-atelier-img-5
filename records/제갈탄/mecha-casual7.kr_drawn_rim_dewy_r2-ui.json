@@ -1,0 +1,185 @@
+{
+ "atelier": "samguk",
+ "card": "제갈탄",
+ "faction": "wei",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "제갈탄_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "belted",
+   "acc": "wide_hat"
+  },
+  "era": "fantasy",
+  "place": "fx_circus",
+  "ofam": "evening",
+  "item": "ev_leopard_fur_coat",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "lamplight",
+  "event": "mop_skid",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "foreground",
+  "expr": "flustered",
+  "preset": "",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "defiant"
+  },
+  "reaction": {
+   "id": "haughty.any.2",
+   "sit": "ev.mishap",
+   "lead": "base",
+   "gap": false,
+   "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+   "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+   "expr": "smug"
+  },
+  "poseBy": "event",
+  "eventPose": "move",
+  "vary": 3,
+  "placeParts": {
+   "core": "a circus tent ring",
+   "layout": "by the curtain",
+   "details": [
+    "a trapeze"
+   ]
+  }
+ },
+ "file": "제갈탄_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhuge Dan of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — proud rebellion, armor with a Zhuge crane crest — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (deep navy blue, black lacquer, ivory white, copper trim and a touch of rust brown, with small accents of crimson red and gold (Eastern Wu)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a long sword) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: a circus tent ring, by the curtain — a trapeze\nEVENT — the picture is about this instant, caught mid-way: she has just stepped onto the freshly mopped floor and both feet are skidding out from under her — she is grabbing the doorframe with one hand, the other arm flung out, the mop bucket wobbling beside her.\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a long leopard-print faux-fur coat worn open over a black satin slip dress, with pointed heels; styled with cinched at the waist with a tie belt and a wide-brimmed hat\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she tilts her head back and looks down her nose, one shoulder raised and turned aside, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-19",
+ "record": "records/제갈탄/mecha-casual7.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "제갈탄",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 7,
+  "scenes": {
+   "제갈탄": {
+    "era": "fantasy",
+    "place": "fx_circus",
+    "ofam": "evening",
+    "treeV": 2,
+    "prop": "",
+    "preset": "",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front",
+    "head": "with_body",
+    "camera": "floor",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "ev_leopard_fur_coat",
+    "expr": "flustered",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "vary": 3,
+    "event": "mop_skid",
+    "time": "lamplight",
+    "turn": "",
+    "ostyle": {
+     "wear": "belted",
+     "acc": "wide_hat"
+    },
+    "light": "side",
+    "depth": "deep",
+    "view": "foreground",
+    "spot": "left_third",
+    "placeParts": {
+     "core": "a circus tent ring",
+     "layout": "by the curtain",
+     "details": [
+      "a trapeze"
+     ]
+    },
+    "poseBy": "event",
+    "eventPose": "move",
+    "temper": {
+     "base": "haughty",
+     "second": "defiant"
+    },
+    "reaction": {
+     "id": "haughty.any.2",
+     "sit": "ev.mishap",
+     "lead": "base",
+     "gap": false,
+     "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+     "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+     "expr": "smug"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "2ce96acb028cd1342dcd11e971a392cc4286a19aa28a5d70e62a026f284c2564",
+  "webp": {
+   "quality": 90
+  },
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "92ff4492231ad3de9767368c3472688de016f1bab4275da92969512ad4dd78c3",
+  "submitted_prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhuge Dan of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — proud rebellion, armor with a Zhuge crane crest — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (deep navy blue, black lacquer, ivory white, copper trim and a touch of rust brown, with small accents of crimson red and gold (Eastern Wu)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a long sword) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: a circus tent ring, by the curtain — a trapeze\nEVENT — the picture is about this instant, caught mid-way: she has just stepped onto the freshly mopped floor and both feet are skidding out from under her — she is grabbing the doorframe with one hand, the other arm flung out, the mop bucket wobbling beside her.\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a long leopard-print faux-fur coat worn open over a black satin slip dress, with pointed heels; styled with cinched at the waist with a tie belt and a wide-brimmed hat\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she tilts her head back and looks down her nose, one shoulder raised and turned aside, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "ref_sha256": "c58ea1692ce587df84f01238033b9f43db7a1f7462d16aba2e02ad565ed4dd1a"
+ },
+ "execution": "sam-zhugedan-5fee399",
+ "imported": "2026-12-20",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "2ce96acb028cd1342dcd11e971a392cc4286a19aa28a5d70e62a026f284c2564",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "원본을 보존했다. 참고 세계컷의 색·문양 일부가 일상 의상에 남는 차이가 있다."
+  ],
+  "cause": "참고 이미지 의상 영향"
+ },
+ "acceptance": "user_selection_2_5_1; authorized upload",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ }
+}

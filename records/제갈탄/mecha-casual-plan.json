@@ -1,0 +1,523 @@
+{
+ "card": "제갈탄",
+ "world": "mecha",
+ "seed": 704857026,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:demon_slayer/festival · situ:wet · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "usage": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2569
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 375
+    }
+   ],
+   "cuts": 10111
+  },
+  "cosplay": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941,
+     "cosplay": 0,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823,
+     "cosplay": 179,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2590,
+     "cosplay": 321,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403,
+     "cosplay": 267,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 375,
+     "cosplay": 42,
+     "reserved": 0
+    }
+   ],
+   "cuts": 10132,
+   "cosplay": 809,
+   "reserved": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_teahouse",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "hip",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_event_staff_leotard",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "golden",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "flour_cheek",
+   "placeParts": {
+    "core": "an old Chengdu teahouse",
+    "layout": "near the counter",
+    "details": [
+     "a birdcage hanging from the eaves",
+     "folding fans"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_hangar",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_leopard_bodycon",
+   "expr": "mischievous",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "tiptoe_sneak",
+   "time": "day_indoor",
+   "hair": "tucked",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles",
+    "placement": "contrast_trim"
+   },
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 우쭐한 웃음",
+    "en": "she wears a superior little smirk with her chin raised, as if the joke were beneath her",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_festival__yukata_daily",
+   "cosplay": {
+    "game": "demon_slayer",
+    "character": "Kokushibo",
+    "cut": "festival",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_festival__yukata_daily",
+     "design": "cosplay.festival.yukata_daily",
+     "ko": "짧은 유카타",
+     "en": "a short summer yukata wrapped left over right, with a high-thigh hem and an obi tied at the back",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "traditional",
+      "item": "yukata_daily"
+     }
+    }
+   },
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "r_general_wrestle",
+   "time": "fluorescent",
+   "turn": "",
+   "light": "top",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "dangle",
+   "gaze": "horizon",
+   "item": "st_leopard_leather_biker",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "lamplight",
+   "ofreeRecent": "a moonlit lotus pond with stepping stones and glowing fireflies — walking; a pilot ready room — standing; a PC-bang gaming booth — touches one ear cup of a pair of over-ear headphones hung around her neck; a private sunny apartment window alcove with a cushioned seat and a plain cotton curtain — She pauses from a paperback at midday and reaches for the curtain draw cord; a wind-rippled desert dune trail — holds her keepsake in both hands in front of her; a bright community baking classroom with a long marble counter and a round cake on a low turntable — Her attempt to divide a cake into equal portions goes awry when the paper slicing guide springs open and sends a small puff of cocoa across her sleeve; a futuristic spa of white curves and soft light — kneeling upright on a soft surface; a present-day museum gallery of Three Kingdoms relics — standing; an old Chengdu teahouse with bamboo chairs — standing with her back gently arched and her weight shifted onto one hip; a hangar maintenance bay of her world — standing on one leg; an escape room dressed as an old study — standing two rungs up a short step ladder set against the high shelves; the cockpit of a small propeller plane resting on the airfield before take-off — seated on a chair; a circus tent ring under a striped canopy — lying on her front; the deck of a tall wooden sailing ship at sea — standing at a waist-high railing or sill",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "plane_cockpit",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "top",
+   "right": "wheel_both",
+   "left": "wheel_both",
+   "legs": "",
+   "gaze": "down",
+   "item": "dr_peplos",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "wet",
+   "time": "forenoon",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "summer",
+   "light": "back",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "right_third",
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "tram_stop",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "run_lookback",
+   "use": "",
+   "posture": "run",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_hood_knit",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "rush",
+   "time": "noon",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a moonlit lotus pond with stepping stones and glowing fireflies — walking; a pilot ready room — standing; a PC-bang gaming booth — touches one ear cup of a pair of over-ear headphones hung around her neck; a private sunny apartment window alcove with a cushioned seat and a plain cotton curtain — She pauses from a paperback at midday and reaches for the curtain draw cord; a wind-rippled desert dune trail — holds her keepsake in both hands in front of her; a bright community baking classroom with a long marble counter and a round cake on a low turntable — Her attempt to divide a cake into equal portions goes awry when the paper slicing guide springs open and sends a small puff of cocoa across her sleeve; a futuristic spa of white curves and soft light — kneeling upright on a soft surface; a present-day museum gallery of Three Kingdoms relics — standing; an old Chengdu teahouse with bamboo chairs — standing with her back gently arched and her weight shifted onto one hip; a hangar maintenance bay of her world — standing on one leg; an escape room dressed as an old study — standing two rungs up a short step ladder set against the high shelves; the cockpit of a small propeller plane resting on the airfield before take-off — seated on a chair; a circus tent ring under a striped canopy — lying on her front; the deck of a tall wooden sailing ship at sea — standing at a waist-high railing or sill",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_leopard_fur_coat",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "mop_skid",
+   "time": "lamplight",
+   "turn": "",
+   "ostyle": {
+    "wear": "belted",
+    "acc": "wide_hat"
+   },
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a circus tent ring",
+    "layout": "by the curtain",
+    "details": [
+     "a trapeze"
+    ]
+   },
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "rail",
+   "left": "hair_tuck",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "ed_origami_top",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "dusk",
+   "ostyle": {
+    "acc": "hair_clip"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "snow",
+   "light": "back",
+   "depth": "flat",
+   "spot": "right_third",
+   "moment": "snow_lashes",
+   "placeParts": {
+    "core": "the deck of a tall sailing ship at sea",
+    "layout": "at the bow rail",
+    "details": [
+     "a raised edge above the waves",
+     "a brass spyglass",
+     "the cabin bulkhead"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  }
+ ]
+}

@@ -1,0 +1,534 @@
+{
+ "card": "제갈탄",
+ "world": "fantasy",
+ "seed": 704857025,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:zenless_zone_zero/bunny · situ:tie_loose · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2569
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 375
+    }
+   ],
+   "cuts": 10111
+  },
+  "cosplay": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941,
+     "cosplay": 0,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823,
+     "cosplay": 179,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2590,
+     "cosplay": 321,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403,
+     "cosplay": 267,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 375,
+     "cosplay": 42,
+     "reserved": 0
+    }
+   ],
+   "cuts": 10132,
+   "cosplay": 809,
+   "reserved": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_inkshop",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_cheer_costume_leotard",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "event": "wear_ball_foot_stop",
+   "time": "dusk",
+   "weather": "rain",
+   "hair": "side_tail",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an old brush-and-ink shop in a heritage quarter",
+    "layout": "between tall display racks",
+    "details": [
+     "rolls of rice paper",
+     "a tall stool",
+     "plaster walls"
+    ]
+   },
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.ev",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 턱 내밀어 맞섬",
+    "en": "she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_moon_glade",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_stretch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "stretch_overhead",
+   "left": "stretch_overhead",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ev_corset_gown",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "night",
+   "ostyle": {
+    "layer": "stockings_garter",
+    "acc": "pearls"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "heels_kicked",
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "gc_bunny__bunny",
+   "cosplay": {
+    "game": "zenless_zone_zero",
+    "character": "Alexandrina Sebastiane (Rina)",
+    "cut": "bunny",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_bunny__bunny",
+     "design": "roleplay.bunny",
+     "ko": "바니 코스튬",
+     "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+     "features": [
+      "act_ears",
+      "act_stage",
+      "act_tail",
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "roleplay",
+      "item": "bunny"
+     }
+    }
+   },
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "tie_loose",
+   "time": "dawn",
+   "staging": "free",
+   "turn": "right",
+   "weather": "snow",
+   "light": "back",
+   "depth": "flat",
+   "spot": "left_third",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "glamping_deck",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "run_lookback",
+   "use": "",
+   "posture": "run",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "power_glam",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "forenoon",
+   "ofreeRecent": "a moonlit lotus pond with stepping stones and glowing fireflies — walking; a pilot ready room — standing; a PC-bang gaming booth — touches one ear cup of a pair of over-ear headphones hung around her neck; a private sunny apartment window alcove with a cushioned seat and a plain cotton curtain — She pauses from a paperback at midday and reaches for the curtain draw cord; a wind-rippled desert dune trail — holds her keepsake in both hands in front of her; a bright community baking classroom with a long marble counter and a round cake on a low turntable — Her attempt to divide a cake into equal portions goes awry when the paper slicing guide springs open and sends a small puff of cocoa across her sleeve; a futuristic spa of white curves and soft light — kneeling upright on a soft surface; a present-day museum gallery of Three Kingdoms relics — standing; an old brush-and-ink shop in a heritage quarter — spinning on the spot mid-turn; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — standing with her back gently arched and her weight shifted onto one hip; a university festival lane of booths under bunting and paper lanterns — caught at the top of a joyful jump; a chandelier ballroom at a masquerade — sitting astride a chair turned backwards; an underwater palace hall behind great glass arches — standing; a training gym with a heavy bag — throwing a jab at the heavy bag",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_poet_shirt",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "flower_offer",
+   "time": "day_indoor",
+   "turn": "",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "brooch"
+   },
+   "light": "top",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a masquerade ballroom",
+    "layout": "on the dance floor",
+    "details": [
+     "gilded chairs"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.gap.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 경계 풀린 환한 웃음",
+    "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_underwater",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtain_open_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "curtain_open",
+   "left": "curtain_open",
+   "legs": "",
+   "gaze": "camera",
+   "item": "dr_wrap_cape",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_fuchsia",
+   "time": "morning",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "weather": "spring",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "right_third",
+   "moment": "water_trail",
+   "placeParts": {
+    "core": "an underwater palace hall behind great glass arches",
+    "layout": "beside a great glass pane",
+    "details": [
+     "a pearl balustrade",
+     "a passing school of fish"
+    ]
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "sports_gym",
+   "ofam": "active",
+   "item": "boxing_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "box_jab_3q",
+   "use": "",
+   "posture": "box_jab",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "event": "tr_bold_volunteer",
+   "time": "fluorescent",
+   "turn": "",
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "cropped"
+   },
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "haughty.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆에서 턱 들고 어깨 돌림",
+    "en": "she watches from the side with her chin raised and her shoulders turned away from it",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_castle",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lip",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "lip_touch",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gt_poet_shirt",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "work_moment",
+   "time": "lamplight",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a moonlit lotus pond with stepping stones and glowing fireflies — walking; a pilot ready room — standing; a PC-bang gaming booth — touches one ear cup of a pair of over-ear headphones hung around her neck; a private sunny apartment window alcove with a cushioned seat and a plain cotton curtain — She pauses from a paperback at midday and reaches for the curtain draw cord; a wind-rippled desert dune trail — holds her keepsake in both hands in front of her; a bright community baking classroom with a long marble counter and a round cake on a low turntable — Her attempt to divide a cake into equal portions goes awry when the paper slicing guide springs open and sends a small puff of cocoa across her sleeve; a futuristic spa of white curves and soft light — kneeling upright on a soft surface; a present-day museum gallery of Three Kingdoms relics — standing; an old brush-and-ink shop in a heritage quarter — spinning on the spot mid-turn; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — standing with her back gently arched and her weight shifted onto one hip; a university festival lane of booths under bunting and paper lanterns — caught at the top of a joyful jump; a chandelier ballroom at a masquerade — sitting astride a chair turned backwards; an underwater palace hall behind great glass arches — standing; a training gym with a heavy bag — throwing a jab at the heavy bag",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "defiant"
+   }
+  }
+ ]
+}
