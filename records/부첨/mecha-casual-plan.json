@@ -1,0 +1,526 @@
+{
+ "card": "부첨",
+ "world": "mecha",
+ "seed": 728276990,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:detective_conan/sheer_robe · situ:tie_loose · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "usage": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2545
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 402
+    }
+   ],
+   "cuts": 10114
+  },
+  "cosplay": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941,
+     "cosplay": 0,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823,
+     "cosplay": 179,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2590,
+     "cosplay": 321,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403,
+     "cosplay": 267,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 402,
+     "cosplay": 45,
+     "reserved": 0
+    }
+   ],
+   "cuts": 10159,
+   "cosplay": 812,
+   "reserved": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "camera",
+   "item": "lg_sheer_mesh_dress",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "time": "lamplight",
+   "hair": "hairband",
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "deep",
+   "spot": "low_small",
+   "placeParts": {
+    "core": "a mirrored labyrinth",
+    "layout": "in a round chamber",
+    "details": [
+     "glass panels",
+     "a hidden door"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_cockpit",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mc_cockpit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_one_shoulder",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "dusty",
+   "shade": "dusty_blue",
+   "event": "window_rush",
+   "time": "morning",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "light": "dappled",
+   "view": "glass",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "곧게 멈춰 고개 숙여 살핌",
+    "en": "she has stopped with her back straight and her head bent attentively toward it, her shoulders square",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "amuse_parade",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sheer_robe__night_robe",
+   "cosplay": {
+    "game": "detective_conan",
+    "character": "Yusaku Kudo",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sheer_robe__night_robe",
+     "design": "cosplay.sheer_robe.night_robe",
+     "ko": "시폰 숏 로브 + 레이스 세트",
+     "en": "an open sheer short chiffon robe over an opaque-lined lace bralette and matching briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "night_robe"
+     }
+    }
+   },
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "tr_loyal_shadow",
+   "time": "neon",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "반듯이 버티고 끝까지 따라봄",
+    "en": "she has planted herself squarely with her back straight and her shoulders set, following it all the way down with her whole head",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "nation",
+   "place": "nation_orbit_elevator_top",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_lookback",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "float_tucked",
+   "gaze": "camera",
+   "item": "cropped_jersey",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "golden",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "an old brush-and-ink shop in a heritage quarter — spinning on the spot mid-turn; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — standing with her back gently arched and her weight shifted onto one hip; a university festival lane of booths under bunting and paper lanterns — caught at the top of a joyful jump; a quiet rooftop breakfast alcove — She enjoys warm bread while using its torn edge to frame a distant crane-shaped cloud; a chandelier ballroom at a masquerade — standing; an underwater palace hall behind great glass arches — standing; a training gym with a heavy bag — throwing a jab at the heavy bag; a private yoga studio with hanging fabric loops — During her lesson preparation a suspended loop unwinds and gently settles around her forearms; a mirrored labyrinth of endless reflections and soft coloured light — standing; the cockpit of a small starship of her world — seated on a chair; an amusement-park parade street lined with spectators — hopping over a rain puddle mid-stride; an ice palace hall of carved crystal pillars — spinning on the spot mid-turn; an indoor velodrome — standing; a calligraphy classroom with low wooden desks — sitting astride a chair turned backwards",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "tram_inside",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_stand",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "strap_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "wk_leopard_fur_parka",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "rush",
+   "time": "dawn",
+   "ofreeRecent": "an old brush-and-ink shop in a heritage quarter — spinning on the spot mid-turn; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — standing with her back gently arched and her weight shifted onto one hip; a university festival lane of booths under bunting and paper lanterns — caught at the top of a joyful jump; a quiet rooftop breakfast alcove — She enjoys warm bread while using its torn edge to frame a distant crane-shaped cloud; a chandelier ballroom at a masquerade — standing; an underwater palace hall behind great glass arches — standing; a training gym with a heavy bag — throwing a jab at the heavy bag; a private yoga studio with hanging fabric loops — During her lesson preparation a suspended loop unwinds and gently settles around her forearms; a mirrored labyrinth of endless reflections and soft coloured light — standing; the cockpit of a small starship of her world — seated on a chair; an amusement-park parade street lined with spectators — hopping over a rain puddle mid-stride; an ice palace hall of carved crystal pillars — spinning on the spot mid-turn; an indoor velodrome — standing; a calligraphy classroom with low wooden desks — sitting astride a chair turned backwards",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_ice",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "down",
+   "item": "gt_velvet_suit",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d80",
+   "situ": "tie_loose",
+   "time": "day_indoor",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "confetti",
+   "placeParts": {
+    "core": "an ice palace hall",
+    "layout": "on a frosted balcony",
+    "details": [
+     "glassy steps",
+     "glowing lanterns"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 고개 젖히고 늘어짐",
+    "en": "for once she lets go completely: her head tipped back and her shoulders loose with a lazy grin",
+    "expr": "relieved"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "close_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "salwar_daily",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "vivid",
+   "shade": "tangerine",
+   "time": "fluorescent",
+   "ostyle": {
+    "material": "embroidery",
+    "layer": "shawl",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "light": "top",
+   "depth": "deep",
+   "spot": "left_third",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼼짝 않고 렌즈를",
+    "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_calligraphy",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "top",
+   "right": "backrest_both",
+   "left": "backrest_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_underboob_crop",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "day_indoor",
+   "ostyle": {
+    "acc": "choker"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "lipstick_fresh",
+   "placeParts": {
+    "core": "a calligraphy classroom",
+    "layout": "along the back wall",
+    "details": [
+     "low stools",
+     "a wide window sill",
+     "porcelain water droppers"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}

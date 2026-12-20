@@ -1,0 +1,232 @@
+{
+ "atelier": "samguk",
+ "card": "부첨",
+ "faction": "shu",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "부첨_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "fantasy",
+  "place": "fx_studio",
+  "ofam": "game_cosplay",
+  "item": "gc_bunny__bunny",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "floor",
+  "right": "cheek",
+  "left": "edge_brace",
+  "use": "",
+  "legs": "knees_together",
+  "gaze": "screen_right",
+  "turn": "right",
+  "time": "day_indoor",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "deep",
+  "cosplay": {
+   "game": "overlord",
+   "character": "Cocytus",
+   "cut": "bunny",
+   "round": 1,
+   "source": "anime",
+   "outfit": {
+    "key": "gc_bunny__bunny",
+    "design": "roleplay.bunny",
+    "ko": "바니 코스튬",
+    "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+    "features": [
+     "act_ears",
+     "act_stage",
+     "act_tail",
+     "allure"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "roleplay",
+     "item": "bunny"
+    }
+   }
+  },
+  "expr": "serious",
+  "preset": "edge_cheek_high",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "tenacious"
+  },
+  "reaction": {
+   "id": "tenacious.stranger.2",
+   "sit": "stranger",
+   "lead": "second",
+   "gap": false,
+   "ko": "턱 꽉 · 어깨 버팀",
+   "en": "her jaw is set and her shoulders braced, holding her place in the crowd",
+   "expr": "serious"
+  },
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "an editorial photo studio",
+   "layout": "between two light stands",
+   "details": [
+    "a few low steps"
+   ]
+  }
+ },
+ "file": "부첨_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Fu Qian of the Three Kingdoms, off duty in an anime cosplay. Keep her face, eye and hair colours, skin tone and body proportions; expression and hair motion may change. In this cut she wears another character's costume: she is herself in that character's cosplay, not that character — her own face, hair colour and body stay exactly as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her wearing the anime cosplay chosen in SCENE — a daring adult cosplay of the anime or manga character named there, as worn to a cosplay event, an arcade night or a photo shoot. In this cut the outfit itself shows that anime or manga character: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: an editorial photo studio, between two light stands — a few low steps\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Cocytus from Overlord, reinterpreted as a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette\nCOSPLAY SIGNATURE: whatever the cut, keep Cocytus's most recognisable signature item or detail clearly visible — the prop, accessory, emblem or colour block fans know the character by — so the cosplay reads as that character at first glance; a signature weapon appears only as a small charm or emblem, never held.\nPOSTURE: perched on a ledge or edge.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: the fingertips of one hand rest lightly on her cheek.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: her jaw is set and her shoulders braced, holding her place in the crowd. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face, hair colour and body — not its garment, armor, regalia, ornaments, mecha plates or background, and none of her Three Kingdoms colours or emblems. The costume must read at first glance as that anime or manga character's look, rebuilt as a glamorous adult outfit in the cut SCENE names; she is a real woman in a cosplay, not the character — never the character's face, body or creature shape, no logo or readable text, and no weapon or prop weapon in her hands.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-20",
+ "record": "records/부첨/fantasy-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "부첨",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "부첨": {
+    "era": "fantasy",
+    "place": "fx_studio",
+    "ofam": "game_cosplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "edge_cheek_high",
+    "use": "",
+    "posture": "sit_edge",
+    "support": "hip_edge",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "floor",
+    "right": "cheek",
+    "left": "edge_brace",
+    "legs": "knees_together",
+    "gaze": "screen_right",
+    "item": "gc_bunny__bunny",
+    "cosplay": {
+     "game": "overlord",
+     "character": "Cocytus",
+     "cut": "bunny",
+     "round": 1,
+     "source": "anime",
+     "outfit": {
+      "key": "gc_bunny__bunny",
+      "design": "roleplay.bunny",
+      "ko": "바니 코스튬",
+      "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+      "features": [
+       "act_ears",
+       "act_stage",
+       "act_tail",
+       "allure"
+      ],
+      "kind": "linked",
+      "ref": {
+       "family": "roleplay",
+       "item": "bunny"
+      }
+     }
+    },
+    "expr": "serious",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "time": "day_indoor",
+    "staging": "free",
+    "turn": "right",
+    "light": "side",
+    "depth": "deep",
+    "spot": "left_third",
+    "placeParts": {
+     "core": "an editorial photo studio",
+     "layout": "between two light stands",
+     "details": [
+      "a few low steps"
+     ]
+    },
+    "temper": {
+     "base": "earnest",
+     "second": "tenacious"
+    },
+    "reaction": {
+     "id": "tenacious.stranger.2",
+     "sit": "stranger",
+     "lead": "second",
+     "gap": false,
+     "ko": "턱 꽉 · 어깨 버팀",
+     "en": "her jaw is set and her shoulders braced, holding her place in the crowd",
+     "expr": "serious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "05e858ebe562a09920cc47446cd17267fcedc80c886d8ede64b2109228001883",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "e08567a2814cee700272850e031c5a894e63f617cb05606cdd6d65307baa9aee",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "submitted_prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Fu Qian of the Three Kingdoms, off duty in an anime cosplay. Keep her face, eye and hair colours, skin tone and body proportions; expression and hair motion may change. In this cut she wears another character's costume: she is herself in that character's cosplay, not that character — her own face, hair colour and body stay exactly as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her wearing the anime cosplay chosen in SCENE — a daring adult cosplay of the anime or manga character named there, as worn to a cosplay event, an arcade night or a photo shoot. In this cut the outfit itself shows that anime or manga character: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: an editorial photo studio, between two light stands — a few low steps\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Cocytus from Overlord, reinterpreted as a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette\nCOSPLAY SIGNATURE: whatever the cut, keep Cocytus's most recognisable signature item or detail clearly visible — the prop, accessory, emblem or colour block fans know the character by — so the cosplay reads as that character at first glance; a signature weapon appears only as a small charm or emblem, never held.\nPOSTURE: perched on a ledge or edge.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: the fingertips of one hand rest lightly on her cheek.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: her jaw is set and her shoulders braced, holding her place in the crowd. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face, hair colour and body — not its garment, armor, regalia, ornaments, mecha plates or background, and none of her Three Kingdoms colours or emblems. The costume must read at first glance as that anime or manga character's look, rebuilt as a glamorous adult outfit in the cut SCENE names; she is a real woman in a cosplay, not the character — never the character's face, body or creature shape, no logo or readable text, and no weapon or prop weapon in her hands.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "prompt_sha256": "8c1c3c8f845f72bd7df33d3c69bbc076c5fb3fcaa9b7b73a184f391ca5992228",
+  "retries": [],
+  "cosplay": {
+   "game": "overlord",
+   "character": "Cocytus",
+   "cut": "bunny",
+   "round": 1,
+   "source": "anime",
+   "outfit": {
+    "key": "gc_bunny__bunny",
+    "design": "roleplay.bunny",
+    "ko": "바니 코스튬",
+    "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+    "features": [
+     "act_ears",
+     "act_stage",
+     "act_tail",
+     "allure"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "roleplay",
+     "item": "bunny"
+    }
+   }
+  }
+ },
+ "qa": {
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": []
+ }
+}

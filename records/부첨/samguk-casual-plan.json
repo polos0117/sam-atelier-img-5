@@ -1,0 +1,509 @@
+{
+ "card": "부첨",
+ "world": "samguk",
+ "seed": 728276988,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:record_of_ragnarok/faithful · situ:wet · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2545
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 402
+    }
+   ],
+   "cuts": 10114
+  },
+  "cosplay": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941,
+     "cosplay": 0,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823,
+     "cosplay": 179,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2590,
+     "cosplay": 321,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403,
+     "cosplay": 267,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 402,
+     "cosplay": 45,
+     "reserved": 0
+    }
+   ],
+   "cuts": 10159,
+   "cosplay": 812,
+   "reserved": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "suite_balcony",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_leopard_satin_set",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "tr_loyal_wait",
+   "time": "neon",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "곧게 멈춰 고개 숙여 살핌",
+    "en": "she has stopped with her back straight and her head bent attentively toward it, her shoulders square",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_rain_bridge",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "apres_ski_set",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d80",
+   "event": "nw_bridge_umbrella",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "fit": "cropped",
+    "acc": "hair_scarf"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "tilt",
+   "camera": "high",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "gc_faithful",
+   "cosplay": {
+    "game": "record_of_ragnarok",
+    "character": "Aphrodite",
+    "cut": "faithful",
+    "round": 1,
+    "source": "anime"
+   },
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "night",
+   "hair": "tucked",
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "a silver ladder"
+    ]
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "목록 들고 한 줄씩",
+    "en": "she checks a written list held in her left hand, her shoulders squared and her head bent to it line by line",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "swan_boat",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vside_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "v_side",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "cs_moon_priestess_sculpt",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "dusk",
+   "ofreeRecent": "an old brush-and-ink shop in a heritage quarter — spinning on the spot mid-turn; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — standing with her back gently arched and her weight shifted onto one hip; a university festival lane of booths under bunting and paper lanterns — caught at the top of a joyful jump; a quiet rooftop breakfast alcove — She enjoys warm bread while using its torn edge to frame a distant crane-shaped cloud; a chandelier ballroom at a masquerade — standing; an underwater palace hall behind great glass arches — standing; a training gym with a heavy bag — throwing a jab at the heavy bag; a private yoga studio with hanging fabric loops — During her lesson preparation a suspended loop unwinds and gently settles around her forearms; a hotel suite balcony high above the city at night — caught at the top of a joyful jump; a high arched stone bridge over a canal of an old water town in fine rain — standing at a waist-high railing or sill; a stage under a painted night sky of crystal stars — standing on one leg; an old stone chapel lit by candles — perched on an edge or step; inside a vintage tram rolling through the city — standing; an old Chengdu teahouse with bamboo chairs — standing at a waist-high railing or sill",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shoe_change_full",
+   "use": "",
+   "posture": "shoe_change",
+   "support": "hip_edge",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "shoe_on",
+   "left": "natural",
+   "legs": "",
+   "gaze": "window",
+   "item": "pt_sideboob_halter",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "morning",
+   "hair": "one_side",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "snow",
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an old stone chapel",
+    "layout": "at the altar steps",
+    "details": [
+     "a stained-glass window",
+     "an arched doorway"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "tenacious.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "가방끈 하얗게 쥠 · 턱 꽉",
+    "en": "she keeps a white-knuckled grip on her bag strap with her left hand, her jaw set, not giving the crowd an inch",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "tram_inside",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_stand",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "strap_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "sw_overall_shorts",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "wet",
+   "time": "day_indoor",
+   "ostyle": {
+    "material": "ribbed",
+    "wear": "half_tuck",
+    "fit": "cropped"
+   },
+   "staging": "free",
+   "turn": "front",
+   "light": "dappled",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ww_cellar_vest",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "seasonal",
+   "time": "fluorescent",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "an old brush-and-ink shop in a heritage quarter — spinning on the spot mid-turn; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — standing with her back gently arched and her weight shifted onto one hip; a university festival lane of booths under bunting and paper lanterns — caught at the top of a joyful jump; a quiet rooftop breakfast alcove — She enjoys warm bread while using its torn edge to frame a distant crane-shaped cloud; a chandelier ballroom at a masquerade — standing; an underwater palace hall behind great glass arches — standing; a training gym with a heavy bag — throwing a jab at the heavy bag; a private yoga studio with hanging fabric loops — During her lesson preparation a suspended loop unwinds and gently settles around her forearms; a hotel suite balcony high above the city at night — caught at the top of a joyful jump; a high arched stone bridge over a canal of an old water town in fine rain — standing at a waist-high railing or sill; a stage under a painted night sky of crystal stars — standing on one leg; an old stone chapel lit by candles — perched on an edge or step; inside a vintage tram rolling through the city — standing; an old Chengdu teahouse with bamboo chairs — standing at a waist-high railing or sill",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_teahouse",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hanbok_daily",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_pink",
+   "event": "wear_robe_tuho",
+   "time": "noon",
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "hair_ribbon",
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "light": "top",
+   "depth": "layered",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an old Chengdu teahouse",
+    "layout": "by the open lattice window",
+    "details": [
+     "bamboo chairs",
+     "a long-spouted copper kettle",
+     "low square tables"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}
