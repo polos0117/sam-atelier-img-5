@@ -1,0 +1,525 @@
+{
+ "card": "답돈",
+ "world": "samguk",
+ "seed": 769529495,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:legend_of_zelda_cast/sheer_robe · situ:undone · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2569
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 456
+    }
+   ],
+   "cuts": 10192
+  },
+  "cosplay": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941,
+     "cosplay": 0,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823,
+     "cosplay": 179,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2590,
+     "cosplay": 321,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403,
+     "cosplay": 267,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 456,
+     "cosplay": 51,
+     "reserved": 0
+    }
+   ],
+   "cuts": 10213,
+   "cosplay": 818,
+   "reserved": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "glamping_deck",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hammock_lie_full",
+   "use": "",
+   "posture": "hammock_lie",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "natural",
+   "legs": "",
+   "gaze": "up",
+   "item": "sw_one_sleeve_surf",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "golden",
+   "ostyle": {
+    "material": "glossy_swim"
+   },
+   "staging": "free",
+   "turn": "front",
+   "weather": "autumn",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "leaf_hair",
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bamboo_tops",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "dt_leopard_bodycon",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "time": "dusk",
+   "ostyle": {
+    "acc": "belt",
+    "placement": "accent_repeat"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "low_small",
+   "moment": "qi_mist",
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sheer_robe__lg_kimono_robe",
+   "cosplay": {
+    "game": "legend_of_zelda_cast",
+    "character": "Midna",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_sheer_robe__lg_kimono_robe",
+     "design": "cosplay.sheer_robe.lg_kimono_robe",
+     "ko": "와이드 소매 숏 로브 + 홀터 세트",
+     "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_kimono_robe"
+     }
+    }
+   },
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "tr_blizzard_easy",
+   "time": "night",
+   "weather": "night_snow",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "crystal stars",
+     "the footlit rim"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "skylight_attic",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtain_open_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "curtain_open",
+   "left": "curtain_open",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_knit_suit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "dawn",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a quiet stepped tidal swimming cove at blue hour — After a long swim she pauses on the highest dry step and unfastens the removable mesh shoulder yoke of her swimsuit to cool down; the cockpit of a small propeller plane resting on the airfield before take-off — seated on a chair; the top of a restored ancient city wall — standing at a waist-high railing or sill; a misty enchanted garden of moss — running mid-stride; a modern late-night ferry terminal — The adult friend whose suitcase she has guarded through the final boarding call suddenly appears on the far side of the glass; inside a general's command tent — sitting on the ground; a futuristic spa of white curves and soft light — standing on one leg; an alchemist's potion workshop — standing; a glamping deck beside a lake — lying back in a woven hammock slung between two posts; high above a dense bamboo forest — caught at the top of a joyful jump; a stage under a painted night sky of crystal stars — spinning on the spot mid-turn; an old Chengdu teahouse with bamboo chairs — rinses the brush from a calligraphy brush and an ink stone in a small bowl of water; an underwater palace hall behind great glass arches — standing at a waist-high railing or sill",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_teahouse",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "ink_rinse",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "of_knit_suit",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "undone",
+   "time": "day_indoor",
+   "hair": "twin_tails",
+   "turn": "right",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "light": "low_warm",
+   "depth": "layered",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an old Chengdu teahouse",
+    "layout": "at a corner table",
+    "details": [
+     "covered bowls of tea",
+     "whitewashed walls",
+     "a hot-water flask"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "bold.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+    "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "plane_cockpit",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "top",
+   "right": "wheel_both",
+   "left": "wheel_both",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "sw_overall_shorts",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "fluorescent",
+   "ostyle": {
+    "fit": "cropped"
+   },
+   "staging": "free",
+   "turn": "front",
+   "light": "top",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "skylight_attic",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_leopard_fur_parka",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "seasonal",
+   "time": "neon",
+   "ofreeRecent": "a quiet stepped tidal swimming cove at blue hour — After a long swim she pauses on the highest dry step and unfastens the removable mesh shoulder yoke of her swimsuit to cool down; the cockpit of a small propeller plane resting on the airfield before take-off — seated on a chair; the top of a restored ancient city wall — standing at a waist-high railing or sill; a misty enchanted garden of moss — running mid-stride; a modern late-night ferry terminal — The adult friend whose suitcase she has guarded through the final boarding call suddenly appears on the far side of the glass; inside a general's command tent — sitting on the ground; a futuristic spa of white curves and soft light — standing on one leg; an alchemist's potion workshop — standing; a glamping deck beside a lake — lying back in a woven hammock slung between two posts; high above a dense bamboo forest — caught at the top of a joyful jump; a stage under a painted night sky of crystal stars — spinning on the spot mid-turn; an old Chengdu teahouse with bamboo chairs — rinses the brush from a calligraphy brush and an ink stone in a small bowl of water; an underwater palace hall behind great glass arches — standing at a waist-high railing or sill",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_underwater",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw2_sheer_ghost_leotard",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "key_snap",
+   "time": "noon",
+   "ostyle": {
+    "placement": "piping"
+   },
+   "light": "dappled",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an underwater palace hall behind great glass arches",
+    "layout": "beside a great glass pane",
+    "details": [
+     "a sweeping coral-stone staircase",
+     "a low coral ledge"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "mischievous.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 으쓱 · 시치미",
+    "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+    "expr": "half_smile"
+   }
+  }
+ ]
+}

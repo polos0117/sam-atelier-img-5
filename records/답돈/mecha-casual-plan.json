@@ -1,0 +1,527 @@
+{
+ "card": "답돈",
+ "world": "mecha",
+ "seed": 769529497,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:honkai_star_rail/latex · situ:sleeves_up · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "usage": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2569
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 456
+    }
+   ],
+   "cuts": 10192
+  },
+  "cosplay": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941,
+     "cosplay": 0,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823,
+     "cosplay": 179,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2590,
+     "cosplay": 321,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403,
+     "cosplay": 267,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 456,
+     "cosplay": 51,
+     "reserved": 0
+    }
+   ],
+   "cuts": 10213,
+   "cosplay": 818,
+   "reserved": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_redcliff",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "dress_top_on",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "top",
+   "right": "top_on",
+   "left": "top_on",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_dive_mock",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "dusk",
+   "hair": "down",
+   "ostyle": {
+    "material": "glossy_swim",
+    "layer": "boyfriend_shirt",
+    "acc": "earrings"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "lipstick_fresh",
+   "placeParts": {
+    "core": "a riverside park at the Red Cliffs on the Yangtze",
+    "details": [
+     "a carved stone edge along the bank",
+     "moored sightseeing boats"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "mischievous.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "비밀 나누듯 비뚜름한 웃음",
+    "en": "she flashes the lens a sly sideways smirk with one eyebrow cocked, as if sharing a secret",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_orbit_berth",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_hair_tuck",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_cellar_vest",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "wear_apron_handprints",
+   "hair": "hairband",
+   "turn": "",
+   "ostyle": {
+    "material": "leather",
+    "acc": "hair_clip",
+    "pattern": "plain",
+    "placement": "tonal_layers"
+   },
+   "light": "side",
+   "depth": "flat",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "mischievous.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 으쓱 · 시치미",
+    "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+    "expr": "half_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_latex__side_cutout",
+   "cosplay": {
+    "game": "honkai_star_rail",
+    "character": "Seele",
+    "cut": "latex",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_latex__side_cutout",
+     "design": "cosplay.latex.side_cutout",
+     "ko": "옆선 컷아웃 라텍스 캣수트",
+     "en": "a glossy latex catsuit with waist cut-outs and a sweetheart neckline",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "r_general_wrestle",
+   "time": "dawn",
+   "hair": "half_up",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "cycling_kit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cycle_sprint_env",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "denier": "d60",
+   "event": "sp_cycle_chain",
+   "time": "fluorescent",
+   "turn": "",
+   "ostyle": {
+    "fit": "cropped",
+    "acc": "cap_backward"
+   },
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_full",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "skirt_spread",
+   "left": "skirt_spread",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw2_pumpkin_jumpsuit",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d80",
+   "situ": "sleeves_up",
+   "time": "day_indoor",
+   "hair": "tucked",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "front",
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "moment": "confetti",
+   "placeParts": {
+    "core": "a circus tent ring",
+    "layout": "at the center pole",
+    "details": [
+     "a padded curb"
+    ]
+   },
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_ice",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_full",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "sc_cyber_y2k",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "lamplight",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "layer": "cropped_jacket",
+    "acc": "beret"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an ice palace hall",
+    "layout": "on a grand frozen staircase",
+    "details": [
+     "a clear balustrade",
+     "glassy steps"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "nation",
+   "place": "nation_orbit_elevator_top",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_glass_wave",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ev_leopard_fur_coat",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "golden",
+   "ofreeRecent": "a quiet stepped tidal swimming cove at blue hour — After a long swim she pauses on the highest dry step and unfastens the removable mesh shoulder yoke of her swimsuit to cool down; the cockpit of a small propeller plane resting on the airfield before take-off — seated on a chair; the top of a restored ancient city wall — standing at a waist-high railing or sill; a misty enchanted garden of moss — running mid-stride; a modern late-night ferry terminal — The adult friend whose suitcase she has guarded through the final boarding call suddenly appears on the far side of the glass; inside a general's command tent — sitting on the ground; a futuristic spa of white curves and soft light — standing on one leg; an alchemist's potion workshop — standing; the riverside park at the Red Cliffs on the Yangtze — perched on a ledge or edge; a narrow crew sleeping berth of an orbital station of her world — floating weightless in mid-air with nothing beneath her; a university festival lane of booths under bunting and paper lanterns — standing close to a high shelf or line; an indoor velodrome — racing a track bike low over the handlebar drops around the banked track; a circus tent ring under a striped canopy — dropping into a curtain-call curtsy; an ice palace hall of carved crystal pillars — walking down the stairs one step at a time",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "glider_launch",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "flute_play",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "of_knit_suit",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "prank",
+   "time": "neon",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a quiet stepped tidal swimming cove at blue hour — After a long swim she pauses on the highest dry step and unfastens the removable mesh shoulder yoke of her swimsuit to cool down; the cockpit of a small propeller plane resting on the airfield before take-off — seated on a chair; the top of a restored ancient city wall — standing at a waist-high railing or sill; a misty enchanted garden of moss — running mid-stride; a modern late-night ferry terminal — The adult friend whose suitcase she has guarded through the final boarding call suddenly appears on the far side of the glass; inside a general's command tent — sitting on the ground; a futuristic spa of white curves and soft light — standing on one leg; an alchemist's potion workshop — standing; the riverside park at the Red Cliffs on the Yangtze — perched on a ledge or edge; a narrow crew sleeping berth of an orbital station of her world — floating weightless in mid-air with nothing beneath her; a university festival lane of booths under bunting and paper lanterns — standing close to a high shelf or line; an indoor velodrome — racing a track bike low over the handlebar drops around the banked track; a circus tent ring under a striped canopy — dropping into a curtain-call curtsy; an ice palace hall of carved crystal pillars — walking down the stairs one step at a time",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   }
+  }
+ ]
+}

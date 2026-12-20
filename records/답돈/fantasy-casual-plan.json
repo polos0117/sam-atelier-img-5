@@ -1,0 +1,526 @@
+{
+ "card": "답돈",
+ "world": "fantasy",
+ "seed": 769529496,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:one_piece/lingerie · situ:wind · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2569
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 456
+    }
+   ],
+   "cuts": 10192
+  },
+  "cosplay": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941,
+     "cosplay": 0,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823,
+     "cosplay": 179,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2590,
+     "cosplay": 321,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403,
+     "cosplay": 267,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 456,
+     "cosplay": 51,
+     "reserved": 0
+    }
+   ],
+   "cuts": 10213,
+   "cosplay": 818,
+   "reserved": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_tea_terrace",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_dive_zip_high",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "tr_wrestle_throw",
+   "time": "morning",
+   "weather": "fog",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "sheer_robe",
+    "acc": "sun_visor"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "terraced tea fields on a Sichuan hillside",
+    "details": [
+     "narrow stone steps",
+     "a bamboo rest hut"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_potion_lab",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "cocktail_mini",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "neutral",
+   "shade": "ivory",
+   "event": "note_slide",
+   "time": "lamplight",
+   "turn": "",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "bold.any.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 높이",
+    "en": "she throws her shoulders back and lifts her chin high, her chest out and her whole upper body open",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "violin_play",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_lingerie__velvet_set",
+   "cosplay": {
+    "game": "one_piece",
+    "character": "Monet",
+    "cut": "lingerie",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_lingerie__velvet_set",
+     "design": "lingerie.velvet_set",
+     "ko": "벨벳 세트",
+     "en": "a deep-coloured velvet bralette and high-waisted bottoms",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "velvet_set"
+     }
+    }
+   },
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "day_indoor",
+   "hair": "down",
+   "turn": "front",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an editorial photo studio",
+    "details": [
+     "dramatic lights",
+     "a few low steps"
+    ]
+   },
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "bowling_lane",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_pencil_suit",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "craft_fail",
+   "time": "fluorescent",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a quiet stepped tidal swimming cove at blue hour — After a long swim she pauses on the highest dry step and unfastens the removable mesh shoulder yoke of her swimsuit to cool down; the cockpit of a small propeller plane resting on the airfield before take-off — seated on a chair; the top of a restored ancient city wall — standing at a waist-high railing or sill; a misty enchanted garden of moss — running mid-stride; a modern late-night ferry terminal — The adult friend whose suitcase she has guarded through the final boarding call suddenly appears on the far side of the glass; inside a general's command tent — sitting on the ground; a futuristic spa of white curves and soft light — standing on one leg; an alchemist's potion workshop — standing; terraced tea fields on a misty Sichuan hillside — walking down the stairs one step at a time; an alchemist's potion workshop — standing two rungs up a short step ladder set against the high shelves; an editorial photo studio with a seamless backdrop and dramatic lights — plays a violin and its bow; a chandelier ballroom at a masquerade — sitting astride a chair turned backwards; the cushioned passenger seat of a parked pedicab on a sunny old-town street — rests an umbrella open on her shoulder; the boarding stairs of a small plane on a sunny airfield — hopping over a rain puddle mid-stride",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_changban",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lip",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "lip_touch",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_white_fox_shrug",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "noon",
+   "ofreeRecent": "a quiet stepped tidal swimming cove at blue hour — After a long swim she pauses on the highest dry step and unfastens the removable mesh shoulder yoke of her swimsuit to cool down; the cockpit of a small propeller plane resting on the airfield before take-off — seated on a chair; the top of a restored ancient city wall — standing at a waist-high railing or sill; a misty enchanted garden of moss — running mid-stride; a modern late-night ferry terminal — The adult friend whose suitcase she has guarded through the final boarding call suddenly appears on the far side of the glass; inside a general's command tent — sitting on the ground; a futuristic spa of white curves and soft light — standing on one leg; an alchemist's potion workshop — standing; terraced tea fields on a misty Sichuan hillside — walking down the stairs one step at a time; an alchemist's potion workshop — standing two rungs up a short step ladder set against the high shelves; an editorial photo studio with a seamless backdrop and dramatic lights — plays a violin and its bow; a chandelier ballroom at a masquerade — sitting astride a chair turned backwards; the cushioned passenger seat of a parked pedicab on a sunny old-town street — rests an umbrella open on her shoulder; the boarding stairs of a small plane on a sunny airfield — hopping over a rain puddle mid-stride",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "top",
+   "right": "backrest_both",
+   "left": "backrest_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_underboob_crop",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "lamplight",
+   "ostyle": {
+    "acc": "choker"
+   },
+   "staging": "free",
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "lipstick_fresh",
+   "placeParts": {
+    "core": "a masquerade ballroom",
+    "details": [
+     "gilded chairs",
+     "candelabra"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "pedicab",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_cross_prop",
+   "use": "umbrella_shoulder",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "horizon",
+   "item": "wk_leopard_fur_parka",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "wind",
+   "time": "dawn",
+   "hair": "hat",
+   "staging": "free",
+   "turn": "front",
+   "weather": "spring",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "petals_hair",
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "plane_stairs",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "sw_harness_shirt",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "golden",
+   "hair": "one_side",
+   "ostyle": {
+    "material": "vinyl",
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "autumn",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "bold.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+    "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+    "expr": "confident"
+   }
+  }
+ ]
+}
