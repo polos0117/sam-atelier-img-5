@@ -1,0 +1,190 @@
+{
+  "atelier": "samguk",
+  "card": "주연",
+  "faction": "wu",
+  "slot": "casual6",
+  "treeV": 2,
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "주연_mecha_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "wear": "cuffed",
+      "fit": "relaxed_wide"
+    },
+    "era": "heritage",
+    "place": "heritage_archery",
+    "ofam": "outdoor",
+    "item": "od_flannel_vest",
+    "posture": "ladder_climb",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "high",
+    "right": "reach_high",
+    "left": "ladder_hold",
+    "use": "",
+    "legs": "",
+    "gaze": "screen_right",
+    "turn": "right",
+    "weather": "summer",
+    "time": "golden",
+    "light": "side",
+    "spot": "left_third",
+    "depth": "flat",
+    "situ": "sleeves_up",
+    "wcol": true,
+    "expr": "calm",
+    "preset": "ladder_reach_full",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "calm",
+      "second": "tenacious"
+    },
+    "reaction": {
+      "id": "calm.stranger.1",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "등 곧게 · 흔들림 없음",
+      "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+      "expr": "calm"
+    },
+    "vary": 3,
+    "staging": "free",
+    "placeParts": {
+      "core": "a traditional archery ground beside a temple wall",
+      "layout": "by the bow rack",
+      "details": [
+        "a low stool",
+        "packed earth",
+        "a signal drum"
+      ]
+    }
+  },
+  "file": "주연_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhu Ran of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — grim endurance, battle-worn armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (garnet red, river teal, black lacquer, silver trim and a touch of saffron yellow). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a heavy shield) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: a present-day place where the Three Kingdoms is remembered — a museum of Han relics, a restored plank road, the Red Cliffs park, an old city wall, a Chengdu teahouse, the Wuhou Shrine, a Guan Yu temple, Baidicheng, the Changban Bridge, a film set, an opera dressing room, a calligraphy class or a festival street.\n\nSCENE (chosen):\nPlace: a traditional archery ground beside a temple wall, by the bow rack — a low stool, packed earth and a signal drum\nWeather / season: high summer — strong sunlight and deep shadows.\nTime of day: golden hour — warm low sun, long shadows; the warm low sun rim-lighting her hair.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a soft flannel shirt under a quilted down vest with straight jeans; styled with the hems neatly cuffed and a relaxed, slouchy wide-leg cut; right now — mid-task she has pushed her sleeves up above the elbows and opened one more button at the collar, baring her forearms and collarbones\nWorld colours: this everyday outfit takes the colour combination of her outfit in the attached image — garnet red, river teal, black lacquer, silver trim and a touch of saffron yellow: its first, base colour as the outfit's main colour, the other colours on the secondary pieces and any metal or accent only as small accents. It stays an everyday outfit in those colours, not the costume.\nPOSTURE: standing two rungs up a short step ladder set against the high shelves, one foot on a higher rung, her weight leaning in toward them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one arm reaches up, the hand on the shelf or line above her head; her other hand grips the ladder rail at shoulder height.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she keeps her back straight and her shoulders level, her head unhurried while everything moves around her. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nWORLD CUT: SCENE's World colours line is the one exception to the rules above that keep the attached image's palette out of the clothes — follow it exactly, on the everyday outfit SCENE names; the attached image's garment, armor, regalia, ornaments and mecha plates still stay behind, and the outfit is never restyled into armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: long-legged and curvy — a compact torso over very long legs, a full bust and rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-20",
+  "record": "records/주연/mecha-casual6.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "주연",
+    "out": "casual",
+    "world": "mecha",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 6,
+    "scenes": {
+      "주연": {
+        "era": "heritage",
+        "place": "heritage_archery",
+        "ofam": "outdoor",
+        "treeV": 2,
+        "prop": "",
+        "preset": "ladder_reach_full",
+        "use": "",
+        "posture": "ladder_climb",
+        "support": "none",
+        "frame": "full_body",
+        "body": "front_3q",
+        "head": "turn_side",
+        "camera": "high",
+        "right": "reach_high",
+        "left": "ladder_hold",
+        "legs": "",
+        "gaze": "screen_right",
+        "item": "od_flannel_vest",
+        "expr": "calm",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "vary": 3,
+        "situ": "sleeves_up",
+        "time": "golden",
+        "ostyle": {
+          "wear": "cuffed",
+          "fit": "relaxed_wide"
+        },
+        "staging": "free",
+        "turn": "right",
+        "weather": "summer",
+        "light": "side",
+        "depth": "flat",
+        "spot": "left_third",
+        "placeParts": {
+          "core": "a traditional archery ground beside a temple wall",
+          "layout": "by the bow rack",
+          "details": [
+            "a low stool",
+            "packed earth",
+            "a signal drum"
+          ]
+        },
+        "wcol": true,
+        "temper": {
+          "base": "calm",
+          "second": "tenacious"
+        },
+        "reaction": {
+          "id": "calm.stranger.1",
+          "sit": "stranger",
+          "lead": "base",
+          "gap": false,
+          "ko": "등 곧게 · 흔들림 없음",
+          "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+          "expr": "calm"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "ab1654d123b3bd589934c0b9b9c3e5a926e4718e334261f9c746d32b3079b96b",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "e12235df197bf72afeae3366998422656fd72243960a2af656d5b77dbbc155bc",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "prompt_form": "gpt-structured",
+    "prompt_sha256": "cfef230e6ef587fba984ce25bf38574e19a60e9e7be29be5857506c545fca646",
+    "retries": []
+  },
+  "execution": "sam-zhuran-f43e3b9",
+  "imported": "2026-12-20",
+  "acceptance": "user_approval_for_complete_character_and_main",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "e12235df197bf72afeae3366998422656fd72243960a2af656d5b77dbbc155bc",
+    "passed": true,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "Ladder ascent and raised arm are readable at the archery ground; both hands attach naturally.",
+      "Adult face, hair colour and body build remain recognisable from the selected reference."
+    ]
+  }
+}

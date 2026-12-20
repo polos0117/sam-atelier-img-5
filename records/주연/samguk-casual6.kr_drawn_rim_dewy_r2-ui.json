@@ -1,0 +1,188 @@
+{
+  "atelier": "samguk",
+  "card": "주연",
+  "faction": "wu",
+  "slot": "casual6",
+  "treeV": 2,
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "주연_samguk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "wear": "sleeves_up"
+    },
+    "era": "heritage",
+    "place": "heritage_wall",
+    "ofam": "outdoor",
+    "item": "od_bib_overall",
+    "posture": "lean_rail",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "low",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "turn": "",
+    "time": "forenoon",
+    "event": "wear_overall_strap",
+    "hair": "one_side",
+    "light": "dappled",
+    "spot": "right_third",
+    "depth": "flat",
+    "denier": "d60",
+    "wcol": true,
+    "expr": "focused",
+    "preset": "rail_sky_low",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "calm",
+      "second": "tenacious"
+    },
+    "reaction": {
+      "id": "calm.gap.2",
+      "sit": "ev.mishap",
+      "lead": "base",
+      "gap": true,
+      "ko": "기분 반전 — 눈 휘둥그레 · 어깨 튐",
+      "en": "for once her composure cracks: her eyes fly wide and her shoulders jerk up",
+      "expr": "surprised"
+    },
+    "poseBy": "event",
+    "vary": 3,
+    "placeParts": {
+      "core": "the top of a restored ancient city wall",
+      "layout": "at the parapet",
+      "details": [
+        "a waist-high rail",
+        "plain red flags without writing"
+      ]
+    }
+  },
+  "file": "주연_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhu Ran of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — grim endurance, battle-worn armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (garnet red, river teal, black lacquer, silver trim and a touch of saffron yellow). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a heavy shield) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nERA: a present-day place where the Three Kingdoms is remembered — a museum of Han relics, a restored plank road, the Red Cliffs park, an old city wall, a Chengdu teahouse, the Wuhou Shrine, a Guan Yu temple, Baidicheng, the Changban Bridge, a film set, an opera dressing room, a calligraphy class or a festival street.\n\nSCENE (chosen):\nPlace: the top of a restored ancient city wall, at the parapet — a waist-high rail and plain red flags without writing\nEVENT — the picture is about this instant, caught mid-way: one strap of her overalls has slipped off her shoulder — she is hooking it back up with her thumb without looking, her other hand busy.\nTime of day: late morning — clear fresh daylight, soft short shadows; fresh low sunlight, long cool shadows.\nHair: her hair swept over to one side, falling over one shoulder — same colour and length as the attached image.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: rugged canvas bib overalls over a waffle-knit thermal top; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 60-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 40-denier nylon; shorts, skirts, leather, denim and other heavy materials stay opaque; styled with sleeves pushed up to the elbows\nWorld colours: this everyday outfit takes the colour combination of her outfit in the attached image — garnet red, river teal, black lacquer, silver trim and a touch of saffron yellow: its first, base colour as the outfit's main colour, the other colours on the secondary pieces and any metal or accent only as small accents. It stays an everyday outfit in those colours, not the costume.\nACTION: she is caught in the middle of the event, not posing for anyone — her hands, shoulders and gaze do what the event needs; one clear, readable action, with its cause in the frame beside her. She does not look at or play to the camera unless the event makes her.\nREACTION: for once her composure cracks: her eyes fly wide and her shoulders jerk up, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — inside the crop, the chosen outfit is worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders and collarbones, skin clearly showing; the crop stays exactly where CROP sets it and never moves down to show more; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nWORLD CUT: SCENE's World colours line is the one exception to the rules above that keep the attached image's palette out of the clothes — follow it exactly, on the everyday outfit SCENE names; the attached image's garment, armor, regalia, ornaments and mecha plates still stay behind, and the outfit is never restyled into armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: long-legged and curvy — a compact torso over very long legs, a full bust and rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-20",
+  "record": "records/주연/samguk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "주연",
+    "out": "casual",
+    "world": "samguk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 6,
+    "scenes": {
+      "주연": {
+        "era": "heritage",
+        "place": "heritage_wall",
+        "ofam": "outdoor",
+        "treeV": 2,
+        "prop": "",
+        "preset": "rail_sky_low",
+        "use": "",
+        "posture": "lean_rail",
+        "support": "none",
+        "frame": "waist_up",
+        "body": "front",
+        "head": "tilt",
+        "camera": "low",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "od_bib_overall",
+        "expr": "focused",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "vary": 3,
+        "denier": "d60",
+        "event": "wear_overall_strap",
+        "time": "forenoon",
+        "hair": "one_side",
+        "turn": "",
+        "ostyle": {
+          "wear": "sleeves_up"
+        },
+        "light": "dappled",
+        "depth": "flat",
+        "spot": "right_third",
+        "placeParts": {
+          "core": "the top of a restored ancient city wall",
+          "layout": "at the parapet",
+          "details": [
+            "a waist-high rail",
+            "plain red flags without writing"
+          ]
+        },
+        "wcol": true,
+        "poseBy": "event",
+        "temper": {
+          "base": "calm",
+          "second": "tenacious"
+        },
+        "reaction": {
+          "id": "calm.gap.2",
+          "sit": "ev.mishap",
+          "lead": "base",
+          "gap": true,
+          "ko": "기분 반전 — 눈 휘둥그레 · 어깨 튐",
+          "en": "for once her composure cracks: her eyes fly wide and her shoulders jerk up",
+          "expr": "surprised"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "617792b60e9c7a626766d322bb3e0582c2200a43fbf1c8b5c543c6ed6b211a6e",
+    "size": [
+      1254,
+      1254
+    ],
+    "png_sha256": "ef9fd3db0043b80a5032be216934d5fad8e41b51ece285079fbb694153dbdbc5",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "prompt_form": "gpt-structured",
+    "prompt_sha256": "2b808afdfa022100767a5437383a1cef710136afe1ecc009644c5ff3d71bae0b",
+    "retries": []
+  },
+  "execution": "sam-zhuran-f43e3b9",
+  "imported": "2026-12-20",
+  "acceptance": "user_approval_for_complete_character_and_main",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "ef9fd3db0043b80a5032be216934d5fad8e41b51ece285079fbb694153dbdbc5",
+    "passed": true,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "Slipped overall strap is being raised; surprised face and old city wall are readable.",
+      "Adult face, hair colour and body build remain recognisable from the selected reference."
+    ]
+  }
+}

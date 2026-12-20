@@ -1,0 +1,122 @@
+{
+  "atelier": "samguk",
+  "card": "주연",
+  "faction": "wu",
+  "role": "general",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "notes": {},
+  "look": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+  },
+  "design": {
+    "face": {
+      "eye_color": "jade",
+      "impression": "icy",
+      "expr": "determined",
+      "skin_tone": "olive",
+      "age": "mid_20s",
+      "eye_size": "medium",
+      "eye_tilt": "up",
+      "mark": "winged_liner",
+      "brows": "straight_thin",
+      "nose": "petite_straight",
+      "lips": "m_lip",
+      "face_shape": "inverted_triangle",
+      "eyes": "fox"
+    },
+    "silhouette": {
+      "body": "long_legged_curvy",
+      "hair_color": "copper",
+      "hair": "undercut_sweep",
+      "bangs": "parted"
+    },
+    "sil": "nanman_feather",
+    "outfit_detail": [
+      "shoulder_streamers",
+      "tassel_cords"
+    ]
+  },
+  "shot": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+  },
+  "file": "주연_samguk_kr_drawn_rim_dewy_r2_f.webp",
+  "prompt": "A full-body character image, vertical 2:3 (1024×1536): Zhu Ran of the Romance of the Three Kingdoms, reimagined as an adult woman — the general who held Jiangling alone for half a year after Yiling.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: an icy, cold beauty — piercing, emotionless eyes; olive skin; face with high cheekbones narrowing sharply to a small chin; fox eyes — long, slanting upward at the outer corners, fully open with the iris clearly visible, not squinting, outer eye corners lifted; thin straight brows; petite straight nose; an M-shaped upper lip with a sharp cupid's bow over a fuller lower lip; jade-green eyes; sharp winged eyeliner.\nBody and hair: long-legged and curvy — a compact torso over very long legs, a full bust and rounded hips build; long hair swept to one side over a shaved undercut with center-parted bangs framing the face; polished copper-red hair.\nLegend, carried in her design and bearing: grim endurance, battle-worn armor.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: Three Kingdoms war general's armor — lamellar scale armor laced over a silk battle robe, beast-head shoulder guards, a plumed helmet or a war headband, a long war cape, her weapon at hand. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: a tall fan crown of long feathers, layered bead collars over the chest, a short fringed wrap skirt and arm cuffs — a tall-crowned southern-tribal silhouette. It sets the shape and any material it names; keep ornaments and rank.\nCostume details: silk streamers tied at both shoulders; red tassel cords down her back.\nColours: garnet red, river teal, black lacquer, silver trim and a touch of saffron yellow.\nSignature item: a heavy shield. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Eastern Wu along the Yangtze, around 200–280 AD: the river capital Jianye, great war junks with crimson sails, river fortresses, southern rain and lotus marshes, the fire ships of the Red Cliffs.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her weapon held upright at her side, a calm, composed look.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 吳 or 朱, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-20",
+  "variant": 2,
+  "record": "records/주연/samguk.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "주연",
+    "out": "world",
+    "world": "samguk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {
+      "주연|samguk": {}
+    },
+    "looks": {
+      "주연|samguk": {
+        "params": {},
+        "faceDesignOn": true,
+        "silhouetteOn": true,
+        "exposure": "bold"
+      }
+    },
+    "shots": {
+      "주연|samguk": {
+        "scene": "",
+        "time": "",
+        "pose": "",
+        "expr": "",
+        "frame": ""
+      }
+    },
+    "walked": {},
+    "casualN": 1,
+    "scenes": {}
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/generations",
+    "size": [
+      1024,
+      1536
+    ],
+    "variant": "ours2",
+    "prompt_form": "en-prompt",
+    "png_sha256": "c83c0a18ea6134151b74829fd18e0ccc9ad69e3b57e243d744e6b1ea88b00148",
+    "prompt_sha256": "eeae9425d9930bf7491441f29ce634c12b3a111a77a7651115c1f509db163511",
+    "retries": [],
+    "webp": {
+      "quality": 90
+    },
+    "design": "ours"
+  },
+  "execution": "sam-zhuran-f43e3b9",
+  "imported": "2026-12-20",
+  "acceptance": "user_selection_3_2_3_and_publish_approval",
+  "review": {
+    "reviewed": true,
+    "by": "user",
+    "result": "selected"
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "c83c0a18ea6134151b74829fd18e0ccc9ad69e3b57e243d744e6b1ea88b00148",
+    "passed": false,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "Heavy shield retained; full figure visible.",
+      "An unrequested polearm appears alongside the shield; preserved as selected by the user."
+    ],
+    "cause": "Image model added a polearm to the shield design."
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "atelier": "samguk",
+  "card": "주연",
+  "faction": "wu",
+  "slot": "casual3",
+  "treeV": 2,
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "주연_mecha_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "esports_arena",
+    "ofam": "game_cosplay",
+    "item": "gc_backless__satin_bodycon",
+    "posture": "lean_in",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "turn": "",
+    "time": "lamplight",
+    "event": "tr_guard_door",
+    "light": "top",
+    "spot": "right_third",
+    "depth": "flat",
+    "view": "foreground",
+    "cosplay": {
+      "game": "re_zero",
+      "character": "Emilia",
+      "cut": "backless",
+      "round": 1,
+      "source": "anime",
+      "outfit": {
+        "key": "gc_backless__satin_bodycon",
+        "design": "cosplay.backless.satin_bodycon",
+        "ko": "등 파인 새틴 홀터 미니",
+        "en": "a fitted satin halter mini dress open at the back down to the waist",
+        "features": [
+          "allure",
+          "heels",
+          "strap"
+        ],
+        "kind": "dedicated"
+      }
+    },
+    "expr": "determined",
+    "preset": "",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "calm",
+      "second": "tenacious"
+    },
+    "reaction": {
+      "id": "calm.ev.challenge",
+      "sit": "ev.challenge",
+      "lead": "base",
+      "gap": false,
+      "ko": "꼿꼿 · 군더더기 없음",
+      "en": "she holds herself level and steady, her back straight and her shoulders loose, not a wasted movement",
+      "expr": "focused"
+    },
+    "poseBy": "event",
+    "vary": 3
+  },
+  "file": "주연_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhu Ran of the Three Kingdoms, off duty in an anime cosplay. Keep her face, eye and hair colours, skin tone and body proportions; expression and hair motion may change. In this cut she wears another character's costume: she is herself in that character's cosplay, not that character — her own face, hair colour and body stay exactly as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her wearing the anime cosplay chosen in SCENE — a daring adult cosplay of the anime or manga character named there, as worn to a cosplay event, an arcade night or a photo shoot. In this cut the outfit itself shows that anime or manga character: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: an esports arena — a stage of gaming booths under a giant LED screen, neon stage lights sweeping over the packed seats\nEVENT — the picture is about this instant, caught mid-way: the doors have just opened on the big sale and a crowd is surging in — she has planted herself across the doorway with both arms out, holding the whole rush back so the old lady behind her can get through first.\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Emilia from Re:Zero − Starting Life in Another World, reinterpreted as a fitted satin halter mini dress open at the back down to the waist; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette\nCOSPLAY SIGNATURE: whatever the cut, keep Emilia's most recognisable signature item or detail clearly visible — the prop, accessory, emblem or colour block fans know the character by — so the cosplay reads as that character at first glance; a signature weapon appears only as a small charm or emblem, never held.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she holds herself level and steady, her back straight and her shoulders loose, not a wasted movement, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face, hair colour and body — not its garment, armor, regalia, ornaments, mecha plates or background, and none of her Three Kingdoms colours or emblems. The costume must read at first glance as that anime or manga character's look, rebuilt as a glamorous adult outfit in the cut SCENE names; she is a real woman in a cosplay, not the character — never the character's face, body or creature shape, no logo or readable text, and no weapon or prop weapon in her hands.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus; the people around her belong to the same event and react to it — the crowd presses at the doorway — same ground, light and style, sized for their distance, never posing beside her or facing the camera. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: long-legged and curvy — a compact torso over very long legs, a full bust and rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-20",
+  "record": "records/주연/mecha-casual3.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "주연",
+    "out": "casual",
+    "world": "mecha",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 3,
+    "scenes": {
+      "주연": {
+        "era": "now",
+        "place": "esports_arena",
+        "ofam": "game_cosplay",
+        "treeV": 2,
+        "prop": "",
+        "preset": "",
+        "use": "",
+        "posture": "lean_in",
+        "support": "none",
+        "frame": "full_body",
+        "body": "front",
+        "head": "tilt",
+        "camera": "eye",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "gc_backless__satin_bodycon",
+        "cosplay": {
+          "game": "re_zero",
+          "character": "Emilia",
+          "cut": "backless",
+          "round": 1,
+          "source": "anime",
+          "outfit": {
+            "key": "gc_backless__satin_bodycon",
+            "design": "cosplay.backless.satin_bodycon",
+            "ko": "등 파인 새틴 홀터 미니",
+            "en": "a fitted satin halter mini dress open at the back down to the waist",
+            "features": [
+              "allure",
+              "heels",
+              "strap"
+            ],
+            "kind": "dedicated"
+          }
+        },
+        "expr": "determined",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "vary": 3,
+        "event": "tr_guard_door",
+        "time": "lamplight",
+        "turn": "",
+        "light": "top",
+        "depth": "flat",
+        "view": "foreground",
+        "spot": "right_third",
+        "poseBy": "event",
+        "temper": {
+          "base": "calm",
+          "second": "tenacious"
+        },
+        "reaction": {
+          "id": "calm.ev.challenge",
+          "sit": "ev.challenge",
+          "lead": "base",
+          "gap": false,
+          "ko": "꼿꼿 · 군더더기 없음",
+          "en": "she holds herself level and steady, her back straight and her shoulders loose, not a wasted movement",
+          "expr": "focused"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "ab1654d123b3bd589934c0b9b9c3e5a926e4718e334261f9c746d32b3079b96b",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "85dd2c36075dab8819cb09d228a7a26dd635174ae65f34fddade89979139fbc3",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "prompt_form": "gpt-structured",
+    "prompt_sha256": "c3887c9939ac4f676e5089e6c65765de57fa4df0cbf2cc287de5ad784d3bdde9",
+    "retries": [],
+    "cosplay": {
+      "game": "re_zero",
+      "character": "Emilia",
+      "cut": "backless",
+      "round": 1,
+      "source": "anime",
+      "outfit": {
+        "key": "gc_backless__satin_bodycon",
+        "design": "cosplay.backless.satin_bodycon",
+        "ko": "등 파인 새틴 홀터 미니",
+        "en": "a fitted satin halter mini dress open at the back down to the waist",
+        "features": [
+          "allure",
+          "heels",
+          "strap"
+        ],
+        "kind": "dedicated"
+      }
+    }
+  },
+  "execution": "sam-zhuran-f43e3b9",
+  "imported": "2026-12-20",
+  "acceptance": "user_approval_for_complete_character_and_main",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "85dd2c36075dab8819cb09d228a7a26dd635174ae65f34fddade89979139fbc3",
+    "passed": true,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "Doorway crowd-blocking event and Emilia-inspired costume are visible; both arms brace the doorway.",
+      "Adult face, hair colour and body build remain recognisable from the selected reference."
+    ]
+  }
+}

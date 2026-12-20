@@ -1,0 +1,181 @@
+{
+  "atelier": "samguk",
+  "card": "주연",
+  "faction": "wu",
+  "slot": "casual1",
+  "treeV": 2,
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "주연_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "acc": "bangles"
+    },
+    "era": "fantasy",
+    "place": "fx_spa",
+    "ofam": "lingerie",
+    "item": "lg_leopard_satin_set",
+    "posture": "leg_kick_back",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front",
+    "head": "turn_side",
+    "camera": "high",
+    "right": "wave",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "screen_right",
+    "turn": "right",
+    "time": "day_indoor",
+    "moment": "mirror_palm",
+    "light": "side",
+    "spot": "left_third",
+    "depth": "deep",
+    "expr": "pensive",
+    "preset": "leg_kick_back_full",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "calm",
+      "second": "tenacious"
+    },
+    "reaction": {
+      "id": "calm.stranger.2",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "고개만 돌려 소란을 봄",
+      "en": "she has turned her head to watch the bustle with her chin level, her left hand resting still on her bag, nothing about her hurried",
+      "expr": "pensive"
+    },
+    "vary": 3,
+    "staging": "free",
+    "placeParts": {
+      "core": "a futuristic spa",
+      "layout": "in a curved alcove",
+      "details": [
+        "a waterfall wall"
+      ]
+    }
+  },
+  "file": "주연_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhu Ran of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — grim endurance, battle-worn armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (cinnabar red, river teal, black lacquer, bronze trim and a touch of ash grey). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a heavy shield) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: a futuristic spa, in a curved alcove — a waterfall wall\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: a clear palm print is wiped into the fogged mirror behind her.\nOutfit: a leopard-print satin bralette with matching high-waisted briefs under an open sheer black robe; styled with a few thin stacked bangles on one wrist\nPOSTURE: standing on one leg, the other knee bent so that foot kicks up lightly behind her, toes pointed, her weight easy on the standing leg.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body facing the camera; head turned so the tip of her nose points toward the right of the frame; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one hand is raised beside her face, waving.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she has turned her head to watch the bustle with her chin level, her other hand resting still on her bag, nothing about her hurried. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: strong and broad-shouldered with firm muscle, yet full-busted with wide rounded hips and a defined waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-20",
+  "record": "records/주연/fantasy-casual1.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "주연",
+    "out": "casual",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 1,
+    "scenes": {
+      "주연": {
+        "era": "fantasy",
+        "place": "fx_spa",
+        "ofam": "lingerie",
+        "treeV": 2,
+        "prop": "",
+        "preset": "leg_kick_back_full",
+        "use": "",
+        "posture": "leg_kick_back",
+        "support": "none",
+        "frame": "full_body",
+        "body": "front",
+        "head": "turn_side",
+        "camera": "high",
+        "right": "wave",
+        "left": "natural",
+        "legs": "",
+        "gaze": "screen_right",
+        "item": "lg_leopard_satin_set",
+        "expr": "pensive",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "vary": 3,
+        "time": "day_indoor",
+        "ostyle": {
+          "acc": "bangles"
+        },
+        "staging": "free",
+        "turn": "right",
+        "light": "side",
+        "depth": "deep",
+        "spot": "left_third",
+        "moment": "mirror_palm",
+        "placeParts": {
+          "core": "a futuristic spa",
+          "layout": "in a curved alcove",
+          "details": [
+            "a waterfall wall"
+          ]
+        },
+        "temper": {
+          "base": "calm",
+          "second": "tenacious"
+        },
+        "reaction": {
+          "id": "calm.stranger.2",
+          "sit": "stranger",
+          "lead": "base",
+          "gap": false,
+          "ko": "고개만 돌려 소란을 봄",
+          "en": "she has turned her head to watch the bustle with her chin level, her left hand resting still on her bag, nothing about her hurried",
+          "expr": "pensive"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "b3f8c1e4bc9926e94be1d1592312ba045534c02b6de0b5bbb052e367646105a6",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "38851de6e062ca5f2629f5e524bc643e61cfbc235005d2efb947d406b925b6d6",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "prompt_form": "gpt-structured",
+    "prompt_sha256": "778209e0428477d072900a3733a55018c3d74b19a8e98aaa93c66e77a8acb8a3",
+    "retries": []
+  },
+  "execution": "sam-zhuran-f43e3b9",
+  "imported": "2026-12-20",
+  "acceptance": "user_approval_for_complete_character_and_main",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "38851de6e062ca5f2629f5e524bc643e61cfbc235005d2efb947d406b925b6d6",
+    "passed": false,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "Mint hair and muscular shoulders retained; she raises a hand beside a steamy mirror. Lingerie is simplified to a triangular two-piece beneath the sheer robe.",
+      "Adult face, hair colour and body build remain recognisable from the selected reference."
+    ],
+    "cause": "Observed image-model deviation; preserved without regeneration."
+  }
+}

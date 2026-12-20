@@ -1,0 +1,524 @@
+{
+ "card": "주연",
+ "world": "mecha",
+ "seed": 740123167,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:re_zero/backless · situ:sleeves_up · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "usage": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2545
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 429
+    }
+   ],
+   "cuts": 10141
+  },
+  "cosplay": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941,
+     "cosplay": 0,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823,
+     "cosplay": 179,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2590,
+     "cosplay": 321,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403,
+     "cosplay": 267,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 429,
+     "cosplay": 48,
+     "reserved": 0
+    }
+   ],
+   "cuts": 10186,
+   "cosplay": 815,
+   "reserved": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_waist",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_out_blazer",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "spotlight_caught",
+   "time": "lamplight",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a circus tent ring",
+    "details": [
+     "a rope ladder",
+     "a spotlight beam"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_colony_park",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "book_mark",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_tiered_maxi",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "dawn",
+   "hair": "messy_bun",
+   "turn": "right",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "weather": "fog",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "moment": "frost_breath",
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "calm.familiar.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "곧게 앉아 살핌",
+    "en": "she pauses with her back straight and her head bent a little over her own things, simply taking stock of them",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "esports_arena",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_backless__satin_bodycon",
+   "cosplay": {
+    "game": "re_zero",
+    "character": "Emilia",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_backless__satin_bodycon",
+     "design": "cosplay.backless.satin_bodycon",
+     "ko": "등 파인 새틴 홀터 미니",
+     "en": "a fitted satin halter mini dress open at the back down to the waist",
+     "features": [
+      "allure",
+      "heels",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "tr_guard_door",
+   "time": "lamplight",
+   "turn": "",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "calm.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼿꼿 · 군더더기 없음",
+    "en": "she holds herself level and steady, her back straight and her shoulders loose, not a wasted movement",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_studio",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_knit_set",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "discovery",
+   "time": "fluorescent",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a monastery library of tall wooden shelves — kneeling on the ground; an old Chengdu teahouse with bamboo chairs — standing with her back gently arched and her weight shifted onto one hip; a hangar maintenance bay of her world — standing on one leg; an escape room dressed as an old study — standing two rungs up a short step ladder set against the high shelves; a futuristic planetarium lounge — She reclines in a circular window seat watching the artificial dawn; the cockpit of a small propeller plane resting on the airfield before take-off — seated on a chair; a public space-station swimming lane exit — The last shuttle warning light flashes and she rushes from her swim toward the changing cabin; a circus tent ring under a striped canopy — standing; a circus tent ring under a striped canopy — dropping into a curtain-call curtsy; a park inside a rotating space colony — slips a bookmark between the pages of a book before closing it; an esports arena — standing and leaning her upper body forward toward the camera from the hips; a traditional archery ground beside a temple wall — standing two rungs up a short step ladder set against the high shelves; an indoor velodrome — perched on a ledge or edge; a Roman marble bath hall — shifts a bridge under one string of a guzheng zither to tune it",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ed_cape_suit",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "day_indoor",
+   "ofreeRecent": "a monastery library of tall wooden shelves — kneeling on the ground; an old Chengdu teahouse with bamboo chairs — standing with her back gently arched and her weight shifted onto one hip; a hangar maintenance bay of her world — standing on one leg; an escape room dressed as an old study — standing two rungs up a short step ladder set against the high shelves; a futuristic planetarium lounge — She reclines in a circular window seat watching the artificial dawn; the cockpit of a small propeller plane resting on the airfield before take-off — seated on a chair; a public space-station swimming lane exit — The last shuttle warning light flashes and she rushes from her swim toward the changing cabin; a circus tent ring under a striped canopy — standing; a circus tent ring under a striped canopy — dropping into a curtain-call curtsy; a park inside a rotating space colony — slips a bookmark between the pages of a book before closing it; an esports arena — standing and leaning her upper body forward toward the camera from the hips; a traditional archery ground beside a temple wall — standing two rungs up a short step ladder set against the high shelves; an indoor velodrome — perched on a ledge or edge; a Roman marble bath hall — shifts a bridge under one string of a guzheng zither to tune it",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_archery",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_reach_full",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "reach_high",
+   "left": "ladder_hold",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "od_flannel_vest",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "sleeves_up",
+   "time": "golden",
+   "ostyle": {
+    "wear": "cuffed",
+    "fit": "relaxed_wide"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "summer",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a traditional archery ground beside a temple wall",
+    "layout": "by the bow rack",
+    "details": [
+     "a low stool",
+     "packed earth",
+     "a signal drum"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "calm.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 흔들림 없음",
+    "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "st_croc_trench",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "event": "race_late.water_gun",
+   "time": "day_indoor",
+   "turn": "",
+   "ostyle": {
+    "acc": "cap_backward",
+    "pattern": "quilted"
+   },
+   "light": "low_warm",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "zheng_tune",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "gt_victorian_blouse",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "deep",
+   "shade": "aubergine",
+   "denier": "d80",
+   "time": "lamplight",
+   "turn": "front",
+   "ostyle": {
+    "material": "leather",
+    "layer": "shawl",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "lipstick_fresh",
+   "placeParts": {
+    "core": "a Roman marble bath hall with a wide steaming pool",
+    "layout": "at the edge of the water",
+    "details": [
+     "a cushioned daybed"
+    ]
+   },
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "tenacious.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "턱 꽉 · 어깨 버팀",
+    "en": "her jaw is set and her shoulders braced, holding her place in the crowd",
+    "expr": "serious"
+   }
+  }
+ ]
+}

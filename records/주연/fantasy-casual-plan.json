@@ -1,0 +1,529 @@
+{
+ "card": "주연",
+ "world": "fantasy",
+ "seed": 740123166,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:one_piece/leotard · situ:sheer_light · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2545
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 429
+    }
+   ],
+   "cuts": 10141
+  },
+  "cosplay": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941,
+     "cosplay": 0,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823,
+     "cosplay": 179,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2590,
+     "cosplay": 321,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403,
+     "cosplay": 267,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 429,
+     "cosplay": 48,
+     "reserved": 0
+    }
+   ],
+   "cuts": 10186,
+   "cosplay": 815,
+   "reserved": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "lg_leopard_satin_set",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "day_indoor",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "mirror_palm",
+   "placeParts": {
+    "core": "a futuristic spa",
+    "layout": "in a curved alcove",
+    "details": [
+     "a waterfall wall"
+    ]
+   },
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "calm.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개만 돌려 소란을 봄",
+    "en": "she has turned her head to watch the bustle with her chin level, her left hand resting still on her bag, nothing about her hurried",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_potion_lab",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ac_running_singlet",
+   "expr": "smug",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "tr_guard_cakes",
+   "time": "lamplight",
+   "turn": "",
+   "ostyle": {
+    "material": "matte_tech",
+    "layer": "waist_tied",
+    "acc": "hair_scarf"
+   },
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "calm.gap.2",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 눈 휘둥그레 · 어깨 튐",
+    "en": "for once her composure cracks: her eyes fly wide and her shoulders jerk up",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "cinema_lobby",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_leotard__dance_leotard",
+   "cosplay": {
+    "game": "one_piece",
+    "character": "Viola",
+    "cut": "leotard",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_leotard__dance_leotard",
+     "design": "active.dance_leotard",
+     "ko": "레오타드 + 랩 스커트",
+     "en": "a leotard with a wrap skirt",
+     "features": [
+      "act_active",
+      "act_dance",
+      "allure",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "dance_leotard"
+     }
+    }
+   },
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "flower_offer",
+   "time": "fluorescent",
+   "hair": "tucked",
+   "turn": "",
+   "light": "top",
+   "depth": "flat",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_tower",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "sw_techwear_shell",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "forenoon",
+   "ostyle": {
+    "fit": "cropped"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "autumn",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "leaf_hair",
+   "placeParts": {
+    "core": "a riverside pavilion tower over the Yangtze",
+    "details": [
+     "a wide view of the river",
+     "red lacquered pillars"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "calm.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 흔들림 없음",
+    "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "paraglider_sky",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_side",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "lines_both",
+   "left": "lines_both",
+   "legs": "",
+   "gaze": "up",
+   "item": "kebaya_daily",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "time": "neon",
+   "ostyle": {
+    "acc": "pearls"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gt_glove_veil",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "polka",
+   "situ": "sheer_light",
+   "time": "golden",
+   "light": "back",
+   "ostyle": {
+    "layer": "shawl",
+    "acc": "earrings"
+   },
+   "weather": "spring",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "the deck of a tall sailing ship at sea",
+    "layout": "at the bow rail",
+    "details": [
+     "rigging overhead",
+     "the main mast",
+     "stacked barrels"
+    ]
+   },
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "sports_studio",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "pop_unwrap",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_overall_shorts",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "celebration",
+   "time": "day_indoor",
+   "ofreeRecent": "a monastery library of tall wooden shelves — kneeling on the ground; an old Chengdu teahouse with bamboo chairs — standing with her back gently arched and her weight shifted onto one hip; a hangar maintenance bay of her world — standing on one leg; an escape room dressed as an old study — standing two rungs up a short step ladder set against the high shelves; a futuristic planetarium lounge — She reclines in a circular window seat watching the artificial dawn; the cockpit of a small propeller plane resting on the airfield before take-off — seated on a chair; a public space-station swimming lane exit — The last shuttle warning light flashes and she rushes from her swim toward the changing cabin; a circus tent ring under a striped canopy — standing; a futuristic spa of white curves and soft light — standing on one leg; an alchemist's potion workshop — standing; a cinema lobby with a popcorn counter — standing and leaning her upper body forward toward the camera from the hips; a riverside pavilion tower over the Yangtze — hopping over a rain puddle mid-stride; high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground; the deck of a tall wooden sailing ship at sea — standing at a waist-high railing or sill",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "",
+   "item": "br_mermaid",
+   "expr": "pout_kiss",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "lamplight",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a monastery library of tall wooden shelves — kneeling on the ground; an old Chengdu teahouse with bamboo chairs — standing with her back gently arched and her weight shifted onto one hip; a hangar maintenance bay of her world — standing on one leg; an escape room dressed as an old study — standing two rungs up a short step ladder set against the high shelves; a futuristic planetarium lounge — She reclines in a circular window seat watching the artificial dawn; the cockpit of a small propeller plane resting on the airfield before take-off — seated on a chair; a public space-station swimming lane exit — The last shuttle warning light flashes and she rushes from her swim toward the changing cabin; a circus tent ring under a striped canopy — standing; a futuristic spa of white curves and soft light — standing on one leg; an alchemist's potion workshop — standing; a cinema lobby with a popcorn counter — standing and leaning her upper body forward toward the camera from the hips; a riverside pavilion tower over the Yangtze — hopping over a rain puddle mid-stride; high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground; the deck of a tall wooden sailing ship at sea — standing at a waist-high railing or sill",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   }
+  }
+ ]
+}
