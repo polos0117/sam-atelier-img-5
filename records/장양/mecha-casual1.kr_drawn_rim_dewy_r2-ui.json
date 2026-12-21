@@ -1,0 +1,178 @@
+{
+ "atelier": "samguk",
+ "card": "장양",
+ "faction": "qun",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "장양_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles"
+  },
+  "era": "heritage",
+  "place": "heritage_boat",
+  "ofam": "roleplay",
+  "item": "rp_casino_dealer_leotard",
+  "posture": "stand_arch",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "high",
+  "right": "hip",
+  "left": "down",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "morning",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "deep",
+  "expr": "sensual",
+  "preset": "pin_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "gentle.camera.3",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+   "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+   "expr": "gentle"
+  },
+  "vary": 3,
+  "placeParts": {
+   "core": "the deck of a sightseeing boat on the Yangtze",
+   "layout": "at the low rail",
+   "details": [
+    "a canvas awning",
+    "a scuffed edge of planking"
+   ]
+  }
+ },
+ "file": "장양_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhang Yang of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — loyal friendship and caution, frontier armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (moss olive, dusty tan, slate grey, rose gold trim and a touch of amber). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a long spear) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: a present-day place where the Three Kingdoms is remembered — a museum of Han relics, a restored plank road, the Red Cliffs park, an old city wall, a Chengdu teahouse, the Wuhou Shrine, a Guan Yu temple, Baidicheng, the Changban Bridge, a film set, an opera dressing room, a calligraphy class or a festival street.\n\nSCENE (chosen):\nPlace: the deck of a sightseeing boat on the Yangtze, at the low rail — a canvas awning and a scuffed edge of planking\nTime of day: early morning — low clean light, long soft shadows; fresh low sunlight, long cool shadows.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a casino dealer costume cut as a stage leotard with sheer tights — a bow tie, white cuffs and card-suit trim; styled with a few thin stacked bangles on one wrist\nPOSTURE: standing with her back gently arched and her weight shifted onto one hip, shoulders eased back.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters away from the camera; looking back over her own right shoulder — the shoulder on the image's right side: her chin comes to rest just above that shoulder, which dips slightly toward the camera, and her upper back turns a little with her head so her shoulder blade and the curve of her spine show, while her hips stay turned away — a natural, unhurried glance back; camera slightly above, looking down at her; her chest stays turned away — never a full twist that squares her chest to the camera; the look-back comes from her head and a slight turn of her upper back only; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests at her waist, elbow out — her near arm, on the image's right side toward the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left arm hangs relaxed at her side — her far arm, on the image's left side, mostly hidden behind her body — at most its hand shows beside her hip.\nREACTION: she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nLOOK-BACK: her back is toward the camera and her head turns at most a quarter turn over one shoulder — the face shows in profile or three-quarter view, never full-front on a back-facing torso. Her chin sits just above the near shoulder, the far eye and cheek may be partly hidden, the side of the neck shows the turn and the shoulder line continues behind the head. Where her eyes go follows GAZE.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: voluptuous, generously curved at bust, hips and thighs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-22",
+ "record": "records/장양/mecha-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "장양",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "장양": {
+    "era": "heritage",
+    "place": "heritage_boat",
+    "ofam": "roleplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "pin_lookback",
+    "use": "",
+    "posture": "stand_arch",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "rear_3q",
+    "head": "over_shoulder",
+    "camera": "high",
+    "right": "hip",
+    "left": "down",
+    "legs": "",
+    "gaze": "camera",
+    "item": "rp_casino_dealer_leotard",
+    "expr": "sensual",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "time": "morning",
+    "ostyle": {
+     "acc": "bangles"
+    },
+    "light": "side",
+    "depth": "deep",
+    "spot": "left_third",
+    "placeParts": {
+     "core": "the deck of a sightseeing boat on the Yangtze",
+     "layout": "at the low rail",
+     "details": [
+      "a canvas awning",
+      "a scuffed edge of planking"
+     ]
+    },
+    "temper": {
+     "base": "gentle",
+     "second": "wary"
+    },
+    "reaction": {
+     "id": "gentle.camera.3",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+     "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+     "expr": "gentle"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "8bef04388fe1bc06b6d00d915dfb2cd04378aad414e3cec768e8feb5cfb33f45",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "3df2f95e4b18e83d2809d8aba9959fa8cf335ad1607c8fb439c815100b2f653f",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "923ec20a5c078882b75606dddecfa1efe5aca4ee3d35233c9d0150e8855d6eed",
+  "retries": []
+ },
+ "execution": "sam-zhangyang-d36a8be",
+ "imported": "2026-12-22",
+ "qa": {
+  "reviewer": "gpt",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "목선 갑판에서 뒤돌아보는 자세와 딜러풍 의상.",
+   "선택한 세계컷의 얼굴·머리색·성인 체형을 대체로 유지함. 보이는 팔·다리·손의 연결에 추가나 단절 없음.",
+   "노출은 의상·크롭 범위와 대응하며 주요 부위가 가려짐."
+  ],
+  "cause": "",
+  "image_sha256": "3df2f95e4b18e83d2809d8aba9959fa8cf335ad1607c8fb439c815100b2f653f"
+ },
+ "acceptance": "user selected 5 4 1; commit and normal main push approved",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ }
+}

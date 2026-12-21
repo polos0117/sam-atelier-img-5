@@ -1,0 +1,534 @@
+{
+ "card": "장양",
+ "world": "fantasy",
+ "seed": 889153061,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:dc_justice_league/swim · situ:waist_tied · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2545
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 483
+    }
+   ],
+   "cuts": 10195
+  },
+  "cosplay": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941,
+     "cosplay": 0,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823,
+     "cosplay": 179,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2590,
+     "cosplay": 321,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403,
+     "cosplay": 267,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 483,
+     "cosplay": 54,
+     "reserved": 0
+    }
+   ],
+   "cuts": 10240,
+   "cosplay": 821,
+   "reserved": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "skylight_attic",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_cheer_costume_leotard",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d80",
+   "event": "r_lord_shelter",
+   "time": "neon",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_potion_lab",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_high_3q",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "over_shoulder",
+   "camera": "worm",
+   "right": "hair_tuck",
+   "left": "down",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "ww_canvas_apron",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "lamplight",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "hair_ribbon"
+   },
+   "staging": "free",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "moment": "pencil_ear",
+   "wcol": true,
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "water_pool",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_both",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_swim__plunge_onepiece",
+   "cosplay": {
+    "game": "dc_justice_league",
+    "character": "Killer Frost (Caitlin Snow)",
+    "cut": "swim",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_swim__plunge_onepiece",
+     "design": "swimwear.plunge_onepiece",
+     "ko": "딥 플런지 원피스",
+     "en": "a one-piece swimsuit with a deep plunging V and a secure wide waistband",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "plunge_onepiece"
+     },
+     "group": "onepiece"
+    }
+   },
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "umbrella_share",
+   "time": "golden",
+   "hair": "down",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "gentle.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 기울여 다가감",
+    "en": "she leans toward them with her head tilted and her shoulders soft and open",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "skylight_attic",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_leopard_fur_parka",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "dusk",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a park inside a rotating space colony — slips a bookmark between the pages of a book before closing it; an esports arena — standing and leaning her upper body forward toward the camera from the hips; an indoor wave-simulation swim training pool under bright cool-white ceiling panels — An unexpected practice wave breaks against the pool ladder as she climbs out; a sunny indoor bowling alley with an empty lane and low ball-return bench — She watches the final stubborn pin tip over after her slow bowling ball finally reaches it; a traditional archery ground beside a temple wall — standing two rungs up a short step ladder set against the high shelves; an indoor velodrome — standing; a Roman marble bath hall — shifts a bridge under one string of a guzheng zither to tune it; the central atrium of a space station — standing; a cosy high-fantasy tower attic bedroom under a sloped timber ceiling — spinning on the spot mid-turn; an alchemist's potion workshop — standing; an outdoor pool with lounge chairs and clear blue water — floats sitting in a swim ring; the top of a restored ancient city wall — hopping over a rain puddle mid-stride; an ice palace hall of carved crystal pillars — perched on a ledge or edge; overgrown jungle temple ruins — standing two rungs up a short step ladder set against the high shelves",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 5,
+   "era": "nation",
+   "place": "nation_laundry",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gyaru_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "gyaru_peace",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rs_linen_set",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "craft_fail",
+   "time": "overcast",
+   "ofreeRecent": "a park inside a rotating space colony — slips a bookmark between the pages of a book before closing it; an esports arena — standing and leaning her upper body forward toward the camera from the hips; an indoor wave-simulation swim training pool under bright cool-white ceiling panels — An unexpected practice wave breaks against the pool ladder as she climbs out; a sunny indoor bowling alley with an empty lane and low ball-return bench — She watches the final stubborn pin tip over after her slow bowling ball finally reaches it; a traditional archery ground beside a temple wall — standing two rungs up a short step ladder set against the high shelves; an indoor velodrome — standing; a Roman marble bath hall — shifts a bridge under one string of a guzheng zither to tune it; the central atrium of a space station — standing; a cosy high-fantasy tower attic bedroom under a sloped timber ceiling — spinning on the spot mid-turn; an alchemist's potion workshop — standing; an outdoor pool with lounge chairs and clear blue water — floats sitting in a swim ring; the top of a restored ancient city wall — hopping over a rain puddle mid-stride; an ice palace hall of carved crystal pillars — perched on a ledge or edge; overgrown jungle temple ruins — standing two rungs up a short step ladder set against the high shelves",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_wall",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "of_pencil_suit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "dead_end",
+   "time": "dawn",
+   "turn": "",
+   "ostyle": {
+    "fit": "midi",
+    "acc": "square_glasses"
+   },
+   "light": "back",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "the top of a restored ancient city wall",
+    "layout": "on the wide walkway",
+    "details": [
+     "a crenellated parapet",
+     "a bronze drum",
+     "worn paving stones"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_ice",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_rear",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "dangle_far",
+   "gaze": "horizon",
+   "item": "cs_belly_dance_tailored",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "situ": "waist_tied",
+   "time": "day_indoor",
+   "hair": "tucked",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "confetti",
+   "placeParts": {
+    "core": "an ice palace hall",
+    "layout": "between crystal pillars",
+    "details": [
+     "an icicle chandelier",
+     "glassy steps"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "가방끈 꽉 · 눈으로 사람들 훑음",
+    "en": "she clamps her bag strap tight to her side with her right hand, her eyes flicking across the people around her",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_jungle_ruins",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "high",
+   "right": "ladder_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "up",
+   "item": "gt_velvet_suit",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "mono",
+   "shade": "jet",
+   "denier": "d40",
+   "time": "forenoon",
+   "hair": "one_side",
+   "ostyle": {
+    "wear": "collar_open",
+    "fit": "tailored",
+    "acc": "choker",
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "rain",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "overgrown jungle temple ruins",
+    "layout": "on the mossy steps",
+    "details": [
+     "fallen beams",
+     "giant roots"
+    ]
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.face.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "눈 가늘게 · 턱 당김",
+    "en": "her eyes have narrowed and her chin has pulled back a little, her brows knitted in suspicion",
+    "expr": "serious"
+   }
+  }
+ ]
+}

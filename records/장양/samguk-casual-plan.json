@@ -1,0 +1,526 @@
+{
+ "card": "장양",
+ "world": "samguk",
+ "seed": 889153060,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:spy_x_family/bunny · situ:undone · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2545
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 483
+    }
+   ],
+   "cuts": 10195
+  },
+  "cosplay": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941,
+     "cosplay": 0,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823,
+     "cosplay": 179,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2590,
+     "cosplay": 321,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403,
+     "cosplay": 267,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 483,
+     "cosplay": 54,
+     "reserved": 0
+    }
+   ],
+   "cuts": 10240,
+   "cosplay": 821,
+   "reserved": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "pedicab",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_majorette_leotard",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "wear_stage_inear",
+   "time": "overcast",
+   "weather": "fog",
+   "hair": "side_tail",
+   "turn": "",
+   "ostyle": {
+    "acc": "hair_clip"
+   },
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_waterfall_rock",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wx_leaf",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "leaf_catch",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "dy_leopard_fur_jacket",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "hair": "messy_bun",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "light": "side",
+   "moment": "lashes_drops",
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_both",
+   "use": "",
+   "kind": "both",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_bunny__bunny",
+   "cosplay": {
+    "game": "spy_x_family",
+    "character": "Yuri Briar",
+    "cut": "bunny",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bunny__bunny",
+     "design": "roleplay.bunny",
+     "ko": "바니 코스튬",
+     "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+     "features": [
+      "act_ears",
+      "act_stage",
+      "act_tail",
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "roleplay",
+      "item": "bunny"
+     }
+    }
+   },
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "tr_careful_stones",
+   "time": "night",
+   "weather": "rain",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "layout": "on the front steps",
+    "details": [
+     "cotton clouds"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_observatory",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "pt_underboob_crop",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "lamplight",
+   "ofreeRecent": "a park inside a rotating space colony — slips a bookmark between the pages of a book before closing it; an esports arena — standing and leaning her upper body forward toward the camera from the hips; an indoor wave-simulation swim training pool under bright cool-white ceiling panels — An unexpected practice wave breaks against the pool ladder as she climbs out; a sunny indoor bowling alley with an empty lane and low ball-return bench — She watches the final stubborn pin tip over after her slow bowling ball finally reaches it; a traditional archery ground beside a temple wall — standing two rungs up a short step ladder set against the high shelves; an indoor velodrome — standing; a Roman marble bath hall — shifts a bridge under one string of a guzheng zither to tune it; the central atrium of a space station — standing; the cushioned passenger seat of a parked pedicab on a sunny old-town street — sitting astride a chair turned backwards; a flat dark rock in a pool at the foot of a tall waterfall — standing; a stage under a painted night sky of crystal stars — plays a violin and its bow; a kendo hall — stepping in for a kendo head strike; terraced tea fields on a misty Sichuan hillside — standing; a futuristic spa of white curves and soft light — reclining on her back",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "active",
+   "item": "kendo_gi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kendo_strike_full",
+   "use": "",
+   "posture": "kendo_strike",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "move_arms",
+   "left": "move_arms",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "situ": "undone",
+   "time": "day_indoor",
+   "turn": "left",
+   "ostyle": {
+    "material": "ribbed",
+    "pattern": "plain"
+   },
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_tea_terrace",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_mohair",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "event": "fam_wk_long_sleeves",
+   "time": "morning",
+   "weather": "spring",
+   "hair": "pinned_up",
+   "turn": "",
+   "ostyle": {
+    "material": "knit"
+   },
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "terraced tea fields on a Sichuan hillside",
+    "details": [
+     "a bamboo rest hut",
+     "a straw hat on a post"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "gentle.gap.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 눈살 · 볼 부풂",
+    "en": "for once she is cross: her brows knitted, her cheeks puffed and her chin set",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 7,
+   "era": "nation",
+   "place": "nation_platform",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "down",
+   "item": "ac_kneeskin_race",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "seasonal",
+   "time": "dawn",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a park inside a rotating space colony — slips a bookmark between the pages of a book before closing it; an esports arena — standing and leaning her upper body forward toward the camera from the hips; an indoor wave-simulation swim training pool under bright cool-white ceiling panels — An unexpected practice wave breaks against the pool ladder as she climbs out; a sunny indoor bowling alley with an empty lane and low ball-return bench — She watches the final stubborn pin tip over after her slow bowling ball finally reaches it; a traditional archery ground beside a temple wall — standing two rungs up a short step ladder set against the high shelves; an indoor velodrome — standing; a Roman marble bath hall — shifts a bridge under one string of a guzheng zither to tune it; the central atrium of a space station — standing; the cushioned passenger seat of a parked pedicab on a sunny old-town street — sitting astride a chair turned backwards; a flat dark rock in a pool at the foot of a tall waterfall — standing; a stage under a painted night sky of crystal stars — plays a violin and its bow; a kendo hall — stepping in for a kendo head strike; terraced tea fields on a misty Sichuan hillside — standing; a futuristic spa of white curves and soft light — reclining on her back",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_top",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "behind_head",
+   "left": "natural",
+   "legs": "knee_up",
+   "gaze": "screen_left",
+   "item": "hw2_succubus_tailored",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "time": "day_indoor",
+   "hair": "braid",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "wet_fringe",
+   "placeParts": {
+    "core": "a futuristic spa",
+    "layout": "beside the plunge pool",
+    "details": [
+     "a heated lounger"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "gentle",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "가방끈 꽉 · 눈으로 사람들 훑음",
+    "en": "she clamps her bag strap tight to her side with her left hand, her eyes flicking across the people around her",
+    "expr": "serious"
+   }
+  }
+ ]
+}

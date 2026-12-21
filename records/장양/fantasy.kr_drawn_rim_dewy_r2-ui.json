@@ -1,0 +1,126 @@
+{
+ "atelier": "samguk",
+ "card": "장양",
+ "faction": "qun",
+ "role": "lord",
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "leaf_green",
+   "impression": "haughty",
+   "expr": "calm",
+   "skin_tone": "olive",
+   "age": "early_20s",
+   "eye_size": "large",
+   "eye_tilt": "down",
+   "mark": "freckles",
+   "brows": "straight_short",
+   "nose": "small_button",
+   "lips": "m_lip",
+   "face_shape": "round",
+   "eyes": "droopy_soft",
+   "eye_detail": "long_lashes"
+  },
+  "silhouette": {
+   "body": "hourglass",
+   "hair_color": "ombre_pink",
+   "hair": "short_crop",
+   "bangs": "parted"
+  },
+  "sil": "veiled_oracle",
+  "outfit_detail": [
+   "velvet_bow",
+   "hood_down"
+  ]
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "장양_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Zhang Yang of the Romance of the Three Kingdoms, reimagined as an adult woman — the warlord of Henei, an old friend of Lü Bu.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early twenties — an adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a haughty, untouchable pride — a cool, superior gaze and a proud, straight-backed poise; olive skin; softly rounded adult face with gentle cheekbones and a defined chin; large eyes — soft, gently downturned eyes, outer eye corners turned down, long, thick lashes; short, straight brows; a small button nose with a rounded tip; an M-shaped upper lip with a sharp cupid's bow over a fuller lower lip; leaf-green eyes; a dusting of freckles across nose and cheeks.\nBody and hair: hourglass-figured — full bust and hips, distinctly narrow-waisted build; short cropped hair with center-parted bangs framing the face; silver hair fading to pink at the tips.\nLegend, carried in her design and bearing: loyal friendship and caution, frontier armor.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a medieval monarch's regalia — a crown or circlet, an ornate breastplate under a fur-trimmed royal mantle, heraldic embroidery in her faction's colours, a sword of state. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: long sheer veils falling in many layers from a head ornament to the floor over a layered sheer gown, her face left uncovered — a long, veiled silhouette. It sets the shape and any material it names; keep ornaments and rank.\nCostume details: a trailing velvet back bow; a lowered deep hood.\nColours: khaki olive, dusty tan, slate grey, brass trim and a touch of vermilion.\nSignature item: a long spear, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: the shattered realms of medieval high fantasy, an age of rival warlords after a fallen empire: a ruined imperial capital, mercenary camps, border keeps, outlaw marches and wild southern jungles, dark violet battle-magic.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her weapon lowered point-down at her side, a soft smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-22",
+ "variant": 2,
+ "record": "records/장양/fantasy.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "장양",
+  "out": "world",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "장양|fantasy": {}
+  },
+  "looks": {
+   "장양|fantasy": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "장양|fantasy": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "6e2dc3b8b5f73c208a082b4f60b362ee7330d58b56f1106a9b7b89e5af10d552",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "variant": "ours2",
+  "design": "ours",
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "0a9c1c3c14197c131962f708f66f219c9eb5248bf1c5e4b863933d3c52eec742",
+  "retries": [],
+  "selection_number": 4
+ },
+ "execution": "sam-zhangyang-d36a8be",
+ "imported": "2026-12-22",
+ "qa": {
+  "reviewer": "gpt",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "한 명의 성인 여성, 두 팔과 두 다리, 로고·워터마크·캡션 없음.",
+   "서양식 장비와 석조 폐성 배경."
+  ],
+  "cause": "",
+  "image_sha256": "6e2dc3b8b5f73c208a082b4f60b362ee7330d58b56f1106a9b7b89e5af10d552"
+ },
+ "acceptance": "user selected 5 4 1; commit and normal main push approved",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected",
+  "selection": "5 4 1"
+ }
+}
