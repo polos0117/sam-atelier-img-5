@@ -1,0 +1,516 @@
+{
+ "card": "우금",
+ "world": "fantasy",
+ "seed": 342943716,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:tower_of_god/cutout_dress · situ:strap · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2545
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 510
+    }
+   ],
+   "cuts": 10222
+  },
+  "cosplay": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941,
+     "cosplay": 0,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823,
+     "cosplay": 179,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2590,
+     "cosplay": 321,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403,
+     "cosplay": 267,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 510,
+     "cosplay": 57,
+     "reserved": 0
+    }
+   ],
+   "cuts": 10267,
+   "cosplay": 824,
+   "reserved": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_museum",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_stretch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_cabaret_dancer_leotard",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "tr_proud_rematch",
+   "time": "day_indoor",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a museum gallery of Three Kingdoms relics",
+    "layout": "by the long bench",
+    "details": [
+     "lacquerware in glass cases",
+     "soft spotlights",
+     "a display table"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살",
+    "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_potion_lab",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "ac_climb_set",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_mustard",
+   "time": "lamplight",
+   "hair": "tucked",
+   "ostyle": {
+    "material": "ribbed",
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "left_third",
+   "moment": "goggles_up",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "pc_bang",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "gc_cutout_dress__cutout_mini",
+   "cosplay": {
+    "game": "tower_of_god",
+    "character": "Yeon Yihwa",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__cutout_mini",
+     "design": "evening.cutout_mini",
+     "ko": "컷아웃 미니",
+     "en": "a cut-out mini dress",
+     "features": [
+      "act_evening",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "cutout_mini"
+     }
+    }
+   },
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "strap",
+   "time": "lamplight",
+   "hair": "one_side",
+   "staging": "free",
+   "turn": "right",
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "nation",
+   "place": "nation_platform",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vside_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "v_side",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ww_harvest_set",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "golden",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a cosy high-fantasy tower attic bedroom under a sloped timber ceiling — spinning on the spot mid-turn; an alchemist's potion workshop — standing; an outdoor pool with lounge chairs and clear blue water — chest-deep in the water; a private timber bedroom reading alcove at blue hour — She has risen from listening to evening bells to close the balcony door; a western fantasy riverside picnic shelter under a soft overcast sky — Her homemade paper bridge has just sagged in the middle when she tests it with a tiny wooden counter; the top of a restored ancient city wall — hopping over a rain puddle mid-stride; an ice palace hall of carved crystal pillars — perched on a ledge or edge; overgrown jungle temple ruins — standing two rungs up a short step ladder set against the high shelves; a present-day museum gallery of Three Kingdoms relics — standing with her back gently arched and her weight shifted onto one hip; an alchemist's potion workshop — standing close to a high shelf or line; a PC-bang gaming booth — standing on one leg; a retro-futurist home of rounded chrome appliances and soft panels — standing and leaning her upper body forward toward the camera from the hips; a rolling lavender field edged with tall sunflowers in a high-fantasy valley — knits a few rows from a ball of soft yarn on two needles; an underwater palace hall behind great glass arches — carries her keepsake low at her side",
+   "often": [
+    "catch",
+    "lantern"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_retro_home",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "sundress_backless",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "oat_emerald",
+   "time": "dusk",
+   "ostyle": {
+    "material": "w_elven_silk",
+    "layer": "sheer_shirt",
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "front",
+   "weather": "rain",
+   "light": "back",
+   "depth": "flat",
+   "moment": "flour_cheek",
+   "placeParts": {
+    "core": "a retro-futurist home",
+    "layout": "by the porthole window",
+    "details": [
+     "a tulip table"
+    ]
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "옷 주름 펴기 · 반듯",
+    "en": "she smooths a crease out of her clothes with her right hand, her back straight, neat amid the bustle",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "lavender_field",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "of_knit_suit",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "event": "harvest_basket",
+   "time": "overcast",
+   "hair": "hairband",
+   "turn": "",
+   "ostyle": {
+    "fit": "high_waist",
+    "acc": "silk_scarf"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_underwater",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_away",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "cs_jazz_leotard_sculpt",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "time": "morning",
+   "hair": "down",
+   "weather": "fog",
+   "light": "two_tone",
+   "depth": "layered",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an underwater palace hall behind great glass arches",
+    "layout": "beside a great glass pane",
+    "details": [
+     "rippling blue light",
+     "drifting bubbles outside"
+    ]
+   },
+   "wcol": true
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_gate_stairs",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_convertible",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "romance",
+   "time": "dawn",
+   "ofreeRecent": "a cosy high-fantasy tower attic bedroom under a sloped timber ceiling — spinning on the spot mid-turn; an alchemist's potion workshop — standing; an outdoor pool with lounge chairs and clear blue water — chest-deep in the water; a private timber bedroom reading alcove at blue hour — She has risen from listening to evening bells to close the balcony door; a western fantasy riverside picnic shelter under a soft overcast sky — Her homemade paper bridge has just sagged in the middle when she tests it with a tiny wooden counter; the top of a restored ancient city wall — hopping over a rain puddle mid-stride; an ice palace hall of carved crystal pillars — perched on a ledge or edge; overgrown jungle temple ruins — standing two rungs up a short step ladder set against the high shelves; a present-day museum gallery of Three Kingdoms relics — standing with her back gently arched and her weight shifted onto one hip; an alchemist's potion workshop — standing close to a high shelf or line; a PC-bang gaming booth — standing on one leg; a retro-futurist home of rounded chrome appliances and soft panels — standing and leaning her upper body forward toward the camera from the hips; a rolling lavender field edged with tall sunflowers in a high-fantasy valley — knits a few rows from a ball of soft yarn on two needles; an underwater palace hall behind great glass arches — carries her keepsake low at her side",
+   "often": [
+    "catch",
+    "lantern"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   }
+  }
+ ]
+}

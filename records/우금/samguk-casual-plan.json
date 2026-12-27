@@ -1,0 +1,531 @@
+{
+ "card": "우금",
+ "world": "samguk",
+ "seed": 342943715,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:the_rose_of_versailles/backless · situ:sweat · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2545
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 510
+    }
+   ],
+   "cuts": 10222
+  },
+  "cosplay": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941,
+     "cosplay": 0,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823,
+     "cosplay": 179,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2590,
+     "cosplay": 321,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403,
+     "cosplay": 267,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 510,
+     "cosplay": 57,
+     "reserved": 0
+    }
+   ],
+   "cuts": 10267,
+   "cosplay": 824,
+   "reserved": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_moat",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_secretary_leotard",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d80",
+   "event": "wear_uni_badge",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "the moat path beneath the old Jingzhou city wall at dusk",
+    "layout": "by a corner watchtower",
+    "details": [
+     "a stone railing along the bank",
+     "lily pads"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "haughty.gap.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 경계 풀린 환한 웃음",
+    "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_jianghu_inn",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_hair",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_potter_apron",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_blue",
+   "event": "r_general_wrestle",
+   "time": "day_indoor",
+   "hair": "hairband",
+   "turn": "",
+   "ostyle": {
+    "acc": "hair_scarf",
+    "pattern": "plain",
+    "placement": "tonal_layers"
+   },
+   "light": "dappled",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살",
+    "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "ladder_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "gc_backless__ruched_halter",
+   "cosplay": {
+    "game": "the_rose_of_versailles",
+    "character": "Marie Antoinette (adult queen)",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_backless__ruched_halter",
+     "design": "cosplay.backless.ruched_halter",
+     "ko": "셔링 홀터 미니",
+     "en": "a ruched halter mini dress with a fully open back and an asymmetric short hem",
+     "features": [
+      "allure",
+      "heels",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "fluorescent",
+   "hair": "down",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "deep",
+   "spot": "right_third",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "haughty.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 돌리고 머리 넘김",
+    "en": "she has turned her shoulder to the people around her, chin lifted high, her left hand flicking her hair back over her shoulder",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "wrestling_room",
+   "ofam": "active",
+   "item": "cycling_kit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "yoga_tree_full",
+   "use": "",
+   "posture": "yoga_tree",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "yoga_arms",
+   "left": "yoga_arms",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "color": "pastel",
+   "shade": "lavender",
+   "situ": "sweat",
+   "time": "lamplight",
+   "hair": "tucked",
+   "turn": "front",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "반듯 · 옷 주름 하나 없이",
+    "en": "she holds herself neat and straight, her shoulders squared and every fold of her clothes in place",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "sup_cove",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_wave",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_print_tee",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "forenoon",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a cosy high-fantasy tower attic bedroom under a sloped timber ceiling — spinning on the spot mid-turn; an alchemist's potion workshop — standing; an outdoor pool with lounge chairs and clear blue water — chest-deep in the water; a private timber bedroom reading alcove at blue hour — She has risen from listening to evening bells to close the balcony door; a western fantasy riverside picnic shelter under a soft overcast sky — Her homemade paper bridge has just sagged in the middle when she tests it with a tiny wooden counter; the top of a restored ancient city wall — hopping over a rain puddle mid-stride; an ice palace hall of carved crystal pillars — perched on a ledge or edge; overgrown jungle temple ruins — standing two rungs up a short step ladder set against the high shelves; the moat path beneath the old Jingzhou city wall at dusk — standing at a waist-high railing or sill; the upper floor of a busy roadside inn of the jianghu martial world — standing; an escape room dressed as an old study — standing two rungs up a short step ladder set against the high shelves; a wrestling room — standing in tree pose on a yoga mat; a circus tent ring under a striped canopy — standing and leaning her upper body forward toward the camera from the hips; a mirrored labyrinth of endless reflections and soft coloured light — carries her keepsake low at her side",
+   "often": [
+    "catch",
+    "lantern"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ad_treasure",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "wear_explore_compass",
+   "time": "lamplight",
+   "turn": "",
+   "ostyle": {
+    "material": "linen",
+    "acc": "bangles"
+   },
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a circus tent ring",
+    "details": [
+     "a striped canopy",
+     "sawdust"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "pinup_swimsuit",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "rush",
+   "time": "dawn",
+   "ofreeRecent": "a cosy high-fantasy tower attic bedroom under a sloped timber ceiling — spinning on the spot mid-turn; an alchemist's potion workshop — standing; an outdoor pool with lounge chairs and clear blue water — chest-deep in the water; a private timber bedroom reading alcove at blue hour — She has risen from listening to evening bells to close the balcony door; a western fantasy riverside picnic shelter under a soft overcast sky — Her homemade paper bridge has just sagged in the middle when she tests it with a tiny wooden counter; the top of a restored ancient city wall — hopping over a rain puddle mid-stride; an ice palace hall of carved crystal pillars — perched on a ledge or edge; overgrown jungle temple ruins — standing two rungs up a short step ladder set against the high shelves; the moat path beneath the old Jingzhou city wall at dusk — standing at a waist-high railing or sill; the upper floor of a busy roadside inn of the jianghu martial world — standing; an escape room dressed as an old study — standing two rungs up a short step ladder set against the high shelves; a wrestling room — standing in tree pose on a yoga mat; a circus tent ring under a striped canopy — standing and leaning her upper body forward toward the camera from the hips; a mirrored labyrinth of endless reflections and soft coloured light — carries her keepsake low at her side",
+   "often": [
+    "catch",
+    "lantern"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "screen_left",
+   "item": "gt_velvet_suit",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "time": "day_indoor",
+   "hair": "one_side",
+   "ostyle": {
+    "wear": "collar_open",
+    "fit": "tailored",
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "moment": "confetti",
+   "placeParts": {
+    "core": "a mirrored labyrinth",
+    "layout": "at a dead end",
+    "details": [
+     "soft coloured light",
+     "rainbow glints"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}

@@ -1,0 +1,536 @@
+{
+ "card": "우금",
+ "world": "mecha",
+ "seed": 342943717,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:marvel_endgame/formal · situ:sheer_light · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4,sam-atelier-img-5",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "usage": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2545
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 510
+    }
+   ],
+   "cuts": 10222
+  },
+  "cosplay": {
+   "dirs": [
+    {
+     "dir": "sam-atelier-img/records",
+     "cuts": 1941,
+     "cosplay": 0,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-2/records",
+     "cuts": 2823,
+     "cosplay": 179,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-3/records",
+     "cuts": 2590,
+     "cosplay": 321,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-4/records",
+     "cuts": 2403,
+     "cosplay": 267,
+     "reserved": 0
+    },
+    {
+     "dir": "sam-atelier-img-5/records",
+     "cuts": 510,
+     "cosplay": 57,
+     "reserved": 0
+    }
+   ],
+   "cuts": 10267,
+   "cosplay": 824,
+   "reserved": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "skylight_attic",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtain_open_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_vinyl_stage_leotard",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "event": "umbrella_flip",
+   "time": "fluorescent",
+   "hair": "tucked",
+   "ostyle": {
+    "acc": "hair_clip"
+   },
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_colony_park",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_side_low",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "ww_coverall",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "time": "dawn",
+   "ostyle": {
+    "material": "knit",
+    "acc": "silk_scarf"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "spring",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "colony_light",
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_full",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_formal__high_slit_gown",
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Domino",
+    "cut": "formal",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_formal__high_slit_gown",
+     "design": "evening.high_slit_gown",
+     "ko": "하이슬릿 가운",
+     "en": "a long gown with a high leg slit",
+     "features": [
+      "act_evening",
+      "act_train",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "high_slit_gown"
+     }
+    }
+   },
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "tr_proud_ribbon",
+   "time": "night",
+   "hair": "one_side",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "a row of footlights"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "pedicab",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "side_chair_cross",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "up",
+   "item": "rs_halter_romper",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "metallic",
+   "shade": "champagne_gold",
+   "time": "noon",
+   "ostyle": {
+    "material": "linen",
+    "pattern": "paisley"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "snow",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "haughty.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 돌리고 머리 넘김",
+    "en": "she has turned her shoulder to the people around her, chin lifted high, her left hand flicking her hair back over her shoulder",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_forest",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gt_slit_maxi",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "breakdown",
+   "time": "overcast",
+   "ofreeRecent": "a cosy high-fantasy tower attic bedroom under a sloped timber ceiling — spinning on the spot mid-turn; an alchemist's potion workshop — standing; an outdoor pool with lounge chairs and clear blue water — chest-deep in the water; a private timber bedroom reading alcove at blue hour — She has risen from listening to evening bells to close the balcony door; a western fantasy riverside picnic shelter under a soft overcast sky — Her homemade paper bridge has just sagged in the middle when she tests it with a tiny wooden counter; the top of a restored ancient city wall — hopping over a rain puddle mid-stride; an ice palace hall of carved crystal pillars — perched on a ledge or edge; overgrown jungle temple ruins — standing two rungs up a short step ladder set against the high shelves; a cosy upper-deck crew loft under a sloped hull ceiling — standing; a park inside a rotating space colony — kneeling on the ground; a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy; the cushioned passenger seat of a parked pedicab on a sunny old-town street — holds her keepsake at chest height; the riverside park at the Red Cliffs on the Yangtze — pulls a soft baseball cap snugly onto her head; a night river covered with floating paper lanterns — dropping into a curtain-call curtsy",
+   "often": [
+    "catch",
+    "lantern"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_redcliff",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "cap_puton",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_bomber_mini",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "plaid",
+   "situ": "sheer_light",
+   "time": "golden",
+   "light": "back",
+   "turn": "right",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "weather": "summer",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "bubbles_float",
+   "placeParts": {
+    "core": "a riverside park at the Red Cliffs on the Yangtze",
+    "layout": "along the waterfront promenade",
+    "details": [
+     "a wide open sky",
+     "reeds swaying in the breeze"
+    ]
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.familiar.3",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 기울여 줄 맞나 봄",
+    "en": "her head is tilted critically over her own things, checking that every one sits perfectly straight",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_lanternriver",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_waist",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "skirt_spread",
+   "left": "skirt_spread",
+   "legs": "",
+   "gaze": "down",
+   "item": "gt_capelet_dress",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "night",
+   "ostyle": {
+    "material": "leather",
+    "wear": "off_shoulder",
+    "fit": "tailored",
+    "acc": "hair_ribbon"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "rain",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a night river covered with floating paper lanterns",
+    "details": [
+     "a patch of soft moss"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "lavender_field",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "wand_blow",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_knit_dress",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "forenoon",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a cosy high-fantasy tower attic bedroom under a sloped timber ceiling — spinning on the spot mid-turn; an alchemist's potion workshop — standing; an outdoor pool with lounge chairs and clear blue water — chest-deep in the water; a private timber bedroom reading alcove at blue hour — She has risen from listening to evening bells to close the balcony door; a western fantasy riverside picnic shelter under a soft overcast sky — Her homemade paper bridge has just sagged in the middle when she tests it with a tiny wooden counter; the top of a restored ancient city wall — hopping over a rain puddle mid-stride; an ice palace hall of carved crystal pillars — perched on a ledge or edge; overgrown jungle temple ruins — standing two rungs up a short step ladder set against the high shelves; a cosy upper-deck crew loft under a sloped hull ceiling — standing; a park inside a rotating space colony — kneeling on the ground; a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy; the cushioned passenger seat of a parked pedicab on a sunny old-town street — holds her keepsake at chest height; the riverside park at the Red Cliffs on the Yangtze — pulls a soft baseball cap snugly onto her head; a night river covered with floating paper lanterns — dropping into a curtain-call curtsy",
+   "often": [
+    "catch",
+    "lantern"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   }
+  }
+ ]
+}
